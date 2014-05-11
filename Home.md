@@ -1,4 +1,4 @@
-Welcome to the DuckieTV wiki!
+# Welcome to the DuckieTV wiki!
 
 DuckieTV is a chrome extension made by [SchizoDuckie](https://github.com/SchizoDuckie) that allows you to manage and track your favorite TV shows right from your browser.
 
