@@ -1,5 +1,15 @@
 DuckieTV can be installed as either a Chrome Extension or an Opera Extension, and you can try the basic features in the online version. 
 
+Install DuckieTV Standalone (Experimental!)
+-------------------------------------------
+As of v0.81, DuckieTV is available as a standalone build (no Chrome or Opera required)
+Get the latest release here:
+
+https://github.com/SchizoDuckie/DuckieTV/releases/
+
+**Note: The debug builds include the webkit inspector toolbar to be able to track down bugs**
+
+
 Install DuckieTV For Chrome
 ---------------------------
 DuckieTV for Chrome comes in 2 versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to open DuckieTV. 
