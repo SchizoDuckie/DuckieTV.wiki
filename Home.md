@@ -1,8 +1,8 @@
 # Welcome to the DuckieTV wiki!
 
-DuckieTV is made by [SchizoDuckie](https://github.com/SchizoDuckie) and is an App that takes care of TV-Show addicts by providing a personalized TV-Show calendar. DuckieTV makes sure the information is always up-to-date and gives you an integrated blocking-resistant torrent search to help you get to the right download as easy as possible.
+Created by [SchizoDuckie](https://github.com/SchizoDuckie) the DuckieTV App takes care of TV-Show addicts by providing a personalized TV-Show calendar. DuckieTV makes sure the information is always up-to-date and gives you an integrated blocking-resistant torrent search to help you get to the right download as easy as possible.
 
-It's available on multiple platforms, being currently supported as a Chrome & Opera extension, as well as  Stand-Alone binaries for Windows (x32), Linux (x32 & x64) and Mac.
+It's available on multiple platforms, being currently supported as a Chrome & Opera extension, as well as  Stand-Alone binaries for Windows (32bit), Linux (32bit & 64bit) and Mac OSx.
 
 With the integrated DuckieTorrent client you can connect DuckieTV to your local uTorrent/BitTorrent client and be updated on the download progress without switching applications. Experimental ChromeCast integration even provides the possibility to stream videos to your TV while still downloading.
 
