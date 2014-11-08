@@ -1,4 +1,4 @@
-DuckieTV can be installed as either a Chrome Extension or an Opera Extension, and you can try the basic features in the online version. 
+The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Extension, an Opera Extension, as Stand Alone binaries (for Windows (32bit), Linux (32bit & 64bit), and Mac (OSx), and you can also try the basic features on the online version. 
 
 Install DuckieTV Standalone (Experimental!)
 -------------------------------------------
