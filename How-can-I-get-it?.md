@@ -1,14 +1,11 @@
-The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Extension, an Opera Extension, as Stand Alone binaries (for Windows (32bit), Linux (32bit & 64bit), and Mac (OSx), and you can also try the basic features on the online version. 
+The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Extension and as Stand-Alone binaries for Windows, Linux and Mac, and you can also try the basic features on the online version. 
 
-Install DuckieTV Standalone (Experimental!)
+Install DuckieTV Standalone
 -------------------------------------------
-As of v0.81, DuckieTV is available as a standalone build (no Chrome or Opera required)
+As of v0.81, DuckieTV is available as a standalone build (no Chrome required)
 Get the latest release here:
 
 https://github.com/SchizoDuckie/DuckieTV/releases/
-
-**Note: The debug builds include the webkit inspector toolbar to be able to track down bugs**
-
 
 Install DuckieTV For Chrome
 ---------------------------
@@ -16,10 +13,6 @@ DuckieTV for Chrome comes in 2 versions: One that installs itself as your browse
 
 * [DuckieTV 'New Tab mode': Installs itself as your new tab page](https://chrome.google.com/webstore/detail/hkbamkappmgfjjahmnlngibomenmbbdf/)
 * [DuckieTV 'Browser Action mode': Adds a button next to your address bar](https://chrome.google.com/webstore/detail/cdfkaloficjmdjbgmckaddgfcghgidei/)
-
-Install DuckieTV for Opera
---------------------------
-* [DuckieTV 'Browser Action mode': Adds a button next to your addres bar](https://addons.opera.com/en-gb/extensions/details/duckietv-browser-action-mode/)
 
 Try DuckieTV online
 -------------------
