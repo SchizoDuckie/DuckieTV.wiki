@@ -6,8 +6,4 @@ You can submit bug reports on the DuckieTV Reddit or on the GitHub [Issue Tracke
 
 For a list of the latest changes, check the [Changelog](https://github.com/SchizoDuckie/DuckieTV#changelog-) on Github
 
-### check out the video introduction below
-
-<center>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cipuVrQU0UU" frameborder="0" allowfullscreen></iframe>
-</center>
+Check out this [video introduction](https://www.youtube.com/embed/cipuVrQU0UU)
