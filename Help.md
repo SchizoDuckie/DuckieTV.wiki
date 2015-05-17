@@ -1,5 +1,3 @@
-# Help
-
 To find help or to ask a question, visit [r/DuckieTV](http://reddit.com/r/duckietv) on Reddit.
 
 You can submit bug reports on the DuckieTV Reddit or on the GitHub [Issue Tracker](https://github.com/SchizoDuckie/DuckieTV/issues)
