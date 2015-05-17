@@ -1,5 +1,3 @@
-# Privacy Statement
-
 #### WE DO NOT WANT YOUR DATA
 
 * The only statistics tracked for DuckieTV are the visits to the public github site (by Google Analytics) and the installations in the Chrome Webstore.
