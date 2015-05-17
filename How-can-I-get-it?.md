@@ -2,7 +2,7 @@ The DuckieTV App can be installed on a variety of platforms. Currently available
 
 Install DuckieTV Standalone
 -------------------------------------------
-As of v0.81, DuckieTV is available as a standalone build (no Chrome required)
+As of v0.81, DuckieTV is available as a standalone build (no Chrome required).
 Get the latest release here:
 
 https://github.com/SchizoDuckie/DuckieTV/releases/
