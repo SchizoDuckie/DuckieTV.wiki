@@ -8,4 +8,4 @@ With the integrated DuckieTorrent client you can connect DuckieTV to your local 
 Since version 1.0.1 support has been added for qBitTorrent, Transmission and Tixati clients.
 
 
-As of v0.60 DuckieTV also is also finally becoming a worthy SickBeard competitor by introducing an automatic downloading of shows that have aired and translations into 12 languages. (English, Deutch, Español, Français, Italiano, 日本, 한국어, Nederlands, Purtugese, Русский, Svenska, 简体中文 )
+As of v0.60 DuckieTV also is also finally becoming a worthy SickBeard competitor by introducing an automatic downloading of shows that have aired and translations into 13 languages. (English, Deutch, Español, Français, Italiano, 日本, 한국어, Nederlands, Purtugese, Русский, Slovenščina, Svenska, 简体中文 )
