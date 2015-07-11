@@ -8,4 +8,5 @@ A couple of additional screenshots that are particularly useful to us in most ca
 - The statistics section at the bottom of the ABOUT page, accessed by clicking on the ![Info Icon](http://i.imgur.com/9NbRd6M.png) near the bottom left of the main DuckieTV page.
 ![the DuckieTV 'About' page](http://i.imgur.com/2ZTuYLx.png)
 
-- ![Errors](http://i.imgur.com/5HfVWcz.png) in the console log. accessed by pressing the F12 key to open the development tools page, and clicking on the console tab.
+- Errors in the console log. accessed by pressing the F12 key to open the development tools page, and clicking on the console tab.
+![Errors](http://i.imgur.com/5HfVWcz.png) 
