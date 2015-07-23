@@ -34,6 +34,7 @@ Start-up DuckieTV and
 ![Click on the qBitTorrent 3.2+ integration button](http://i.imgur.com/Dxk1HQs.png)
 - Enter the same userId and password that you used on qBitTorrent
 ![Enter the same userId and password that you used on qBitTorrent](http://i.imgur.com/IeMFZGL.png)
+- Click on the Test and Save button
 ![Click on the Test and Save button](http://i.imgur.com/mHgFJfc.png)
 - You are connected.
 ![You are connected.](http://i.imgur.com/tdTLQw2.png)
