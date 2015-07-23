@@ -42,8 +42,8 @@ Start-up DuckieTV and
 If all went well, you should see a green dot next the the qBitTorrent Icon on the left hand side.
 
 ###Problems?###
-If you previously tried a connection and failed, and subsequently followed this guide and it still not connected, first try clicking on the DuckieTV qBitTorrent 3.2+ icon on the left. It will attempt to re-establish connection and is usually all you need to successfully connect.
-
-Otherwise, check the DuckieTV console log for errors, by pressing the F12 key to open the development tools page, and clicking on the console tab.
+- If you previously tried a connection and failed, and subsequently followed this guide and it still not connected, first try clicking on the DuckieTV qBitTorrent 3.2+ icon on the left.
+- If the connection is still not established, try closing both qBitTorrent 3.2+ and DuckieTV and starting them up again.
+- Otherwise, check the DuckieTV console log for errors, by pressing the F12 key to open the development tools page, and clicking on the console tab.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on GitHub [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on Reddit [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
