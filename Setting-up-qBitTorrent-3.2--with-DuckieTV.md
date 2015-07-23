@@ -2,9 +2,9 @@ This is a step by step guide on how to set-up qBitTorrent 3.2+ with DuckieTV.
 This guide is based on my installation on Windows 7, but this guide should hold true across other platforms (more or less).
 
 ###Pre requisites:###
-qBitTorrent 3.2.1 or newer.
+qBitTorrent **3.2.1** *or newer*.
 
-DuckieTV 1.1.2 or newer.
+DuckieTV **1.1.2** *or newer*.
 
 
 Once you have installed qBitTorrent, start it up and
