@@ -1,0 +1,26 @@
+This is a step by step guide on how to set-up qBitTorrent 3.2+ with DuckieTV.
+This guide is based on my installation on Windows 7, but this guide should hold true across other platforms (more or less).
+
+Pre requisites:
+qBitTorrent 3.2.1 or newer.
+DuckieTV 1.1.2 or newer.
+
+Once you have installed qBitTorrent, start it up and access the Web Ui configuration page.
+![select tools, options](http://i.imgur.com/GoWPyeJ.png)
+![Click on the Web Ui Icon](http://i.imgur.com/Cl7QfQz.png)
+![Enable the Web Ui Interface by clicking the check-box](http://i.imgur.com/eflFb6L.png)
+![Enter a UserId and Password](http://i.imgur.com/2Bun4OY.png)
+![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
+
+Start-up DuckieTV and configure the qBitTorrent client.
+![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/cQ0juqO.png)
+![Click on the Torrent button](http://i.imgur.com/A65dlv9.png)
+![Click on the qBitTorrent 3.2+ radio button](http://i.imgur.com/tkSGgEh.png)
+![Click the Reload DuckieTV to use qBitTorrent 3.2+ button](http://i.imgur.com/rqQzYlj.png)
+![Click on the qBitTorrent 3.2+ integration button](http://i.imgur.com/Dxk1HQs.png)
+![Enter the same userId and password that you used on qBitTorrent](http://i.imgur.com/IeMFZGL.png)
+![Click on the Test and Save button](http://i.imgur.com/mHgFJfc.png)
+![You are connected.](http://i.imgur.com/tdTLQw2.png)
+If all went well, you should see a green dot next the the qBitTorrent Icon on the left hand side.
+
+Problems? raise a ticket on GitHub [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on Reddit [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
