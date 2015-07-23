@@ -23,7 +23,7 @@ Once you have installed qBitTorrent, start it up and
 Start-up DuckieTV and
 ###configure the qBitTorrent client.###
 - Startup DuckieTV and click on the Settings Icon
-![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/cQ0juqO.png)
+![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
 - Click on the Torrent button
 ![Click on the Torrent button](http://i.imgur.com/A65dlv9.png)
 - Click on the qBitTorrent 3.2+ radio button
