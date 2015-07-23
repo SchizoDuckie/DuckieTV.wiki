@@ -6,6 +6,7 @@ qBitTorrent 3.2.1 or newer.
 
 DuckieTV 1.1.2 or newer.
 
+
 Once you have installed qBitTorrent, start it up and
 ###access the Web Ui configuration page.###
 - Click on Tools, and select Options
