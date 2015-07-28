@@ -20,3 +20,8 @@ This will help us get to the core of your problems more easily.
 Please don't enable this unless asked to. We don't want your data!
 
 When you do enable this functionality, please report the Unique Tracking ID to the devs so we can trace the logs back to you.
+
+- To enable error tracking scroll to the bottom of the About page and press the **Enable opt-in error tracking** button
+![Enabling the opt-in error tracking feature](http://i.imgur.com/Z8YZOsF.png)
+- the Unique Tracking ID is circled in red below.
+![The unique Tracking ID is circled in red](http://i.imgur.com/nUoG0zV.png)
