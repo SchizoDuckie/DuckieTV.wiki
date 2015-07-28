@@ -13,6 +13,7 @@ A couple of additional screenshots that are particularly useful to us in most ca
 
 ###Opt-In error Tracking###
 _Not available on v1.1.2 or earlier_
+
 If you have a problem with DuckieTV, the devs can ask you to enable this functionality temporarily and repeat the scenario that lead to your error.
 
 This will help us get to the core of your problems more easily.
