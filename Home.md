@@ -8,4 +8,4 @@ With the integrated DuckieTorrent client you can connect DuckieTV to your local 
 Deluge, qBitTorrent, Transmission, &micro;Torrent/BitTorrent, Tixati and Vuze clients are supported.
 
 
-As of v0.60 DuckieTV also is also finally becoming a worthy SickBeard competitor by introducing an automatic downloading of shows that have aired and translations into 13 languages. (English, Deutch, Español, Français, Italiano, 日本, 한국어, Nederlands, Português, Русский, Slovenščina, Svenska, 简体中文 )
+As of v0.60 DuckieTV also is also finally becoming a worthy SickBeard competitor by introducing an automatic downloading of shows that have aired and translations into 14 languages. (English, Deutch, Español, Français, Italiano, 日本, 한국어, Nederlands, Português, Русский, Română, Slovenščina, Svenska, 简体中文 )
