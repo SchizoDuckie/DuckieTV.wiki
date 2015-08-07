@@ -14,12 +14,12 @@ A couple of additional screenshots that are particularly useful to us in most ca
 ###Opt-In error Tracking###
 _Available with v1.1.3+_
 
-If you have a problem with DuckieTV, the devs can ask you to enable this functionality temporarily and repeat the scenario that lead to your error.
+If you have a problem with DuckieTV, we can ask you to enable this functionality temporarily and repeat the scenario that lead to your error.
 
 This will help us get to the core of your problems more easily.
 Please don't enable this unless asked to. We don't want your data!
 
-When you do enable this functionality, please report the Unique Tracking ID to the devs so we can trace the logs back to you.
+When you do enable this functionality, please report the Unique Tracking ID to us so we can find your error logs.
 
 - To enable error tracking scroll to the bottom of the About page and press the **Enable opt-in error tracking** button
 ![Enabling the opt-in error tracking feature](http://i.imgur.com/Z8YZOsF.png)
