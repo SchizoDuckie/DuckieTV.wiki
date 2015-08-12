@@ -24,6 +24,7 @@ Once you have installed Vuze Bittorrent (I recommend using the *custom* option s
 ![Click on the Next button](http://i.imgur.com/zHotVna.png)
 
 - Scroll down until you find the Azureus HTML WebUI, tick its **check box** and press the **Next** button
+
 ![Scroll down until you find the Azureus HTML WebUI, tick its check box and press the Next button](http://i.imgur.com/hKHIAJe.png)
 
 - Click on the **Install for All Users** radio button, then click the **Finish** button.
@@ -42,8 +43,8 @@ Now we can
 
 Start-up DuckieTV and
 ###configure the Vuze client.###
-- Startup DuckieTV and click on the Settings Icon
-![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
+- Start-up DuckieTV and click on the **Settings** Icon
+![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
 
 If all went well, you should see a green dot next the the Vuze Icon on the left hand side.
 
