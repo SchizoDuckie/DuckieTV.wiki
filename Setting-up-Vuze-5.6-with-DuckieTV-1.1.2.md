@@ -62,7 +62,22 @@ Now we can
 Start-up DuckieTV and
 ###configure the Vuze client.###
 - Start-up DuckieTV and click on the **Settings** Icon
-![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
+![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/pVGwh66.png)
+
+- And then click on the **Torrent** button
+![And then click on the Torrent button](http://i.imgur.com/4Wjhr9B.png)
+
+- Now click on the **Vuze** radio button
+![Now click on the Vuze radio button](http://i.imgur.com/KltACs7.png)
+
+- And then click on the **Reload DuckieTV to use Vuze** button
+![And then click on the Reload DuckieTV to use Vuze button](http://i.imgur.com/V8o8j27.png)
+
+- Next, click on the **Vuze Integration** button
+![Next click on the Vuze Integration button](http://i.imgur.com/deBWtie.png)
+
+- 
+![]()
 
 If all went well, you should see a green dot next the the Vuze Icon on the left hand side.
 
