@@ -44,8 +44,8 @@ Now we can
 - And select **Options**
 ![And select Options](http://i.imgur.com/yEG0wly.png)
 
-- Click on the **Arrow** next to the Plugins** option to expand the plugins options list
-![Click on the Arrow next to the Plugins option to expand the plugins options list](http://i.imgur.com/ibNEzmd.png)
+- Click on the **Arrow** next to the **Plugins** option to expand the list
+![Click on the Arrow next to the Plugins option to expand the list](http://i.imgur.com/ibNEzmd.png)
 
 - And scroll down to the **HTML Web UI** and click on that entry
 ![And scroll down to the HTML Web UI and click on that entry](http://i.imgur.com/2hIFB3J.png)
