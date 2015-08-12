@@ -6,14 +6,33 @@ This guide is based on my installation on Windows 7, but this guide should hold 
 ###Pre requisites:###
 Vuze Bittorrent **5.6.x.x** *or newer*. [Get the latest version at the official download site here](https://www.vuze.com/)
 
+Azureus HTML **WebUI 0.6.x** *or newer*. Installed using the Vuze Plugin manager, described below. 
+
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed Vuze Bittorrent, start it up and
-###access the Web Ui configuration page.###
+Once you have installed Vuze Bittorrent (I recommend using the *custom* option so you can *decline* all the additional *giftware*), you next need to install the Web UI plugin. So Start Vuze up, and
 
-- Click the Apply and OK buttons
-![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
+###access the Vuze Plugin Manager.###
+-Click on the **Plugin** menu entry
+![Click on the Plugin menu entry](http://i.imgur.com/5Ims0iP.png)
+-And select the **Installation Wizard**
+![And select the Installation Wizard](http://i.imgur.com/LzazNwZ.png)
+-Click on the **Next** button
+![Click on the Next button](http://i.imgur.com/zHotVna.png)
+-Scroll down until you find the Azureus HTML WebUI, tick its **check box** and press the **Next** button
+![Scroll down until you find the Azureus HTML WebUI, tick its check box and press the Next button](http://i.imgur.com/hKHIAJe.png)
+-Click on the **Install for All Users** radio button, then click the **Finish** button.
+![Click on the Install for All Users radio button, then click the Finish button.](http://i.imgur.com/ymw4iSs.png)
+-Press the **Install** button to load the plugin.
+![Press the Install button to load the plugin.](http://i.imgur.com/3hCnkJQ.png)
+-And press the **Restart Vuze Now** button to complete the plugin integration.
+![And press the Restart Vuze Now button to complete the plugin integration.](http://i.imgur.com/Ejp8VYW.png)
+
+Now we can
+###access the Web Ui configuration page.###
+-
+![]()
 
 Start-up DuckieTV and
 ###configure the Vuze client.###
