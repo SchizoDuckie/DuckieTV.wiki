@@ -9,33 +9,44 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 
 Once you have installed qBitTorrent, start it up and
 ###access the Web Ui configuration page.###
-- Click on Tools, and select Options
+- Click on **Tools**, and select **Options**
 ![Click on Tools, and select Options](http://i.imgur.com/3LRnqSa.png)
-- Click on the Web Ui Icon
+
+- Click on the **Web Ui Icon**
 ![Click on the Web Ui Icon](http://i.imgur.com/Cl7QfQz.png)
-- Enable the Web Ui Interface by clicking the check-box
+
+- Enable the Web Ui Interface by clicking the **check-box**
 ![Enable the Web Ui Interface by clicking the check-box](http://i.imgur.com/eflFb6L.png)
-- Enter a UserId and Password
+
+- Enter a **UserId** and **Password**
 ![Enter a UserId and Password](http://i.imgur.com/2Bun4OY.png)
-- Click the Apply and OK buttons
+
+- Click the **Apply** and **OK** buttons
 ![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
 
 Start-up DuckieTV and
 ###configure the qBitTorrent client.###
-- Startup DuckieTV and click on the Settings Icon
+- Startup DuckieTV and click on the **Settings** Icon
 ![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
-- Click on the Torrent button
+
+- Click on the **Torrent** button
 ![Click on the Torrent button](http://i.imgur.com/A65dlv9.png)
-- Click on the qBitTorrent 3.2+ radio button
+
+- Click on the **qBitTorrent 3.2+** radio button
 ![Click on the qBitTorrent 3.2+ radio button](http://i.imgur.com/tkSGgEh.png)
-- Click the Reload DuckieTV to use qBitTorrent 3.2+ button
+
+- Click the **Reload DuckieTV to use qBitTorrent 3.2+** button
 ![Click the Reload DuckieTV to use qBitTorrent 3.2+ button](http://i.imgur.com/rqQzYlj.png)
-- Click on the qBitTorrent 3.2+ integration button
+
+- Click on the **qBitTorrent 3.2+ integration** button
 ![Click on the qBitTorrent 3.2+ integration button](http://i.imgur.com/Dxk1HQs.png)
-- Enter the same userId and password that you used on qBitTorrent
+
+- Enter the same **userId** and **password** that you used on qBitTorrent
 ![Enter the same userId and password that you used on qBitTorrent](http://i.imgur.com/IeMFZGL.png)
-- Click on the Test and Save button
+
+- Click on the **Test and Save** button
 ![Click on the Test and Save button](http://i.imgur.com/mHgFJfc.png)
+
 - You are connected.
 ![You are connected.](http://i.imgur.com/tdTLQw2.png)
 
