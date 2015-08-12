@@ -56,8 +56,11 @@ Now we can
 - And enter a **Username** and **Password**
 ![And enter a Username and Password](http://i.imgur.com/at7Mma0.png)
 
-- Click on the **Save** button, and then you can return to the **My torrents** tab
-![Click on the Save button, then you can return to the My torrents tab](http://i.imgur.com/yuvyk08.png)
+- Change the **Port** number to 9091
+![Change the Port number to 9091](http://i.imgur.com/feFZSeJ.png)
+
+- Click on the **Save** button
+![Click on the Save button](http://i.imgur.com/uAWEn7V.png)
 
 Start-up DuckieTV and
 ###configure the Vuze client.###
@@ -76,14 +79,17 @@ Start-up DuckieTV and
 - Next, click on the **Vuze Integration** button
 ![Next click on the Vuze Integration button](http://i.imgur.com/deBWtie.png)
 
+- Enter the same **Username** and **Password** that you used on the Vuze **HTML Web UI** settings page
+![Enter the same Username and Password that you used on the Vuze HTML Web UI settings page](http://i.imgur.com/on4dYqV.png)
+
 - 
 ![]()
 
 If all went well, you should see a green dot next the the Vuze Icon on the left hand side.
 
 ###Problems?###
-- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the DuckieTV Vuze icon on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both Vuze and DuckieTV and starting them up again. Then click on the DuckieTV Vuze icon to try establishing a connection.
-- Still not connected? Check the DuckieTV console log for errors, by pressing the F12 key to open the development tools page, and clicking on the console tab to view the log.
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the DuckieTV **Vuze icon** on the left. This will retry the connection attempt.
+- If the connection is still not established, try closing both Vuze and DuckieTV and starting them up again. Then click on the DuckieTV **Vuze icon** to try establishing a connection.
+- Still not connected? Check the DuckieTV console log for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on GitHub [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on Reddit [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
