@@ -16,16 +16,22 @@ Once you have installed Vuze Bittorrent (I recommend using the *custom* option s
 ###access the Vuze Plugin Manager.###
 -Click on the **Plugin** menu entry
 ![Click on the Plugin menu entry](http://i.imgur.com/5Ims0iP.png)
+
 -And select the **Installation Wizard**
 ![And select the Installation Wizard](http://i.imgur.com/LzazNwZ.png)
+
 -Click on the **Next** button
 ![Click on the Next button](http://i.imgur.com/zHotVna.png)
+
 -Scroll down until you find the Azureus HTML WebUI, tick its **check box** and press the **Next** button
 ![Scroll down until you find the Azureus HTML WebUI, tick its check box and press the Next button](http://i.imgur.com/hKHIAJe.png)
+
 -Click on the **Install for All Users** radio button, then click the **Finish** button.
 ![Click on the Install for All Users radio button, then click the Finish button.](http://i.imgur.com/ymw4iSs.png)
+
 -Press the **Install** button to load the plugin.
 ![Press the Install button to load the plugin.](http://i.imgur.com/3hCnkJQ.png)
+
 -And press the **Restart Vuze Now** button to complete the plugin integration.
 ![And press the Restart Vuze Now button to complete the plugin integration.](http://i.imgur.com/Ejp8VYW.png)
 
