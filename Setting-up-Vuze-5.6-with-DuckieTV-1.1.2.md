@@ -38,8 +38,26 @@ Once you have installed Vuze Bittorrent (I recommend using the *custom* option s
 
 Now we can
 ###access the Web Ui configuration page.###
--
-![]()
+- Click on the **Tools** menu entry
+![Click on the Tools menu entry](http://i.imgur.com/Q5JOt5f.png)
+
+- And select **Options**
+![And select Options](http://i.imgur.com/yEG0wly.png)
+
+- Click on the **Arrow** next to the Plugins** option to expand the plugins options list
+![Click on the Arrow next to the Plugins option to expand the plugins options list](http://i.imgur.com/ibNEzmd.png)
+
+- And scroll down to the **HTML Web UI** and click on that entry
+![And scroll down to the HTML Web UI and click on that entry](http://i.imgur.com/2hIFB3J.png)
+
+- Tick the **Enable Password** check box
+![Tick the Enable Password check box](http://i.imgur.com/YLLyUeh.png)
+
+- And enter a **Username** and **Password**
+![And enter a Username and Password](http://i.imgur.com/at7Mma0.png)
+
+- Click on the **Save** button, and then you can return to the **My torrents** tab
+![Click on the Save button, then you can return to the My torrents tab](http://i.imgur.com/yuvyk08.png)
 
 Start-up DuckieTV and
 ###configure the Vuze client.###
