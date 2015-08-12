@@ -18,8 +18,8 @@ Once you have installed qBitTorrent, start it up and
 - Enable the Web Ui Interface by clicking the **check-box**
 ![Enable the Web Ui Interface by clicking the check-box](http://i.imgur.com/eflFb6L.png)
 
-- Enter a **UserId** and **Password**
-![Enter a UserId and Password](http://i.imgur.com/2Bun4OY.png)
+- Enter a **Username** and **Password**
+![Enter a Username and Password](http://i.imgur.com/2Bun4OY.png)
 
 - Click the **Apply** and **OK** buttons
 ![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
@@ -41,8 +41,8 @@ Start-up DuckieTV and
 - Click on the **qBitTorrent 3.2+ integration** button
 ![Click on the qBitTorrent 3.2+ integration button](http://i.imgur.com/Dxk1HQs.png)
 
-- Enter the same **userId** and **password** that you used on qBitTorrent
-![Enter the same userId and password that you used on qBitTorrent](http://i.imgur.com/IeMFZGL.png)
+- Enter the same **username** and **password** that you used on qBitTorrent
+![Enter the same username and password that you used on qBitTorrent](http://i.imgur.com/IeMFZGL.png)
 
 - Click on the **Test and Save** button
 ![Click on the Test and Save button](http://i.imgur.com/mHgFJfc.png)
