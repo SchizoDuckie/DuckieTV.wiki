@@ -25,7 +25,7 @@ Once you have installed qBitTorrent, start it up and
 ![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
 
 Start-up DuckieTV and
-###configure the DuckieTV qBitTorrent client Integration Settings.###
+###configure the DuckieTV qBitTorrent 3.2+ Integration.###
 - Startup DuckieTV and click on the **Settings** Icon
 ![Startup DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
 
