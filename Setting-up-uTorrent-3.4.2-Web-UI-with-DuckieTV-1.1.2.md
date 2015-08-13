@@ -1,43 +1,55 @@
 ![Page under construction](http://i.imgur.com/0tvePNZ.png)
 
 
-This is a step by step guide on how to set up **&micro;Torrent 3.4.2+** with **DuckieTV**.
+This is a step by step guide on how to set up **&micro;Torrent 3.4.2+ Web UI** with **DuckieTV**.
 This guide is based on my installation on a **Windows 7** platform of **&micro;Torrent**, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
-&micro;Torrent **3.4.2** *or newer*. [Get the latest version at the official download site here]()
+&micro;Torrent **3.4.2** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed **&micro;Torrent**, start it up and
 
-###access the Remote Control configuration page.###
-- Click on the **Edit** menu entry and select **Preferences**
-![Click on the Edit menu entry and select Preferences]()
+###access the Web UI configuration page.###
+- Click on the **Options** menu entry and select **Preferences**
+![Click on the Options menu entry and select Preferences](http://i.imgur.com/nwYP02z.png)
+
+- Now click on **Advanced** to expand the list
+![Now click on Advanced to expand the list](http://i.imgur.com/Rn9nUqG.png)
+
+- And then click on **Web UI** to bring up its configuration panel
+![And then click on Web UI to bring up its configuration panel](http://i.imgur.com/BZfxEfw.png)
+
+- Click on the **Enable Web UI** check box and then enter a **Username** and **Password**
+![Click on the Enable Web UI check box and then enter a Username and Password](http://i.imgur.com/gTUgKlV.png)
+
+- Now click on the **Apply** and **OK** buttons to save your settings.
+![Now click on the Apply and OK buttons to save your settings.](http://i.imgur.com/WgSib2k.png)
 
 Start up **DuckieTV** and
 ###configure the DuckieTV &micro;Torrent Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![Start up DuckieTV and click on the Settings Icon]()
+![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/jW1va34.png)
 
 - And then click on the **Torrent** button
-![And then click on the Torrent button]()
+![And then click on the Torrent button](http://i.imgur.com/ZIr1skY.png)
 
-- Now click on the **&micro;Torrent** radio button
-![Now click on the &micro;Torrent radio button]()
+- Now click on the **&micro;Torrent Web UI** radio button
+![Now click on the &micro;Torrent Web UI radio button](http://i.imgur.com/LiBicIG.png)
 
-- And then click on the **Reload DuckieTV to use &micro;Torrent** button
-![And then click on the Reload DuckieTV to use &micro;Torrent button]()
+- And then click on the **Reload DuckieTV to use &micro;Torrent Web UI** button
+![And then click on the Reload DuckieTV to use &micro;Torrent Web UI button](http://i.imgur.com/NiA8yi8.png)
 
-- Next, click on the **&micro;Torrent Integration** button
-![Next click on the &micro;Torrent Integration button]()
+- Next, click on the **&micro;Torrent Web UI Integration** button
+![Next click on the &micro;Torrent Web UI Integration button](http://i.imgur.com/7BNx9YN.png)
 
-- Enter the same **Username** and **Password** that you used on the &micro;Torrent **Remote Control** settings page
-![Enter the same Username and Password that you used on the &micro;Torrent Remote Control settings page]()
+- Enter the same **Username** and **Password** that you used on the &micro;Torrent **Web UI** settings page
+![Enter the same Username and Password that you used on the &micro;Torrent Web UI settings page](http://i.imgur.com/wPskbyF.png)
 
 - And press the **Test and Save** button
-![And press the **Test and Save** button]()
+![And press the **Test and Save** button](http://i.imgur.com/3fA7Kv3.png)
 
 - you are connected!
 ![you are connected!]()
