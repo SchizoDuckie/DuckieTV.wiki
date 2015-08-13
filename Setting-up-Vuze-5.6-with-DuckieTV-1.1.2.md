@@ -11,7 +11,7 @@ Azureus HTML **WebUI 0.6.x** *or newer*. [Installed using the Vuze Plugin manage
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed Vuze Bittorrent (I recommend using the *custom* option so you can *decline* all the additional *giftware*), you next need to install the Web UI plugin. So Start Vuze up, and
+Once you have installed Vuze Bittorrent (I recommend using the *customize* option so you can *decline* all the additional *giftware*), you next need to install the Web UI plugin. So Start Vuze up, and
 
 ###access the Vuze Plugin Manager.###
 - Click on the **Plugin** menu entry
@@ -63,7 +63,7 @@ Now we can
 ![Click on the Save button](http://i.imgur.com/uAWEn7V.png)
 
 Start-up DuckieTV and
-###configure the Vuze client.###
+###configure the DuckieTV Vuze Integration.###
 - Start-up DuckieTV and click on the **Settings** Icon
 ![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/pVGwh66.png)
 
