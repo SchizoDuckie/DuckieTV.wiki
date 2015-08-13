@@ -1,19 +1,17 @@
-![Page under construction](http://i.imgur.com/0tvePNZ.png)
-
 This is a step by step guide on how to set up **Transmission 2.84+** with **DuckieTV**.
 This guide is based on my installation on a **Windows 7** platform of **Transmission-Qt**, the windows flavour of **Transmission**, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
-Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) [And **Windows** version at the official download site here](http://sourceforge.net/projects/trqtw/)
+Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](http://sourceforge.net/projects/trqtw/)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed **Transmission**, start it up and
 
-###access the Web Ui configuration page.###
+###access the Remote Control configuration page.###
 - Click on the **Edit** menu entry and select **Preferences**
-![Click on the Edit menu entry and select **Preferences](http://i.imgur.com/irpOIce.png)
+![Click on the Edit menu entry and select Preferences](http://i.imgur.com/irpOIce.png)
 
 - Click on the **Remote** tab to bring up the **Remote Control** panel
 ![Click on the Remote tab to bring up the Remote Control panel](http://i.imgur.com/NNuDUnb.png)
@@ -24,10 +22,10 @@ Once you have installed **Transmission**, start it up and
 - Enter a **Username** and **Password** and then click the **Close** button
 ![Enter a Username and Password and then click the Close button](http://i.imgur.com/prs14Qz.png)
 
-Start-up **DuckieTV** and
-###configure the DuckieTV Vuze Integration.###
-- Start-up DuckieTV and click on the **Settings** Icon
-![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/fopVA7B.png)
+Start up **DuckieTV** and
+###configure the DuckieTV Transmission Integration.###
+- Start up DuckieTV and click on the **Settings** Icon
+![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/fopVA7B.png)
 
 - And then click on the **Torrent** button
 ![And then click on the Torrent button](http://i.imgur.com/76TAYZ3.png)
