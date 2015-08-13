@@ -62,10 +62,10 @@ Now we can
 - Click on the **Save** button
 ![Click on the Save button](http://i.imgur.com/uAWEn7V.png)
 
-Start-up DuckieTV and
+Start up **DuckieTV** and
 ###configure the DuckieTV Vuze Integration.###
-- Start-up DuckieTV and click on the **Settings** Icon
-![Start-up DuckieTV and click on the Settings Icon](http://i.imgur.com/pVGwh66.png)
+- Start up DuckieTV and click on the **Settings** Icon
+![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/pVGwh66.png)
 
 - And then click on the **Torrent** button
 ![And then click on the Torrent button](http://i.imgur.com/4Wjhr9B.png)
@@ -85,11 +85,11 @@ Start-up DuckieTV and
 - 
 ![]()
 
-If all went well, you should see a green dot next the the Vuze Icon on the left hand side.
+If all went well, you should see a green dot next the the **DuckieTV Vuze Icon** on the left hand side.
 
 ###Problems?###
-- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the DuckieTV **Vuze icon** on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both Vuze and DuckieTV and starting them up again. Then click on the DuckieTV **Vuze icon** to try establishing a connection.
-- Still not connected? Check the DuckieTV console log for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Vuze icon** on the left. This will retry the connection attempt.
+- If the connection is still not established, try closing both **Vuze** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Vuze icon** to try establishing a connection.
+- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
-and feel free to raise a ticket on GitHub [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on Reddit [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
