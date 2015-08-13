@@ -6,7 +6,7 @@ This guide is based on my installation on the **Windows 7** platform, but this g
 ###Pre requisites:###
 Vuze Bittorrent **5.6.x.x** *or newer*. [Get the latest version at the official download site here](https://www.vuze.com/)
 
-Azureus HTML **WebUI 0.6.x** *or newer*. [Installed using the Vuze Plugin manager, described below.]() 
+Azureus HTML WebUI **0.6.x** *or newer*. [Installed using the Vuze Plugin manager, described below.]() 
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
