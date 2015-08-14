@@ -21,10 +21,12 @@ Once you have installed **Deluge**, we need to
 Now we can 
 ###access the Web Ui configuration page.###
 
-- Access the **Web UI** settings page by clicking on the **Web UI** entry in the **Categories** list
+- Access the **Web UI** settings page by clicking on 
+ the **Web UI** entry in the **Categories** list
 ![Access the Web UI settings page by clicking on the Web UI entry in the Categories list](http://i.imgur.com/eoV4kS4.png)
 
-- Enable the **Web Interface** by clicking on its **check box**, then click on the **Apply** and **OK** buttons.
+- Enable the **Web Interface** by clicking on its **check box**,
+ then click on the **Apply** and **OK** buttons.
 ![Enable the Web Interface by clicking on its check box, then click on the Apply and OK buttons](http://i.imgur.com/9jbgVSx.png)
 
 Start up **DuckieTV** and
@@ -44,7 +46,7 @@ Start up **DuckieTV** and
 - Next, click on the **Deluge Integration** button
 ![Next click on the Deluge Integration button](http://i.imgur.com/oKbsaH9.png)
 
-- if you want the change the default Deluge Web UI password, read the FAQ [here](http://dev.deluge-torrent.org/wiki/Faq#WebUI1)
+- if you want the change the default Deluge **Web UI password**, read the **FAQ** [here](http://dev.deluge-torrent.org/wiki/Faq#WebUI1)
 
 - Now click on the **Test and Save** button
 ![Now click on the Test and Save button](http://i.imgur.com/Lh61YqW.png)
