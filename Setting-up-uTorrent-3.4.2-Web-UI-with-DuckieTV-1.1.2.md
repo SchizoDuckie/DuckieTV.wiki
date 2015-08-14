@@ -22,7 +22,7 @@ Once you have installed **&micro;Torrent**, start it up and
 - Click on the **Enable Web UI** check box and then enter a **Username** and **Password**
 ![Click on the Enable Web UI check box and then enter a Username and Password](http://i.imgur.com/gTUgKlV.png)
 
-- Next, enable the **Alternative Listening Port** by clicking on the check box, and necessary, set the port to **8080** if it is not this already.
+- Next, enable the **Alternative Listening Port** by clicking on the check box, and set the port to **8080** if it is not this already.
 ![Next, enable the Alternative Listening Port by clicking on the check box](http://i.imgur.com/oJZnw4I.png)
 
 - Now click on the **Apply** and **OK** buttons to save your settings.
