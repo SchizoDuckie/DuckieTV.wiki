@@ -1,5 +1,3 @@
-![Page under construction](http://i.imgur.com/0tvePNZ.png)
-
 This is a step by step guide on how to set-up **Tixati 2.16+** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
