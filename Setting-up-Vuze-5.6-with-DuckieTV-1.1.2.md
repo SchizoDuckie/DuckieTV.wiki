@@ -80,10 +80,13 @@ Start up **DuckieTV** and
 ![Next click on the Vuze Integration button](http://i.imgur.com/deBWtie.png)
 
 - Enter the same **Username** and **Password** that you used on the Vuze **HTML Web UI** settings page
-![Enter the same Username and Password that you used on the Vuze HTML Web UI settings page](http://i.imgur.com/on4dYqV.png)
+![Enter the same Username and Password that you used on the Vuze HTML Web UI settings page](http://i.imgur.com/SNhLgPl.png)
 
-- 
-![]()
+- Now click on the **Test and Save** button
+![Now click on the Test and Save button](http://i.imgur.com/VMJtK2z.png)
+
+- You are connected
+![You are connected]()
 
 If all went well, you should see a green dot next the the **DuckieTV Vuze Icon** on the left hand side.
 
