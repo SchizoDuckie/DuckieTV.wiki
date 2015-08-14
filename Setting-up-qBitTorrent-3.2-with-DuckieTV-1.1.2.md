@@ -13,11 +13,11 @@ Once you have installed **qBitTorrent**, start it up and
 - Click on **Tools**, and select **Options**
 ![Click on Tools, and select Options](http://i.imgur.com/bXbWH7l.png)
 
-- Click on the **Web Ui Icon**
-![Click on the Web Ui Icon](http://i.imgur.com/cY4IVZf.png)
+- Click on the **Web UI Icon**
+![Click on the Web UI Icon](http://i.imgur.com/cY4IVZf.png)
 
-- Enable the Web Ui Interface by clicking the **check-box** and enter a **Username** and **Password**
-![Enable the Web Ui Interface by clicking the check-box and enter a Username and Password](http://i.imgur.com/c6YkD5J.png)
+- Enable the Web UI Interface by clicking the **check-box** and enter a **Username** and **Password**
+![Enable the Web UI Interface by clicking the check-box and enter a Username and Password](http://i.imgur.com/c6YkD5J.png)
 
 - Click the **Apply** and **OK** buttons
 ![Click the Apply and OK buttons](http://i.imgur.com/yX22iRc.png)
