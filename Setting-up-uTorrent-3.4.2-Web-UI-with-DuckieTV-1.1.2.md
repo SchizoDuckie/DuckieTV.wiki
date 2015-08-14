@@ -56,7 +56,7 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **&micro;Torrent Web UI Icon** on the left hand side.
 
 ###Problems?###
-- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV &micro;Torrent icon** on the left. This will retry the connection attempt.
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV &micro;Torrent Web UI icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV &micro;Torrent Web UI icon** to try establishing a connection.
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
