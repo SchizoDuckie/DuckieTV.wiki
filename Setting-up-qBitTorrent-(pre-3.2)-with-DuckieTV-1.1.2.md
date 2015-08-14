@@ -1,3 +1,6 @@
+![Page under construction](http://i.imgur.com/0tvePNZ.png)
+
+
 This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
