@@ -1,6 +1,3 @@
-![Page under construction](http://i.imgur.com/0tvePNZ.png)
-
-
 This is a step by step guide on how to set up **&micro;Torrent 3.4.2+ Web UI** with **DuckieTV**.
 This guide is based on my installation on a **Windows 7** platform of **&micro;Torrent**, but this guide should hold true across the other platforms (more or less).
 
@@ -24,6 +21,9 @@ Once you have installed **&micro;Torrent**, start it up and
 
 - Click on the **Enable Web UI** check box and then enter a **Username** and **Password**
 ![Click on the Enable Web UI check box and then enter a Username and Password](http://i.imgur.com/gTUgKlV.png)
+
+- Next, enable the **Alternative Listening Port** by clicking on the check box, and necessary, set the port to **8080** if it is not this already.
+![Next, enable the Alternative Listening Port by clicking on the check box](http://i.imgur.com/oJZnw4I.png)
 
 - Now click on the **Apply** and **OK** buttons to save your settings.
 ![Now click on the Apply and OK buttons to save your settings.](http://i.imgur.com/WgSib2k.png)
@@ -52,12 +52,12 @@ Start up **DuckieTV** and
 ![And press the **Test and Save** button](http://i.imgur.com/3fA7Kv3.png)
 
 - you are connected!
-![you are connected!]()
-If all went well, you should see a green dot next to the **&micro;Torrent Icon** on the left hand side.
+![you are connected!](http://i.imgur.com/J89f7Tq.png)
+If all went well, you should see a green dot next to the **&micro;Torrent Web UI Icon** on the left hand side.
 
 ###Problems?###
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV &micro;Torrent icon** on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV &micro;Torrent icon** to try establishing a connection.
+- If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV &micro;Torrent Web UI icon** to try establishing a connection.
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
