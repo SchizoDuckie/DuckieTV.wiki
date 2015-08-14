@@ -1,5 +1,3 @@
-![Page under construction](http://i.imgur.com/0tvePNZ.png)
-
 This is a step by step guide on how to set-up **Vuze Bittorrent 5.6+** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
@@ -86,7 +84,7 @@ Start up **DuckieTV** and
 ![Now click on the Test and Save button](http://i.imgur.com/VMJtK2z.png)
 
 - You are connected
-![You are connected]()
+![You are connected](http://i.imgur.com/vKbvW3q.png)
 
 If all went well, you should see a green dot next the the **DuckieTV Vuze Icon** on the left hand side.
 
