@@ -3,7 +3,7 @@ If you have a version of qBitTorrent at 3.2 or newer, see the [Setting up qBitTo
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
-qBitTorrent **prior to 3.2.1**.
+qBitTorrent **prior to 3.2**.
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
