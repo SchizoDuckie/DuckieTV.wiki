@@ -22,7 +22,7 @@ Once you have installed **qBitTorrent**, start it up and
 - Click the **Apply** and **OK** buttons
 ![Click the Apply and OK buttons](http://i.imgur.com/5yeOAQD.png)
 
-Start up DuckieTV and
+Start up **DuckieTV** and
 ###configure the DuckieTV qBitTorrent Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
 ![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/ktxtuqM.png)
