@@ -48,7 +48,7 @@ Start up **DuckieTV** and
 - You are connected.
 ![You are connected.](http://i.imgur.com/TkjAFRL.png)
 
-If all went well, you should see a green dot next the the qBitTorrent Icon on the left hand side.
+If all went well, you should see a green dot next to the qBitTorrent Icon on the left hand side.
 
 ###Problems?###
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the DuckieTV **qBitTorrent icon** on the left. This will retry the connection attempt.
