@@ -52,7 +52,7 @@ Start up **DuckieTV** and
 - You are connected
 ![You are connected](http://i.imgur.com/CgotfYZ.png)
 
-If all went well, you should see a green dot next the the **DuckieTV Deluge Icon** on the left hand side.
+If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side.
 
 ###Problems?###
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Deluge icon** on the left. This will retry the connection attempt.
