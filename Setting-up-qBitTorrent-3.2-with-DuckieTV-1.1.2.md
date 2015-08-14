@@ -1,4 +1,5 @@
 This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV.
+If you are using a version of qBitTorrent prior to 3.2, then see the [Setting up qBitTorrent (pre 3.2) with DuckieTV 1.1.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV-1.1.2) guide.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
@@ -10,23 +11,20 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 Once you have installed **qBitTorrent**, start it up and
 ###access the Web Ui configuration page.###
 - Click on **Tools**, and select **Options**
-![Click on Tools, and select Options](http://i.imgur.com/3LRnqSa.png)
+![Click on Tools, and select Options](http://i.imgur.com/bXbWH7l.png)
 
 - Click on the **Web Ui Icon**
-![Click on the Web Ui Icon](http://i.imgur.com/Cl7QfQz.png)
+![Click on the Web Ui Icon](http://i.imgur.com/cY4IVZf.png)
 
-- Enable the Web Ui Interface by clicking the **check-box**
-![Enable the Web Ui Interface by clicking the check-box](http://i.imgur.com/eflFb6L.png)
-
-- Enter a **Username** and **Password**
-![Enter a Username and Password](http://i.imgur.com/2Bun4OY.png)
+- Enable the Web Ui Interface by clicking the **check-box** and enter a **Username** and **Password**
+![Enable the Web Ui Interface by clicking the check-box and enter a Username and Password](http://i.imgur.com/c6YkD5J.png)
 
 - Click the **Apply** and **OK** buttons
-![Click the Apply and OK buttons](http://i.imgur.com/PYYWKvt.png)
+![Click the Apply and OK buttons](http://i.imgur.com/yX22iRc.png)
 
-Start up DuckieTV and
+Start up **DuckieTV** and
 ###configure the DuckieTV qBitTorrent 3.2+ Integration.###
-- Start up DuckieTV and click on the **Settings** Icon
+- Start up **DuckieTV** and click on the **Settings** Icon
 ![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/d5R0M1x.png)
 
 - Click on the **Torrent** button
@@ -50,11 +48,11 @@ Start up DuckieTV and
 - You are connected.
 ![You are connected.](http://i.imgur.com/tdTLQw2.png)
 
-If all went well, you should see a green dot next the the qBitTorrent Icon on the left hand side.
+If all went well, you should see a green dot next the the **DuckieTV qBitTorrent Icon** on the left hand side.
 
 ###Problems?###
-- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the DuckieTV **qBitTorrent 3.2+ icon** on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both qBitTorrent 3.2+ and DuckieTV and starting them up again. Then click on the **DuckieTV qBitTorrent 3.2+ icon** to try establishing a connection.
-- Still not connected? Check the DuckieTV console log for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 3.2+ icon** on the left. This will retry the connection attempt.
+- If the connection is still not established, try closing both **qBitTorrent 3.2+** and **DuckieTV** and starting them up again. Then click on the **DuckieTV qBitTorrent 3.2+ icon** to try establishing a connection.
+- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
 ![Errors](http://i.imgur.com/5HfVWcz.png) 
-and feel free to raise a ticket on GitHub [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on Reddit [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
