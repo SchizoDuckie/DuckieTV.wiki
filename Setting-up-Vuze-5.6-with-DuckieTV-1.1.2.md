@@ -18,7 +18,7 @@ Once you have installed **Vuze Bittorrent** (I recommend using the *customize* o
 - Click on the **Next** button
 ![](http://i.imgur.com/7tndSj3.png)
 
-- Scroll down until you find the **Vuze Web Remote** entry, enable it by clicking its **check box** and then press the **Next** button
+- Scroll down until you find the **Vuze Web Remote** entry, click its **check box** to select it, and then press the **Next** button
 ![](http://i.imgur.com/aeiOwsx.png)
 
 - Click on the **Install for All Users** radio button, then click the **Finish** button.
