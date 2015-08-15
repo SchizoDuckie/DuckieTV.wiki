@@ -10,7 +10,7 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 Once you have installed **Transmission**, start it up and
 
 ###access the Remote Control configuration page.###
-- Click on the **Edit** menu entry and select **Preferences**
+- Click on the **Edit** menu and select the **Preferences** entry
 ![](http://i.imgur.com/irpOIce.png)
 
 - Click on the **Remote** tab to bring up the **Remote Control** panel
