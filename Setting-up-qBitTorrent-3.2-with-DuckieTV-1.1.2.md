@@ -45,7 +45,7 @@ Start up **DuckieTV** and
 - Click on the **Test and Save** button
 ![](http://i.imgur.com/mHgFJfc.png)
 
-- You are connected.
+- You are connected!
 ![](http://i.imgur.com/tdTLQw2.png)
 
 If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side.
