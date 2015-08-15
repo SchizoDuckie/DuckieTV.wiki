@@ -49,7 +49,7 @@ Start up **DuckieTV** and
 - Now click on the **Test and Save** button
 ![](http://i.imgur.com/Lh61YqW.png)
 
-- You are connected
+- You are connected!
 ![](http://i.imgur.com/CgotfYZ.png)
 
 If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side.
