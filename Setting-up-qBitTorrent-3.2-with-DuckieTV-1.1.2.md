@@ -10,7 +10,7 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 
 Once you have installed **qBitTorrent**, start it up and
 ###access the Web Ui configuration page.###
-- Click on **Tools**, and select **Options**
+- Click on the **Tools** menu, and select the **Options** entry
 ![](http://i.imgur.com/bXbWH7l.png)
 
 - Click on the **Web UI Icon**
