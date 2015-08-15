@@ -9,7 +9,7 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 
 Once you have installed **Deluge**, we need to 
 ###enable the Web UI plugin.###
-- Click on **Edit** menu and select **Preferences** 
+- Click on **Edit** menu and select **Preferences**
 ![](http://i.imgur.com/Ti9qDby.png)
 
 - Scroll down the **Categories** list, and click on the **Plugins** entry
