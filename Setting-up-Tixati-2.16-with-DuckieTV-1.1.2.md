@@ -39,7 +39,7 @@ Start up **DuckieTV** and
 - when the **Authentication Required** Chrome pop-up appears, enter the Tixati Web Interface **Username** and **Password** and click on the **Log In** button
 ![](http://i.imgur.com/8Ie27WW.png)
 
-- You are connected
+- You are connected!
 ![](http://i.imgur.com/Cb0AvTF.png)
 
 If all went well, you should see a green dot next to the **DuckieTV Tixati Icon** on the left hand side.
