@@ -15,76 +15,69 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 Once you have installed **Vuze Bittorrent** (I recommend using the *customize* option so you can *decline* all the additional *giftware*), you next need to install the **Web UI plugin**. So Start **Vuze** up, and
 
 ###access the Vuze Plugin Manager.###
-- Click on the **Plugin** menu entry
-![Click on the Plugin menu entry]()
-
-- And select the **Installation Wizard**
-![And select the Installation Wizard]()
+- Click on the **Plugin** menu entry and select the **Installation Wizard**
+![](http://i.imgur.com/mVh98bB.png)
 
 - Click on the **Next** button
-![Click on the Next button]()
+![](http://i.imgur.com/7tndSj3.png)
 
-- Scroll down until you find the Azureus HTML WebUI, enable it by clicking its **check box** and press the **Next** button
-
-![Scroll down until you find the Azureus HTML WebUI, enable it by clicking its check box and press the Next button]()
+- Scroll down until you find the **Vuze Web Remote** entry, enable it by clicking its **check box** and then press the **Next** button
+![](http://i.imgur.com/aeiOwsx.png)
 
 - Click on the **Install for All Users** radio button, then click the **Finish** button.
-![Click on the Install for All Users radio button, then click the Finish button.]()
+![](http://i.imgur.com/hFIBvDW.png)
 
 - Press the **Install** button to load the plugin.
-![Press the Install button to load the plugin.](
+![](http://i.imgur.com/82PSlvX.png)
 
 - And press the **Restart Vuze Now** button to complete the plugin integration.
-![And press the Restart Vuze Now button to complete the plugin integration.]()
+![](http://i.imgur.com/N1AR8xs.png)
 
 Now we can
-###access the Web Ui configuration page.###
-- Click on the **Tools** menu entry
-![Click on the Tools menu entry](http://i.imgur.com/Q5JOt5f.png)
-
-- And select **Options**
-![And select Options](http://i.imgur.com/yEG0wly.png)
+###access the Vuze Web Remote settings page.###
+- Click on the **Tools** menu and select the **Options** entry
+![](http://i.imgur.com/4wNbZeQ.png)
 
 - Click on the **Arrow** next to the **Plugins** option to expand the list
-![Click on the Arrow next to the Plugins option to expand the list]()
+![](http://i.imgur.com/3UWJgAD.png)
 
 - And scroll down to the **Vuze Web Remote** and click on that entry
-![And scroll down to the Vuze Web Remote and click on that entry]()
+![](http://i.imgur.com/pEoCNcj.png)
 
-- Tick the **Enable Password** check box
-![Tick the Enable Password check box]()
+- Click the **Enable** check box to activate the plugin
+![](http://i.imgur.com/7yVleI0.png)
 
-- And enter a **Username** and **Password**
-![And enter a Username and Password]()
+- then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**
+![](http://i.imgur.com/onbqZ7b.png)
 
 - Click on the **Save** button
-![Click on the Save button]()
+![](http://i.imgur.com/YeGNLHj.png)
 
 Start up **DuckieTV** and
 ###configure the DuckieTV Vuze Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![Start up DuckieTV and click on the Settings Icon](http://i.imgur.com/pVGwh66.png)
+![](http://i.imgur.com/pVGwh66.png)
 
 - And then click on the **Torrent** button
-![And then click on the Torrent button](http://i.imgur.com/4Wjhr9B.png)
+![](http://i.imgur.com/4Wjhr9B.png)
 
 - Now click on the **Vuze** radio button
-![Now click on the Vuze radio button](http://i.imgur.com/KltACs7.png)
+![](http://i.imgur.com/KltACs7.png)
 
 - And then click on the **Reload DuckieTV to use Vuze** button
-![And then click on the Reload DuckieTV to use Vuze button](http://i.imgur.com/V8o8j27.png)
+![](http://i.imgur.com/V8o8j27.png)
 
 - Next, click on the **Vuze Integration** button
-![Next click on the Vuze Integration button](http://i.imgur.com/deBWtie.png)
+![](http://i.imgur.com/deBWtie.png)
 
 - Enter the same **Username** and **Password** that you used on the Vuze **HTML Web UI** settings page
-![Enter the same Username and Password that you used on the Vuze HTML Web UI settings page](http://i.imgur.com/SNhLgPl.png)
+![](http://i.imgur.com/SNhLgPl.png)
 
 - Now click on the **Test and Save** button
-![Now click on the Test and Save button](http://i.imgur.com/VMJtK2z.png)
+![](http://i.imgur.com/VMJtK2z.png)
 
-- You are connected
-![You are connected](http://i.imgur.com/vKbvW3q.png)
+- You are connected!
+![](http://i.imgur.com/vKbvW3q.png)
 
 If all went well, you should see a green dot next the the **DuckieTV Vuze Icon** on the left hand side.
 
@@ -92,5 +85,5 @@ If all went well, you should see a green dot next the the **DuckieTV Vuze Icon**
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Vuze icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Vuze** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Vuze icon** to try establishing a connection.
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
-![Errors](http://i.imgur.com/5HfVWcz.png) 
+![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
