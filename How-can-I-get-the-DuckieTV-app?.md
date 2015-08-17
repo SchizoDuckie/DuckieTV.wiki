@@ -1,4 +1,4 @@
-The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Extension and as Stand-Alone binaries for Windows, Linux and Mac, and you can also try the basic features on the online version. 
+The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Extension and as Stand-Alone binaries for Windows, Linux, Mac and Android, and you can also try the basic features on the online version. 
 
 Install DuckieTV Standalone
 -------------------------------------------
