@@ -1,4 +1,4 @@
-# Welcome to the DuckieTV wiki!
+# Welcome to the ![](https://github.com/SchizoDuckie/DuckieTV/blob/angular/img/duckietv.png?16) DuckieTV wiki!
 
 Created by ![](https://avatars2.githubusercontent.com/u/111710?v=3&s=16) [SchizoDuckie](https://github.com/SchizoDuckie) the DuckieTV App takes care of TV-Show addicts by providing a personalized TV-Show calendar. DuckieTV makes sure the information is always up-to-date and gives you an integrated blocking-resistant torrent search to help you get to the right download as easy as possible.
 
