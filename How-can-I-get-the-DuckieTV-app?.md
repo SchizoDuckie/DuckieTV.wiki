@@ -5,7 +5,7 @@ Install DuckieTV Standalone
 As of v0.81, DuckieTV is available as a standalone build (no Chrome required).
 
 * [Get the latest release direct from GitHub here](https://github.com/SchizoDuckie/DuckieTV/releases/)
-* [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/#download)
+* [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
 Install DuckieTV For Chrome
 ---------------------------
