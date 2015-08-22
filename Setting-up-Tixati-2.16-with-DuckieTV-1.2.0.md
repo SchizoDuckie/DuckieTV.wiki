@@ -1,6 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-# in progress: adjustments following resolution of issue [#530](https://github.com/SchizoDuckie/DuckieTV/issues/530)
-
 This is a step by step guide on how to set-up **Tixati 2.16+** with DuckieTV **1.2.0**.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
@@ -31,19 +28,28 @@ Note the **/** separating the username and password, a requirement for this pane
 Start up **DuckieTV** and
 ###configure the DuckieTV Tixati Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/no9A2x9.png)
+![](http://i.imgur.com/eSzBDn5.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/YGIfolg.png)
+![](http://i.imgur.com/khn7rSZ.png)
 
-- Now click on the **Tixati** radio button
-![](http://i.imgur.com/tTWS3nP.png)
+- Now click on the **Tixati** button
+![](http://i.imgur.com/E25ywQb.png)
 
-- when the **Authentication Required** Chrome pop-up appears, enter the Tixati Web Interface **Username** and **Password** and click on the **Log In** button
-![](http://i.imgur.com/8Ie27WW.png)
+- Click on the **Reload DuckieTV to use Tixati** button
+![](http://i.imgur.com/nrpKe10.png)
+
+- And then click on the **Tixati Integration** button
+![](http://i.imgur.com/dvxJj1J.png)
+
+- Now enter the **Username** and **Password** that you previously set up on Tixati
+![](http://i.imgur.com/tPdbv9P.png)
+
+- And click on the **Test and Save** button
+![](http://i.imgur.com/V0lbJTf.png)
 
 - You are connected!
-![](http://i.imgur.com/Cb0AvTF.png)
+![](http://i.imgur.com/ceibE2P.png)
 
 If all went well, you should see a green dot next to the **DuckieTV Tixati Icon** on the left hand side.
 
