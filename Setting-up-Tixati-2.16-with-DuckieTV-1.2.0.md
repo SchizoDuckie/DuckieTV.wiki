@@ -1,4 +1,4 @@
-http://i.imgur.com/0tvePNZ.png
+![]http://i.imgur.com/0tvePNZ.png
 # in progress: adjustments following resolution of issue [#530](https://github.com/SchizoDuckie/DuckieTV/issues/530)
 
 This is a step by step guide on how to set-up **Tixati 2.16+** with DuckieTV **1.2.0**.
