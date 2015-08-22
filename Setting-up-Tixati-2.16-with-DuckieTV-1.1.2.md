@@ -1,10 +1,11 @@
-This is a step by step guide on how to set-up **Tixati 2.16+** with DuckieTV.
+This is a step by step guide on how to set-up **Tixati 2.16+** with DuckieTV 1.1.2.
+If you are using a newer version of DuckieTV then use this wiki [Setting-up-Tixati-2.16-with-DuckieTV-1.2.0](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Tixati-2.16-with-DuckieTV-1.2.0).
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
 ###Pre requisites:###
 Tixati **2.xx** *or newer*. [Get the latest version at the official download site here](http://www.tixati.com/download/)
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.2**.
 
 Once you have installed **Tixati**, we need to 
 ###access the Web Interface settings page.###
