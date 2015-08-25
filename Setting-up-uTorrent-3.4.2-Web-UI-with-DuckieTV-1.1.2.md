@@ -29,7 +29,7 @@ Once you have installed **&micro;Torrent**, start it up and
 ![](http://i.imgur.com/WgSib2k.png)
 
 Start up **DuckieTV** and
-###configure the DuckieTV &micro;Torrent Integration.###
+###configure the DuckieTV &micro;Torrent Web UI Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
 ![](http://i.imgur.com/jW1va34.png)
 
