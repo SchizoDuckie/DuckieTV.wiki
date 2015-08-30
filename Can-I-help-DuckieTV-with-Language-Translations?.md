@@ -7,8 +7,9 @@ We would especially love to have our French, Japanese, Korean, Russian, Swedish,
 
 **Languages that have been translated so far:**
 * Dutch     by Schizoduckie
-* Italian   by lamaresh, Gabri3l
+* French    by Tra-Vis
 * German    by mertenhanisch, Stormfighter
+* Italian   by lamaresh, Gabri3l
 * Romanian  by honeybunny from Addic7ed
 * Slovenian by CosmoKramer
 * Spanish   by Turingoo
