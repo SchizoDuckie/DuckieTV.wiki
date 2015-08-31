@@ -57,7 +57,7 @@ If you would rather keep the Databases separate then you need to
 - Find the program **NWJS** and launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
-If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
+**(1)** If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
 - At the **You have no Series yet!** page, click the **You can also Import a Backup** button
 ![](http://i.imgur.com/GibvNjr.png)
 - and click on the **Choose a Backup to Load** button
@@ -67,4 +67,4 @@ If you changed the *DEV* Database location, you will want to Import your backup 
 - and wait until the import is complete.
 
 
-*DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
