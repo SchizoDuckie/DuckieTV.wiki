@@ -3,15 +3,15 @@
 ###References###
 In this guide, I will be using:
 
- *PROD* to refer to the Production Standalone DuckieTV version, and
+ *PROD* to refer to the *Production Standalone DuckieTV* version, and
 
- *DEV* to refer to the Development Standalone DuckieTV version, to save my aching fingers some pain ;-)
+ *DEV* to refer to the *Development Standalone DuckieTV* version, to save my aching fingers some work ;-)
 
 ###Installation###
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
-**Fair warning:** *DEV* a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
+**Fair warning:** *DEV* is a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
 
 
 This is a step by step guide on how to install the latest *DEV* version for Windows.
@@ -39,8 +39,8 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 
 ###Extracting the archives###
 - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
-- and do the same for the **nwjs-v\*-\*.\*** archive.
-- now copy all the files from the **nwjs-v\*-\*-\*** folder to the **DuckieTV-angular** folder.
+- and do the same for the **nwjs-v\*-\*.\*_** archive.
+- now copy all the files from the **nwjs-v\*-\*-\*_** folder to the **DuckieTV-angular** folder.
 
 ###Using prior Databases###
 If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
