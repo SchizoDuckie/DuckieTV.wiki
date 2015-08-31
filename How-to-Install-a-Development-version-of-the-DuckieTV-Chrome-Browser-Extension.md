@@ -1,5 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 ###References###
 In this guide, I will be using:
 
@@ -51,7 +49,7 @@ OR to
 Now we can
 ###Load the Browser Extension###
 - Start by clicking on the Chrome Browser Customize menu button (also know as the Hamburger button)
-![](http://i.imgur.com/UOrf9Gs.png)
+![](http://i.imgur.com/4soy5Df.png)
 - And scroll down the list to **More Tools** and select the **Extensions** menu entry
 ![](http://i.imgur.com/QHfJuPC.png)
 - now click on the **Developer Mode** check box
