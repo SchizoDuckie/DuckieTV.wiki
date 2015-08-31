@@ -67,4 +67,4 @@ If you would rather keep the Databases separate then you need to
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want the continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
