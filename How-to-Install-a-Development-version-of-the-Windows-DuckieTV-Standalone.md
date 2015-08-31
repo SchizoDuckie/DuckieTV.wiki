@@ -2,16 +2,21 @@
 
 ###References###
 In this guide, I will be using:
+
  *PROD* to refer to the Production Standalone DuckieTV version, and
+
  *DEV* to refer to the Development Standalone DuckieTV version, to save my aching fingers some pain ;-)
 
 
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
+
 **Fair warning:** *DEV* a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
+
 
 This is a step by step guide on how to install the latest *DEV* version for Windows.
 This guide is based on my installation on the **Windows 7** platform, but should hold true for other platforms (more or less).
+
 
 ###Pre requisites:###
 NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
@@ -20,7 +25,7 @@ DuckieTV **Development version**. [Get the latest version at the official downlo
 
 
 ###backup###
-before continuing, consider making a backup of your existing DuckieTV database, just in case it ever needed.
+before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.
 - start **DuckieTV** and click on the **Settings Icon**
 ![](http://i.imgur.com/pGuuzVt.png)
 - click on the **Backup** button
@@ -34,12 +39,13 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 
 ###Extracting the archives###
 - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
-- and do the same for the **nwjs-v\*-\*.\* ** archive.
-- now copy all the files from the **nwjs-v\*-\*-\* ** folder to the **DuckieTV-angular** folder.
+- and do the same for the **nwjs-v\*-\*.\*** archive.
+- now copy all the files from the **nwjs-v\*-\*-\*** folder to the **DuckieTV-angular** folder.
 
 ###Using prior Databases###
 If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
-**Warning:** *DEV* may upgrade the Database to suit its current needs, so it is not recommended that you subsequently start up your *PROD*, until it has been upgraded to the same (or newer) version as *DEV*, because it may no longer be compatible. 
+
+**Warning:** *DEV* may upgrade the Database to suit its current needs, so it is not recommended that you subsequently start up *PROD*, until it has been upgraded to the same (or newer) version as *DEV*, because the Database may no longer be compatible. 
 
 If you would rather keep the Databases separate then you need to
 
@@ -50,7 +56,7 @@ If you would rather keep the Databases separate then you need to
 - and **save** your change.
 
 ###Start up *DEV*###
-- Find the program NWJS and launch it. You are now running the *DEV* version!!
+- Find the program **NWJS** and launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
 If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
@@ -64,3 +70,5 @@ If you changed the *DEV* Database location, you will want to Import your backup 
 ![](http://i.imgur.com/iKvAzZ7.png)
 - and wait until the import is complete.
 
+
+*DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
