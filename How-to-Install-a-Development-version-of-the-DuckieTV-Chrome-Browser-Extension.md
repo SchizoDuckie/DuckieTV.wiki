@@ -69,7 +69,7 @@ Now you can
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
-To Import your backup to populate the new *DEV* Database
+**(1)** To Import your backup to populate the new *DEV* Database
 - at the **You have not Series Yet!** page click on the **You can Also Import a Backup** button
 ![](http://i.imgur.com/RheNjW5.png)
 - and then click on the **Choose a Backup to Load** button
@@ -79,7 +79,7 @@ To Import your backup to populate the new *DEV* Database
 - and wait until the import is complete.
 
 
-*DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
 After unpacking the archive, you need to let Chrome know of the change.
 ###Refresh Browser Extension###
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
