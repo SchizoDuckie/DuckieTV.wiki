@@ -62,8 +62,6 @@ If you changed the *DEV* Database location, you will want to Import your backup 
 ![](http://i.imgur.com/GibvNjr.png)
 - and click on the **Choose a Backup to Load** button
 ![](http://i.imgur.com/MLjwlzn.png)
-- and then on the **Choose a Backup to Load** button
-![](http://i.imgur.com/hJbifxk.png)
 - **Select** your backup and click on the **Open** button
 ![](http://i.imgur.com/iKvAzZ7.png)
 - and wait until the import is complete.
