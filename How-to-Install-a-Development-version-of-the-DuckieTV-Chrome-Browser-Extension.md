@@ -56,7 +56,7 @@ Now we can
 ![](http://i.imgur.com/BwIZANp.png)
 - next we click on the **Load Unpacked Extension** button
 ![](http://i.imgur.com/y5HBbDl.png)
-- and find where you saved the **unpacked archive** and click on the **Save** button
+- and find where you saved the **unpacked archive** and click on the **OK** button
 ![](http://i.imgur.com/ob1QN2w.png)
 
 ###Note:###
