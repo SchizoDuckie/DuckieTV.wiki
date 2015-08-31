@@ -1,9 +1,9 @@
 ###References###
 In this guide, I will be using:
 
- *PROD* to refer to the *Production DuckieTV Browser Extension (from the Chrome Google Webstore)* version, and
+ *PROD* to refer to the *Production DuckieTV Browser Extension* version (from the Chrome Google Webstore), and
 
- *DEV* to refer to the *Development DuckieTV Browser Extension (from GitHub)* version, to save my aching fingers some work ;-)
+ *DEV* to refer to the *Development DuckieTV Browser Extension* version (from GitHub), to save my aching fingers some work ;-)
 
 ###Installation###
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
