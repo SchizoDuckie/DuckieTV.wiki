@@ -1,9 +1,9 @@
 ###References###
 In this guide, I will be using:
 
- *PROD* to refer to the *Production Standalone DuckieTV* version, and
+ *PROD* to refer to the *Production Standalone DuckieTV* version (the published release), and
 
- *DEV* to refer to the *Development Standalone DuckieTV* version, to save my aching fingers some work ;-)
+ *DEV* to refer to the *Development Standalone DuckieTV* version (the GitHub source), to save my aching fingers some work ;-)
 
 ###Installation###
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
