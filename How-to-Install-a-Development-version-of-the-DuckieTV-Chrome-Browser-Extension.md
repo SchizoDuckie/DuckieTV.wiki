@@ -72,12 +72,10 @@ Now you can
 
 ###Additional Notes###
 To Import your backup to populate the new *DEV* Database
-- click on the **Settings Icon**
-![](http://i.imgur.com/0DUJ3PW.png)
-- and click on the **Backup** button
-![](http://i.imgur.com/hUn6OTp.png)
+- at the **You have not Series Yet!** page click on the **You can Also Import a Backup** button
+![](http://i.imgur.com/RheNjW5.png)
 - and then on the **Choose a Backup to Load** button
-![](http://i.imgur.com/hJbifxk.png)
+![](http://i.imgur.com/I0UAbsN.png)
 - **Select** your backup and click on the **Open** button
 ![](http://i.imgur.com/iKvAzZ7.png)
 - and wait until the import is complete.
@@ -86,8 +84,6 @@ To Import your backup to populate the new *DEV* Database
 *DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
 After unpacking the archive, you need to let Chrome know of the change.
 ###Refresh Browser Extension###
-- from your Chrome Browser, access the Extensions page
-![]()
-- and find the existing *DEV* extension
+- from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
 - and click on the **Reload** link to update the Browser.
-![]()
+![](http://i.imgur.com/JB63UDl.png)
