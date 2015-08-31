@@ -22,7 +22,7 @@ NW.js **0.12.3** *or newer*. [Get the latest version at the official download si
 DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 
-###backup###
+###Backup###
 before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.
 - start **DuckieTV** and click on the **Settings Icon**
 ![](http://i.imgur.com/pGuuzVt.png)
@@ -38,7 +38,7 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 ###Extracting the archives###
 - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
 - and do the same for the __nwjs-v\*-\*.\*__ archive.
-- now copy all the files from the __nwjs-v\*-\*-\*__ folder to the **DuckieTV-angular** folder.
+- now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.
 
 ###Using prior Databases###
 If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
