@@ -53,9 +53,9 @@ Now we can
 - And scroll down the list to **More Tools** and select the **Extensions** menu entry
 ![](http://i.imgur.com/QHfJuPC.png)
 - now click on the **Developer Mode** check box
-![](http://i.imgur.com/cA3whn1.png)
+![](http://i.imgur.com/BwIZANp.png)
 - next we click on the **Load Unpacked Extension** button
-![](http://i.imgur.com/we8aAyW.png)
+![](http://i.imgur.com/y5HBbDl.png)
 - and find where you saved the **unpacked archive** and click on the **Save** button
 ![](http://i.imgur.com/ob1QN2w.png)
 
