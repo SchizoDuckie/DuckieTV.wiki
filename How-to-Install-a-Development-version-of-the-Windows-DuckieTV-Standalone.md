@@ -1,5 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 ###References###
 In this guide, I will be using:
 
@@ -40,7 +38,7 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 ###Extracting the archives###
 - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
 - and do the same for the __nwjs-v\*-\*.\*__ archive.
-- now copy all the files from the **nwjs-v\*-\*-\*_** folder to the **DuckieTV-angular** folder.
+- now copy all the files from the __nwjs-v\*-\*-\*__ folder to the **DuckieTV-angular** folder.
 
 ###Using prior Databases###
 If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
