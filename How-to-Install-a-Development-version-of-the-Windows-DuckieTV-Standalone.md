@@ -68,3 +68,6 @@ If you would rather keep the Databases separate then you need to
 
 
 **(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
+
+###Problems?###
+- feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
