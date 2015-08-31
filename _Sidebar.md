@@ -1,5 +1,4 @@
-### Wiki
-
+### Navigation
 * [[Home]]
 * [Can I help DuckieTV with Language Translations?](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F)
 * [Setting up Torrent Clients for DuckieTV 1.1.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting up Torrent Clients for DuckieTV 1.1.2)
