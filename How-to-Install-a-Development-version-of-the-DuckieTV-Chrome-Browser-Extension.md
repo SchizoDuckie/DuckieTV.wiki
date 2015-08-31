@@ -1,0 +1,74 @@
+![](http://i.imgur.com/0tvePNZ.png)
+
+###References###
+In this guide, I will be using:
+
+ *PROD* to refer to the *Production DuckieTV Browser Extension (from the Chrome Google Webstore)* version, and
+
+ *DEV* to refer to the *Development DuckieTV Browser Extension (from GitHub)* version, to save my aching fingers some work ;-)
+
+###Installation###
+So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
+
+
+**Fair warning:** *DEV* is a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
+
+
+This is a step by step guide on how to install the latest *DEV* version for Chrome Browsers.
+
+
+###Pre requisites:###
+DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+
+
+###Backup###
+If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
+- start **DuckieTV** and click on the **Settings Icon**
+![](http://i.imgur.com/pGuuzVt.png)
+- click on the **Backup** button
+![](http://i.imgur.com/uCVi8RR.png)
+- and then on the **Create Database Backup** button
+![](http://i.imgur.com/NaCxjXi.png)
+- and now click on the **Backup Ready! Click to Download** button
+![](http://i.imgur.com/46tYjjx.png)
+- and then click on the **Save** button to store your backup.
+![](http://i.imgur.com/VS30B9O.png)
+
+###Extracting the archive###
+- Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
+
+###Set up for DuckieTV *TAB mode*###
+- *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
+*TAB* mode is the default configuration, no additional set up is required.
+
+###Set up for DuckieTV *Button mode*###
+- *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
+- Find and rename the file called **manifest.json** to **manifest-tab.json**.
+- Find and rename the file called **manifest-app.json** to **manifest.json**.
+
+###Load the Browser Extension###
+
+###Start up *DEV*###
+- Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
+
+###Additional Notes###
+To Import your backup to populate the new *DEV* Database
+- click on the **Settings Icon**
+![](http://i.imgur.com/FD9GWGv.png)
+- and click on the **Backup** button
+![](http://i.imgur.com/OLPNeBw.png)
+- and then on the **Choose a Backup to Load** button
+![](http://i.imgur.com/hJbifxk.png)
+- **Select** your backup and click on the **Open** button
+![](http://i.imgur.com/iKvAzZ7.png)
+- and wait until the import is complete.
+
+
+*DEV* does not Auto-Update its code as *PROD* can, so if you want the latest *DEV* version you will need to fetch it from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip) again.
+After unpacking the archive, you need to let Chrome know of the change.
+###Refresh Browser Extension###
+- from your Chrome Browser, access the Extensions page
+![]()
+- and find the existing *DEV* extension
+- and click on the **Reload** link to update the Browser.
+![]()
