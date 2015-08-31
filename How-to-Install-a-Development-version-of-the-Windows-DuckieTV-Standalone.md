@@ -58,7 +58,7 @@ If you would rather keep the Databases separate then you need to
 
 ###Additional Notes###
 If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
-- At the **You have no Series** page, click the **You can also Import a Backup** button
+- At the **You have no Series yet!** page, click the **You can also Import a Backup** button
 ![](http://i.imgur.com/GibvNjr.png)
 - and click on the **Choose a Backup to Load** button
 ![](http://i.imgur.com/MLjwlzn.png)
