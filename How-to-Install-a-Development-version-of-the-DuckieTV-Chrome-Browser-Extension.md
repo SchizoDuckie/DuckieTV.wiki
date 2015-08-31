@@ -37,26 +37,45 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 ###Extracting the archive###
 - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
 
-###Set up for DuckieTV *TAB mode*###
-- *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
-*TAB* mode is the default configuration, no additional set up is required.
+Choose to
+###Set up for DuckieTV in *TAB mode*###
+*TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
+- *TAB* mode is the default configuration, no additional set up is required.
 
-###Set up for DuckieTV *Button mode*###
-- *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
+OR to
+###Set up for DuckieTV in *Button mode*###
+*Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
 - Find and rename the file called **manifest.json** to **manifest-tab.json**.
 - Find and rename the file called **manifest-app.json** to **manifest.json**.
 
+Now we can
 ###Load the Browser Extension###
+- Start by clicking on the Chrome Browser Customize menu button (also know as the Hamburger button)
+![](http://i.imgur.com/UOrf9Gs.png)
+- And scroll down the list to **More Tools** and select the **Extensions** menu entry
+![](http://i.imgur.com/QHfJuPC.png)
+- now click on the **Developer Mode** check box
+![](http://i.imgur.com/cA3whn1.png)
+- next we click on the **Load Unpacked Extension** button
+![](http://i.imgur.com/we8aAyW.png)
+- and find where you saved the **unpacked archive** and click on the **Save** button
+![](http://i.imgur.com/ob1QN2w.png)
 
+###Note:###
+You may wish to disable *PROD* to prevent confusion with TABs or Buttons, so
+- find your *PROD* entry in the extensions list, and click on the **Enable** check box so that it is no longer ticked
+![](http://i.imgur.com/obc3UFi.png)
+
+Now you can
 ###Start up *DEV*###
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
 To Import your backup to populate the new *DEV* Database
 - click on the **Settings Icon**
-![](http://i.imgur.com/FD9GWGv.png)
+![](http://i.imgur.com/0DUJ3PW.png)
 - and click on the **Backup** button
-![](http://i.imgur.com/OLPNeBw.png)
+![](http://i.imgur.com/hUn6OTp.png)
 - and then on the **Choose a Backup to Load** button
 ![](http://i.imgur.com/hJbifxk.png)
 - **Select** your backup and click on the **Open** button
