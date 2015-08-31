@@ -1,18 +1,66 @@
 ![](http://i.imgur.com/0tvePNZ.png)
 
-So you are keen to try out the latest and greatest version of DuckieTV.
-**Fair warning:** The development version of DuckieTV is a work in progress. You may find incomplete features and come across unexpected errors or surprises.
+###References###
+In this guide, I will be using:
+ *PROD* to refer to the Production Standalone DuckieTV version, and
+ *DEV* to refer to the Development Standalone DuckieTV version, to save my aching fingers some pain ;-)
 
-This is a step by step guide on how to install the latest DuckieTV Development version for Windows Standalone.
-This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
+
+So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
+
+**Fair warning:** *DEV* a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
+
+This is a step by step guide on how to install the latest *DEV* version for Windows.
+This guide is based on my installation on the **Windows 7** platform, but should hold true for other platforms (more or less).
 
 ###Pre requisites:###
-Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)
+NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 
-Once you have installed **Deluge**, we need to 
-###enable the Web UI plugin.###
-- Click on the **Edit** menu and select **Preferences**
-![](http://i.imgur.com/Ti9qDby.png)
+###backup###
+before continuing, consider making a backup of your existing DuckieTV database, just in case it ever needed.
+- start **DuckieTV** and click on the **Settings Icon**
+![](http://i.imgur.com/pGuuzVt.png)
+- click on the **Backup** button
+![](http://i.imgur.com/uCVi8RR.png)
+- and then on the **Create Database Backup** button
+![](http://i.imgur.com/NaCxjXi.png)
+- and now click on the **Backup Ready! Click to Download** button
+![](http://i.imgur.com/46tYjjx.png)
+- and then click on the **Save** button to store your backup.
+![](http://i.imgur.com/VS30B9O.png)
+
+###Extracting the archives###
+- Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
+- and do the same for the **nwjs-v\*-\*.\* ** archive.
+- now copy all the files from the **nwjs-v\*-\*-\* ** folder to the **DuckieTV-angular** folder.
+
+###Using prior Databases###
+If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
+**Warning:** *DEV* may upgrade the Database to suit its current needs, so it is not recommended that you subsequently start up your *PROD*, until it has been upgraded to the same (or newer) version as *DEV*, because it may no longer be compatible. 
+
+If you would rather keep the Databases separate then you need to
+
+###Change *DEV* Database location###
+- Find the file called **package.json** and edit it with you favourite Plain-Text Editor.
+- look for line **107** `  "name": "DuckieTV-Standalone",` and change it,
+ for example: `  "name": "DuckieTV-Standalone-Dev",`
+- and **save** your change.
+
+###Start up *DEV*###
+- Find the program NWJS and launch it. You are now running the *DEV* version!!
+
+###Additional Notes###
+If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
+- click on the **Settings Icon**
+![](http://i.imgur.com/FD9GWGv.png)
+- and click on the **Backup** button
+![](http://i.imgur.com/OLPNeBw.png)
+- and then on the **Choose a Backup to Load** button
+![](http://i.imgur.com/hJbifxk.png)
+- **Select** your backup and click on the **Open** button
+![](http://i.imgur.com/iKvAzZ7.png)
+- and wait until the import is complete.
+
