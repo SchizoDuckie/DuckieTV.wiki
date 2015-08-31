@@ -7,7 +7,7 @@ In this guide, I will be using:
 
  *DEV* to refer to the Development Standalone DuckieTV version, to save my aching fingers some pain ;-)
 
-
+###Installation###
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
