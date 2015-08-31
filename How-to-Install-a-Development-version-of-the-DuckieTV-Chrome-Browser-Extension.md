@@ -72,7 +72,7 @@ Now you can
 To Import your backup to populate the new *DEV* Database
 - at the **You have not Series Yet!** page click on the **You can Also Import a Backup** button
 ![](http://i.imgur.com/RheNjW5.png)
-- and then on the **Choose a Backup to Load** button
+- and then click on the **Choose a Backup to Load** button
 ![](http://i.imgur.com/I0UAbsN.png)
 - **Select** your backup and click on the **Open** button
 ![](http://i.imgur.com/iKvAzZ7.png)
