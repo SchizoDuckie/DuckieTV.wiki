@@ -85,3 +85,6 @@ After unpacking the archive, you need to let Chrome know of the change.
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
 - and click on the **Reload** link to update the Browser.
 ![](http://i.imgur.com/JB63UDl.png)
+
+###Problems?###
+- feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
