@@ -1,8 +1,6 @@
-![](http://i.imgur.com/0tvePNZ.png)
+This is a step by step guide on how to set up **DuckieTV** to connect with the **API** of **&micro;Torrent 3.3.0+**.
 
-This is a step by step guide on how to set up **DuckieTV** to connect with **&micro;Torrent 3.3.0+ API**.
-
-**Note:** DuckieTV can only connect with the API of the **Windows** version of &micro;Torrent. Tests performed on other platform's (Mac, Linux, Android) &micro;Torrent do not appear to connect successfully with DuckieTV. Sorry.
+**Note:** DuckieTV can only connect with the API of the **Windows** version of &micro;Torrent. Tests performed on other platform's &micro;Torrent (Mac, Linux, Android) have been unsuccessful so far. Sorry.
 
 But don't despair. You can still connect your DuckieTV with &micro;Torrent, by using the WEB UI instead. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-3.4.2-Web-UI-with-DuckieTV-1.1.2).
  
