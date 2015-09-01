@@ -16,7 +16,7 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 
 Start up **DuckieTV** and
 ###connect DuckieTV with &micro;Torrent.###
-- Start up DuckieTV and click on the **micro;Torrent** Icon
+- Start up DuckieTV and click on the **&micro;Torrent** Icon
 ![](http://i.imgur.com/33Elzz5.png)
 
 - click on the **Yes** button of the &micro;Torrent **allow authorisation** dialogue.
