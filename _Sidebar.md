@@ -8,7 +8,7 @@
     * [v3.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-3.2-with-DuckieTV-1.1.2)
   * [Tixati 2.16](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Tixati-2.16-with-DuckieTV-1.2.0)
   * [Transmission 2.84](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Transmission-2.84-with-DuckieTV-1.1.2)
-  * [[&micro;Torrent]]
+  * [[uTorrent]]
     * [3.3.0 API](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-3.3.0-API-with-DuckieTV-1.1.2)
     * [3.4.2 Web UI](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-3.4.2-Web-UI-with-DuckieTV-1.1.2)
   * [Vuze 5.6](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-5.6-with-DuckieTV-1.1.2)
