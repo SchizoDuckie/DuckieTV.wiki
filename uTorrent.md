@@ -1,8 +1,7 @@
-![](http://i.imgur.com/0tvePNZ.png)
-Guides on setting up qBitTorrent for DuckieTV 1.1.2.
+Guides on setting up &micro;Torrent for DuckieTV 1.1.2.
 
-View the guide for the relevant version of qBitTorrent you are using.
+View the guide for the relevant DuckieTV &micro;Torrent Interface you are using.
 
-[If you are using a version of qBitTorrent prior to version 3.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV-1.1.2)
+[If you want to use the DuckieTV &micro;Torrent API](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-3.3.0-API-with-DuckieTV-1.1.2)
 
-[If you are using qBitTorrent version 3.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-3.2-with-DuckieTV-1.1.2)
+[If you want to use the DuckieTV &micro;Torrent WEB UI](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-3.4.2-Web-UI-with-DuckieTV-1.1.2)
