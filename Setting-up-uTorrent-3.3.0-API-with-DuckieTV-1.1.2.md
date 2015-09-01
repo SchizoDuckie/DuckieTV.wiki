@@ -19,7 +19,7 @@ Start up **DuckieTV** and
 - Start up DuckieTV and click on the **&micro;Torrent** Icon
 ![](http://i.imgur.com/33Elzz5.png)
 
-- click on the **Yes** button of the &micro;Torrent **allow authorisation** dialogue.
+- click on the **Yes** button of the &micro;Torrent **allow access** dialogue.
 ![](http://i.imgur.com/UUoIOGq.png)
 
 - you are connected!
@@ -32,7 +32,7 @@ If all went well, you should see a green dot next to the **&micro;Torrent Icon**
 ![](http://i.imgur.com/33Elzz5.png)
   - and then click on the **Clear Authorisation** button.
 ![](http://i.imgur.com/3Y3ELRz.png)
-  - this will delete the old authorisation and request a new one. When you get the &micro;Torrent dialogue to **allow authorisation**, click the **yes** button to establish a new connection.
+  - this will delete the old authorisation and request a new one. When you get the &micro;Torrent **allow access* dialogue, click the **Yes** button to establish a new connection.
 ![](http://i.imgur.com/UUoIOGq.png)
 
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
