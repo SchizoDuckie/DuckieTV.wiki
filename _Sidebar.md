@@ -14,7 +14,7 @@
   * [Vuze 5.6](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-5.6-with-DuckieTV-1.1.2)
 * [[How to install development versions of DuckieTV]]
   * [Chrome Extension](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension)
-  * [Windows Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
+  * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
 * [[How to raise a Bug Report]]
 * [[Permissions]]
 * [[Privacy Statement]]
