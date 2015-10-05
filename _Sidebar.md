@@ -1,5 +1,6 @@
 ### Navigation
 * [[Home]]
+* [How can I get the DuckieTV app?](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F)
 * [Can I help DuckieTV with Language Translations?](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F)
 * [Setting up Torrent Clients for DuckieTV 1.1.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting up Torrent Clients for DuckieTV 1.1.2)
   * [Deluge 1.3.11](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-1.3.11-with-DuckieTV-1.1.2)
