@@ -61,7 +61,7 @@ If you were previously using a *PROD* release, you can choose to continue using 
 If you would rather keep the Databases separate then you need to
 
 ###Change *DEV* Database location###
-If you are using the Nightly build then you do not have this option, so skip to the **Start up DEV** section.
+If you are using the Nightly build then you do not have this option, so skip to the [[Start up DEV section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#start-up-dev]].
 - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.
 - look for line **107** `  "name": "DuckieTV-Standalone",` and change it,
  for example: `  "name": "DuckieTV-Standalone-Dev",`
@@ -83,7 +83,7 @@ If you are using the Nightly build then you do not have this option, so skip to 
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again.
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#pre-requisites]].
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
