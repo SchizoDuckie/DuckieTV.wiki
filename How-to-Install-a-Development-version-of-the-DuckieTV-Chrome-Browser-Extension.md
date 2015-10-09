@@ -16,11 +16,13 @@ This is a step by step guide on how to install the latest *DEV* version for Chro
 
 
 ###Pre requisites:###
-DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+You have the choice of using the *DEV* from the GitHub source, or the *DEV* from the Nightly builds. The code is the same. The only difference between the two is that the Nightly builds are packaged just like what you find at the Chrome Web store, which is fine as long as you are not intending to do your own debugging. If you want to read or change the code then I recommend the GitHub source *DEV* version.
+
+DuckieTV **GitHub sourced Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 **OR**
 
-DuckieTV **Nightly Build version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
+DuckieTV **Nightly Build packaged version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
 ###Backup###
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
