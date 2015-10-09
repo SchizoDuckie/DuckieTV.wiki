@@ -66,7 +66,9 @@ If you are using the Nightly build then you do not have this option, so skip to 
 - and **save** your change.
 
 ###Start up *DEV*###
-- Find the program **NWJS** and launch it. You are now running the *DEV* version!!
+- If you are using the Nightly build, find the program **DuckieTV** and launch it. You are now running the *DEV* version!!
+
+- If you are not using the Nightly build, find the program **NWJS** and launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
 **(1)** If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
