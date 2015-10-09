@@ -17,7 +17,8 @@ This guide is based on my installation on the **Windows 7** platform, but should
 
 
 ###Pre requisites:###
-Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Standalone Self Installing Nightly package.
+Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Self Installing Nightly package.
+While the Nightly build is simpler to install, it does not give you the option to use an alternate database location.
 - (1)
 
 NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
@@ -57,6 +58,7 @@ If you were previously using a *PROD* release, you can choose to continue using 
 If you would rather keep the Databases separate then you need to
 
 ###Change *DEV* Database location###
+If you are using the Nightly build then you do not have this option, so skip to the **Start up DEV** section.
 - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.
 - look for line **107** `  "name": "DuckieTV-Standalone",` and change it,
  for example: `  "name": "DuckieTV-Standalone-Dev",`
