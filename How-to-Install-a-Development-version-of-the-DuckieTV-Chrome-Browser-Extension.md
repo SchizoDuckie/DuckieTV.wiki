@@ -44,7 +44,7 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 ###Extracting the archive###
 - Extract the **DuckieTV-angular.zip** archive (or one of the nightly build archives) to your favourite development directory/folder.
 
-If you have chosen to use a Nightly build archive, you can skip to the [[Load the Browser Extension section|#load-the-browser-extension]] below.
+If you have chosen to use a Nightly build archive, you can skip to the [[Load the Browser Extension section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#load-the-browser-extension]] below.
 
 Choose to
 ###Set up for DuckieTV in *TAB mode*###
