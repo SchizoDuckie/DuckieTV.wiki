@@ -20,7 +20,7 @@ DuckieTV **Development version**. [Get the latest version at the official downlo
 
 **OR**
 
-DuckieTV **Nightly Build version** [Get the latest version of the official downloads at this site](https://github.com/DuckieTV/Nightlies/releases)
+DuckieTV **Nightly Build version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
 ###Backup###
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
@@ -38,7 +38,8 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 ###Extracting the archive###
 - Extract the **DuckieTV-angular.zip** archive (or one of the nightly build archives) to your favourite development directory/folder.
 
-If you have chosen to use a Nightly build archive, then you can skip to [[the Load the Browser Extension|Load the Browser Extension]] section.
+If you have chosen to use a Nightly build archive, you can skip to the **Load the Browser Extension** section below.
+
 Choose to
 ###Set up for DuckieTV in *TAB mode*###
 *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
