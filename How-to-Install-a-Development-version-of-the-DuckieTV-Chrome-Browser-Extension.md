@@ -20,7 +20,7 @@ You have the choice of using (1) the *DEV* from the GitHub source, or (2) the *D
 
 - (1)
 
-DuckieTV **GitHub sourced Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 **OR**
 
