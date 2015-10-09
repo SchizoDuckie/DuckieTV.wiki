@@ -18,6 +18,7 @@ This guide is based on my installation on the **Windows 7** platform, but should
 
 ###Pre requisites:###
 Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Self Installing Nightly package.
+
 While the Nightly build is simpler to install, it does not give you the option to use an alternate database location.
 - (1)
 
