@@ -81,7 +81,7 @@ If you are using the Nightly build then you do not have this option, so skip to 
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again.
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
