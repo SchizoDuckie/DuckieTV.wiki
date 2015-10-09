@@ -19,7 +19,7 @@ This guide is based on my installation on the **Windows 7** platform, but should
 ###Pre requisites:###
 Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Self Installing Nightly package.
 
-While the Nightly build is simpler to install, it does not give you the option to use an alternate database location.
+While the Nightly build is simpler to install, it does not give you the option to use an alternate database location.  Also, the Nightly builds is not ideal for debugging. if you want to read or change the code then I recommend the option (1). 
 - (1)
 
 NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
