@@ -84,7 +84,7 @@ Now you can
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again from [here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip).
+**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again.
 After unpacking the archive, you need to let Chrome know of the change.
 ###Refresh Browser Extension###
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
