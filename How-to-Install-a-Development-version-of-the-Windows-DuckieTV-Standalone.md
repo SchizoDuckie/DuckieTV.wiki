@@ -17,6 +17,7 @@ This guide is based on my installation on the **Windows 7** platform, but should
 
 
 ###Pre requisites:###
+Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Standalone Self Installing Nightly package.
 - (1)
 
 NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
@@ -42,9 +43,11 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 ![](http://i.imgur.com/VS30B9O.png)
 
 ###Extracting the archives###
-- Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
-- and do the same for the __nwjs-v\*-\*.\*__ archive.
-- now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.
+- If you are using the Nightly build Installer package, then launch the program to install *DEV*.
+- If you are not using the Nightly build, then:
+  - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
+  - and do the same for the __nwjs-v\*-\*.\*__ archive.
+  - now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.
 
 ###Using prior Databases###
 If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.
