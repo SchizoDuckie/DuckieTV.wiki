@@ -16,7 +16,7 @@ This is a step by step guide on how to install the latest *DEV* version for Chro
 
 
 ###Pre requisites:###
-You have the choice of using (1) the *DEV* from the GitHub source, or (2) the *DEV* from the Nightly builds. The code is the same. The only difference between the two is that the Nightly builds are packaged just like what you find at the Chrome Web store, which is fine as long as you are not intending to do your own debugging. If you want to read or change the code then I recommend option (1).
+You have the choice of using (1) the *DEV* from the GitHub source, or (2) the *DEV* from the Nightly builds. The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as  the Chrome Webstore, which is fine as long as you are not intending to do your own debugging. If you want to read or change the code then I recommend option (1).
 
 - (1)
 
