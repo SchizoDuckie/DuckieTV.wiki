@@ -6,10 +6,11 @@ Then send a Pull request and we will take care of the rest.
 We would especially love to have our Japanese, Korean, Russian, Swedish, and Simplified-Chinese files translated, but translations for any other language will be gratefully accepted.
 
 **Languages that have been translated so far:**
-* Dutch     by Schizoduckie
-* French    by Tra-Vis
-* German    by mertenhanisch, Stormfighter
-* Italian   by lamaresh, Gabri3l
-* Romanian  by honeybunny from Addic7ed
-* Slovenian by CosmoKramer
-* Spanish   by Turingoo
+* Dutch        by Schizoduckie
+* French       by Tra-Vis
+* German       by mertenhanisch, Stormfighter
+* Italian      by lamaresh, Gabri3l
+* Norsk bokmål by hexjelly
+* Romanian     by honeybunny from Addic7ed
+* Slovenian    by CosmoKramer
+* Spanish      by Turingoo
