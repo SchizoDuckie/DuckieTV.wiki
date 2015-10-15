@@ -10,7 +10,7 @@ We would especially love to have our Japanese, Korean, Russian, Swedish, and Sim
 * French       by Tra-Vis
 * German       by mertenhanisch, Stormfighter
 * Italian      by lamaresh, Gabri3l
-* Norsk bokmål by hexjelly
+* Norwegian    by hexjelly
 * Romanian     by honeybunny from Addic7ed
 * Slovenian    by CosmoKramer
 * Spanish      by Turingoo
