@@ -27,7 +27,7 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **&micro;Torrent Icon** on the left hand side.
 
 ###Problems?###
-- Sometimes, the authorisation token that DuckieTV uses to issue commands to &micro;Torrent expires or is invalidated, as can happen after &micro;Torrent has performed a program upgrade, for instance. To fix this you can
+- Sometimes, the authorisation token that DuckieTV needs to issue commands to &micro;Torrent expires, or is invalidated, as can happen for instance, after &micro;Torrent has performed a program upgrade. To fix this you can
   - Click on the **&micro;Torrent** Icon
 ![](http://i.imgur.com/33Elzz5.png)
   - and then click on the **Clear &micro;Torrent Authorisation** button.
