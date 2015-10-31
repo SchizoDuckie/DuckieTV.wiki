@@ -27,7 +27,7 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **&micro;Torrent Icon** on the left hand side.
 
 ###Problems?###
-- Sometimes, usually after &micro;Torrent has performed a program upgrade, DuckieTV no longer connects successfully. 
+- Sometimes, usually after &micro;Torrent has performed a program upgrade, DuckieTV no longer connects successfully. Another common problem is that the authorization token expires or is invalidated.
   - Click on the **&micro;Torrent** Icon
 ![](http://i.imgur.com/33Elzz5.png)
   - and then click on the **Clear &micro;Torrent Authorisation** button.
