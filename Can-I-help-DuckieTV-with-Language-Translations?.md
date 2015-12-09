@@ -13,4 +13,4 @@ We would especially love to have our Japanese, Korean, Russian, Swedish, and Sim
 * Norwegian    by hexjelly
 * Romanian     by honeybunny from Addic7ed
 * Slovenian    by CosmoKramer
-* Spanish      by Turingoo
+* Spanish      by Turingoo, iachopolo
