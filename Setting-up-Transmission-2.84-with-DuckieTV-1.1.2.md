@@ -19,6 +19,8 @@ Once you have installed **Transmission**, start it up and
 - enable **Remote Access** and **User Authentication** by clicking on both check boxes
 ![](http://i.imgur.com/wJtYDRK.png)
 
+- if you are running Transmission on a different computer than DuckieTV then uncheck the **Only allow there IP addresses** checkbox (or enter the ip address of the computer running DuckieTV).
+
 - Enter a **Username** and **Password** and then click the **Close** button
 ![](http://i.imgur.com/prs14Qz.png)
 
@@ -41,6 +43,9 @@ Start up **DuckieTV** and
 
 - Enter the same **Username** and **Password** that you used on the Transmission **Remote Control** settings page
 ![](http://i.imgur.com/5vjFxf6.png)
+
+- if you are running Transmission on a different computer than DuckieTV then enter its ip address in the **Address** box
+![](http://i.imgur.com/2KbJB8Y.png)
 
 - And press the **Test and Save** button
 ![](http://i.imgur.com/mMNd2j3.png)
