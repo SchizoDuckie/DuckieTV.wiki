@@ -48,6 +48,9 @@ Start up **DuckieTV** and
 - Enter the same **Username** and **Password** that you used on the &micro;Torrent **Web UI** settings page
 ![](http://i.imgur.com/wPskbyF.png)
 
+- if you are running &micro;Torrent on a different computer than DuckieTV then enter its ip address in the **Address** box
+![](http://i.imgur.com/zVK8xCy.png)
+
 - And press the **Test and Save** button
 ![](http://i.imgur.com/3fA7Kv3.png)
 
