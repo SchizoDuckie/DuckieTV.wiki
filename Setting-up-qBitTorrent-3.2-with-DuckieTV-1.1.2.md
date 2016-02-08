@@ -42,6 +42,9 @@ Start up **DuckieTV** and
 - Enter the same **username** and **password** that you used on qBitTorrent
 ![](http://i.imgur.com/IeMFZGL.png)
 
+- if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
+![](http://i.imgur.com/iUY3KDp.png)
+
 - Click on the **Test and Save** button
 ![](http://i.imgur.com/mHgFJfc.png)
 
