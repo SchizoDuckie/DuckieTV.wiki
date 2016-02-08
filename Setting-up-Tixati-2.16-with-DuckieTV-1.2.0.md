@@ -45,6 +45,9 @@ Start up **DuckieTV** and
 - Now enter the **Username** and **Password** that you previously set up on Tixati
 ![](http://i.imgur.com/tPdbv9P.png)
 
+- if you are running Tixati on a different computer than DuckieTV then enter its ip address in the **Tixati Address** box
+![](http://i.imgur.com/LzJb1S5.png)
+
 - And click on the **Test and Save** button
 ![](http://i.imgur.com/V0lbJTf.png)
 
