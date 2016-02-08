@@ -70,6 +70,9 @@ Start up **DuckieTV** and
 - Enter the same **Username** and **Password** that you used on the Vuze **HTML Web UI** settings page
 ![](http://i.imgur.com/SNhLgPl.png)
 
+- if you are running Vuze on a different computer than DuckieTV then enter its ip address in the **Address** box
+![](http://i.imgur.com/MhuFXBP.png)
+
 - Now click on the **Test and Save** button
 ![](http://i.imgur.com/VMJtK2z.png)
 
