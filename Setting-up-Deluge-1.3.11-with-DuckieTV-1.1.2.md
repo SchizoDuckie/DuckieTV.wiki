@@ -44,7 +44,9 @@ Start up **DuckieTV** and
 - Next, click on the **Deluge Integration** button
 ![](http://i.imgur.com/oKbsaH9.png)
 
-- if you want the change the default Deluge **Web UI password**, read the **FAQ** [here](http://dev.deluge-torrent.org/wiki/Faq#WebUI1)
+- if you want the change the default Deluge **Web UI password**, read the **FAQ** [here](http://dev.deluge-torrent.org/wiki/Faq#WebUI1) and enter your chosen **Web UI password** in the **Password** box.
+
+- if you are running Deluge on a different computer then enter its ip address in the **Deluge Address** box.
 
 - Now click on the **Test and Save** button
 ![](http://i.imgur.com/Lh61YqW.png)
