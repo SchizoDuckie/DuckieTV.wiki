@@ -55,6 +55,7 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.
 
 ###Problems?###
+- Did you get the *username* or *password* on the DuckieTV Transmission Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password*, so when you try again, you will need to enter both the new *username* and *password* again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Transmission icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Transmission** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Transmission icon** to try establishing a connection.
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
