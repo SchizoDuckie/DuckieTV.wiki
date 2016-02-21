@@ -1,4 +1,4 @@
-Guides on setting up &micro;Torrent for DuckieTV 1.1.2.
+Guides on setting up &micro;Torrent for DuckieTV 1.1.2+.
 
 View the guide for the relevant DuckieTV &micro;Torrent Interface you are going to use.
 
