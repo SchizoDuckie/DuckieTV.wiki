@@ -1,4 +1,4 @@
-This is a step by step guide on how to set up **Transmission 2.84+** with **DuckieTV**.
+This is a step by step guide on how to set up **Transmission 2.84+** with DuckieTV 1.1.2+.
 This guide is based on my installation on a **Windows 7** platform of **Transmission-Qt**, the windows flavour of **Transmission**, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
