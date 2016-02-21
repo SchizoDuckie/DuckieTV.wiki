@@ -1,4 +1,4 @@
-This is a step by step guide on how to set-up **Deluge 1.3+** with DuckieTV.
+This is a step by step guide on how to set-up **Deluge 1.3+** with DuckieTV 1.1.2+.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
 ###Pre requisites:###
