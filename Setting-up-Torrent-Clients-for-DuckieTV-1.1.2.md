@@ -1,4 +1,4 @@
-Guides for setting up various torrent clients to work with DuckieTV
+Guides for setting up various torrent clients to work with DuckieTV 1.1.2+.
 * [Deluge 1.3.11+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-1.3.11-with-DuckieTV-1.1.2)
 * [[qBitTorrent]]
   * [Pre v3.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV-1.1.2)
