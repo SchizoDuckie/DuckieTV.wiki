@@ -9,7 +9,7 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 
 Install DuckieTV For Chrome
 ---------------------------
-DuckieTV for Chrome comes in 2 versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to open DuckieTV. 
+DuckieTV for Chrome comes in two versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to open DuckieTV. 
 
 * [DuckieTV 'New Tab mode': Installs itself as your new tab page](https://chrome.google.com/webstore/detail/hkbamkappmgfjjahmnlngibomenmbbdf/)
 * [DuckieTV 'Browser Action mode': Adds a button next to your address bar](https://chrome.google.com/webstore/detail/cdfkaloficjmdjbgmckaddgfcghgidei/)
