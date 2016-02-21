@@ -1,4 +1,4 @@
-Guides on setting up qBitTorrent for DuckieTV 1.1.2.
+Guides on setting up qBitTorrent for DuckieTV 1.1.2+
 
 View the guide for the relevant version of qBitTorrent you are using.
 
