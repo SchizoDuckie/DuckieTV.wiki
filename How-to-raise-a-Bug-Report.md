@@ -2,7 +2,10 @@ We are always on the lookout for bugs to squash.
 
 The best way to help us out is to raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new)
 
-Include a screenshot of the miss-behaving page if possible. Press the **Print-Screen** key and just **paste** (Ctrl-v) into the body of the ticket.
+Include a screenshot of the miss-behaving page if possible.
+- For Windows systems, press the **Print-Screen** key to take a picture and save it in to the clipboard, and press **Ctrl-v** to paste straight into the body of the ticket.
+- For OSx systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + V** to paste straight into the body of the ticket.
+- For Linux systems, follow this guide [http://www.wikihow.com/Take-a-Screenshot-in-Linux](http://www.wikihow.com/Take-a-Screenshot-in-Linux).
 
 A couple of additional screenshots that are particularly useful to us in most cases are:
 - The statistics section at the bottom of the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.
