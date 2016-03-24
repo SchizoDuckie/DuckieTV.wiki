@@ -24,7 +24,7 @@ While the Nightly build is simpler to install, it does not give you the option t
 Also, the Nightly builds is not ideal for debugging. if you want to read or change the code then I recommend option (1). 
 - (1)
 
-NW.js **0.12.3** *or newer*. [Get the latest version at the official download site here](http://nwjs.io/)
+NW.js SDK **0.12.3** *or newer*. [Get the latest SDK version at the official download site here](http://nwjs.io/)
 
 DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
