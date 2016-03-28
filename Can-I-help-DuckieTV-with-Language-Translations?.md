@@ -8,7 +8,7 @@ We would especially love to have our Japanese, Korean, Swedish, and Simplified-C
 **Languages that have been translated so far:**
 * Dutch        by Schizoduckie
 * French       by Tra-Vis
-* German       by mertenhanisch, Stormfighter
+* German       by rahxam, Stormfighter
 * Italian      by lamaresh, Gabri3l
 * Norwegian    by hexjelly
 * Romanian     by honeybunny from Addic7ed
