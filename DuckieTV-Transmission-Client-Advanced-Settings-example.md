@@ -27,7 +27,7 @@ Start up **DuckieTV** and
 - Next, click on the **Transmission Integration** button
 ![](http://i.imgur.com/IfkYlOA.png)
 
-- Enter the required fields as required by your seed box service provider. For example, for justseed.it, you need to enter the server address, port number, access key, and uncheck the use authorization checkbox, because a username and password are not required.
+- Fill in the fields that are required by your seed box service provider. For example, for justseed.it, you need to enter the server *address*, *port* number, access *key*, and uncheck the *use authorization* checkbox, because the *username* and *password* are not used.
 ![](http://i.imgur.com/kyfx4eW.png)
 
 - And press the **Test and Save** button
