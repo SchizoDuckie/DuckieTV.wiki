@@ -1,15 +1,37 @@
 ![](http://i.imgur.com/0tvePNZ.png)
-This is a step by step guide on how to set up **Transmission 2.84+** with DuckieTV 1.1.2+.
-This guide is based on my installation on a **Windows 7** platform of **Transmission-Qt**, the windows flavour of **Transmission**, but this guide should hold true across the other platforms (more or less).
+This is a guide on how to set up DuckieTV 1.1.4+ with a **Transmission seed box service**.
+This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission seed box.
 
 ###Pre requisites:###
-Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](http://sourceforge.net/projects/trqtw/)
-
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **Transmission**, start it up and
+Start up **DuckieTV** and
+###configure the DuckieTV Transmission Integration.###
+- Start up DuckieTV and click on the **Settings** Icon
+![](http://i.imgur.com/fopVA7B.png)
 
-###access the Remote Control configuration page.###
-- Click on the **Edit** menu and select the **Preferences** entry
-![](http://i.imgur.com/irpOIce.png)
+- And then click on the **Torrent** button
+![](http://i.imgur.com/76TAYZ3.png)
+
+- Now click on the **Transmission** button
+![](http://i.imgur.com/JIs1JS1.png)
+
+- And then click on the **Reload DuckieTV to use Transmission** button
+![](http://i.imgur.com/YKnaGb7.png)
+
+- Next, click on the **Transmission Integration** button
+![](http://i.imgur.com/zyLxBQn.png)
+
+- Enter the server address, port number, access key, and uncheck the use authorization checkbox if a username and password is not required, or enter a username and password.
+![](http://i.imgur.com/fZbIHe4.png)
+
+- And press the **Test and Save** button
+![](http://i.imgur.com/mMNd2j3.png)
+
+- you are connected!
+![](http://i.imgur.com/gWRzTh7.png)
+If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.
+
+###Problems?###
+and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
