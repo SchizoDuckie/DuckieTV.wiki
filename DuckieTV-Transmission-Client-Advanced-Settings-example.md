@@ -1,36 +1,40 @@
 ![](http://i.imgur.com/0tvePNZ.png)
-This is a guide on how to set up DuckieTV 1.1.4+ with a **Transmission seed box service**.
-This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission seed box.
+
+This is a guide to help you set up DuckieTV 1.1.4+ with a **Transmission seed box service**.
+
+This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission seed box service.
 
 ###Pre requisites:###
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+###Seed Box Service Set up###
+Obviously this will depend on the service provider. As an example, the justseed.it service requires you to visit your account options page and check the "Use API?" flag and apply the change. A new API Key will be generated (40-characters in length) and presented to you on the same page.
 
 Start up **DuckieTV** and
 ###configure the DuckieTV Transmission Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/fopVA7B.png)
+![](http://i.imgur.com/afhiHFb.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/76TAYZ3.png)
+![](http://i.imgur.com/LjFRNA6.png)
 
 - Now click on the **Transmission** button
-![](http://i.imgur.com/JIs1JS1.png)
+![](http://i.imgur.com/U1ZSiFB.png)
 
 - And then click on the **Reload DuckieTV to use Transmission** button
-![](http://i.imgur.com/YKnaGb7.png)
+![](http://i.imgur.com/JMG6tPD.png)
 
 - Next, click on the **Transmission Integration** button
-![](http://i.imgur.com/zyLxBQn.png)
+![](http://i.imgur.com/IfkYlOA.png)
 
-- Enter the server address, port number, access key, and uncheck the use authorization checkbox if a username and password is not required, or enter a username and password.
-![](http://i.imgur.com/fZbIHe4.png)
+- Enter the required fields as required by your seed box service provider. For example, for justseed.it, you need to enter the server address, port number, access key, and uncheck the use authorization checkbox, because a username and password are not required.
+![](http://i.imgur.com/kyfx4eW.png)
 
 - And press the **Test and Save** button
-![](http://i.imgur.com/mMNd2j3.png)
+![](http://i.imgur.com/QLTy9gp.png)
 
 - you are connected!
-![](http://i.imgur.com/gWRzTh7.png)
+![](http://i.imgur.com/yzrzLby.png)
 If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.
 
 ###Problems?###
