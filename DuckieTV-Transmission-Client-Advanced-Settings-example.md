@@ -38,4 +38,4 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.
 
 ###Problems?###
-and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+Feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
