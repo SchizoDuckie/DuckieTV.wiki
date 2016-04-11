@@ -1,5 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 This is a guide to help you set up DuckieTV 1.1.4+ with a **Transmission seed box service**.
 
 This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission seed box service.
