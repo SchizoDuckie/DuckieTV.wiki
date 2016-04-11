@@ -1,6 +1,9 @@
 This is a step by step guide on how to set up **Transmission 2.84+** with DuckieTV 1.1.2+.
 This guide is based on my installation on a **Windows 7** platform of **Transmission-Qt**, the windows flavour of **Transmission**, but this guide should hold true across the other platforms (more or less).
 
+###Advanced Settings###
+If you are wanting to set up DuckieTV to connect to a Transmission seed box service, then read this [guide](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example) instead.
+
 ###Pre requisites:###
 Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](http://sourceforge.net/projects/trqtw/)
 
