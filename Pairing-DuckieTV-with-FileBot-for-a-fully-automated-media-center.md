@@ -37,9 +37,6 @@ On the µTorrent *Preferences, Advanced, Run Program* page, paste the following 
 The *Filebot.laucher.exe* is the non-gui version of the program. Use this instead of *Filebot.exe* if you don't want the console to pop up.   
 The *filter* parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance.   
 
-µTorrent directory set up
-![](http://i.imgur.com/mH7tNX0.png)
-
 
 ###My AMC set up for FileBot###
 The `D:/TV/amc_args.txt` file contains the parms to tell AMC what to do
