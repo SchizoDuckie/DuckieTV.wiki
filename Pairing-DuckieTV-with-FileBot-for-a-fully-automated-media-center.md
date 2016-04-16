@@ -8,7 +8,7 @@ The Filebot web site has set-up instructions for most of the Torrent Hosts that 
 To help you get started, I am going to show you how I have set up FileBot for my personal use on my Windows 7 platform, and with a little bit of reading, you can learn to customize the AMC script parameters to organise your personal TV show files.
 
 ###Pre requisites:###
-- FileBot **4.6.1+**. [Get the latest version at the official download site here](https://www.filebot.net/)
+- FileBot **4.6.1+**. [Get the latest version at the official download site here](https://www.filebot.net/#download)
 - Java RE **8 Update 74+**. The FileBot installer will automatically download this if it is required.
 - AMC. The latest Groovy script is fetched automatically when you invoke Filebot from your Torrent Host.
 
