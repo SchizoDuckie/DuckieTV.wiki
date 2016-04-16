@@ -5,7 +5,7 @@ If you are looking to automate your DuckieTV show-downloading for use with a med
 
 Filebot is a file management system that runs under Java RE, so has multi-platform support, and paired with the Groovy script AMC, you can pretty much do anything automatically with your TV show files as soon as they are downloaded by your torrent Host.
 
-The Filebot web site has set-up instructions for all the Torrent Hosts that DuckieTV can connect to, µTorrent, qBitTorrent,  Deluge, Transmission, and Vuze.
+The Filebot web site has set-up instructions for most of the Torrent Hosts that DuckieTV can connect to, µTorrent, qBitTorrent,  Deluge, Transmission, and Vuze. The exceptions is Tixati, but that will probably be available soon.
 
 
 To help you get started, I am going to show you how I have set up FileBot for my personal use on my Windows 7 platform. It should be fairly easy then for you to do the same for any other platform, and with a little bit of reading, you can learn to customize the AMC script parameters to suit your personal file renaming needs.
