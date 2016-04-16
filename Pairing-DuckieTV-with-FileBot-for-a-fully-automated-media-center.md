@@ -8,14 +8,15 @@ The Filebot web site has set-up instructions for most of the Torrent Hosts that 
 To help you get started, I am going to show you how I have set up FileBot for my personal use on my Windows 7 platform, and with a little bit of reading, you can learn to customize the AMC script parameters to organise your personal TV show files.
 
 ###Pre requisites:###
-- FileBot. [Get the latest version at the official download site here](https://www.filebot.net/)
-- Java RE. The FileBot installer will automatically download this if it is required.
+- FileBot **4.6.1+**. [Get the latest version at the official download site here](https://www.filebot.net/)
+- Java RE **8 Update 74+**. The FileBot installer will automatically download this if it is required.
 - AMC. The latest Groovy script is fetched automatically when you invoke Filebot from your Torrent Host.
 
 ###Documentation###
 - [FileBot](https://www.filebot.net/)
-- [Automated Media Center](http://www.filebot.net/forums/viewtopic.php?f=4&t=215#p1561)
-- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2#p51)
+- [Automated Media Center](https://www.filebot.net/forums/viewtopic.php?f=4&t=215)
+- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2)
+- [AMC FAQ](http://www.filebot.net/forums/viewtopic.php?f=3&t=7)
 
 ###My TV show naming preferences###
 I keep my shows in the `D:/TV/` folder, and organize the shows by Series-name folders, and episodes by s00e00 titles.   
