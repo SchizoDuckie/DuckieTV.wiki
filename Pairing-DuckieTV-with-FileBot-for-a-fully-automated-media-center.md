@@ -58,7 +58,7 @@ My AMC script set-up processes only TV shows, runs only when the µTorrent downl
 
 ###Problems?###
 To quote Bart Simpson, 
->I did not do it, nobody saw me do it, you cant prove anything.
+>I didn't do it. Nobody saw me do it. You can't prove anything!
 
 - For testing your set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
 
