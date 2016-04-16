@@ -27,7 +27,7 @@ The file naming scheme looks something like this:
 But you can change this scheme to suit your needs just by altering the AMC parameters.
 
 ###My µTorrent set up for Filebot###
-- Setup µTorrent directories. 
+- Setup µTorrent directories.  
 I've set up µTorrent to move all files to a unique folder when downloading is completed. This makes it easier for FileBot to find work.
 ![](http://i.imgur.com/mH7tNX0.png)
 
