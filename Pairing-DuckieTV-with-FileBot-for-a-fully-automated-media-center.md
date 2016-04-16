@@ -1,6 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
-
 If you are looking to automate your DuckieTV show-downloads for use with a media center, then I can recommend using FileBot.
 
 Filebot is a file management system that runs under Java RE, so has multi-platform support, and paired with the Groovy script AMC, you can pretty much automatically do anything with your TV show files as soon as they are downloaded by your torrent Host.
@@ -63,12 +60,12 @@ My AMC script set-up processes only TV shows, runs only when the µTorrent downl
 To quote Bart Simpson, 
 >I did not do it, nobody saw me do it, you cant prove anything.
 
-- For testing you set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
+- For testing your set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
 
-- If you want to keep seeding, but want to also get the show renamed and copied for viewing, 
-- change the parm to `--action copy`
-- delete the `ut_state_allow=11` from the `amc_Args.txt` file
-- move the µTorrent *Run Program* command from the *Run this program when a torrent changes state* box to the *Run this program when a torrent finishes* box.
+- If you want to keep seeding, but also want to get the show renamed and copied for viewing, 
+  - change the parm to `--action copy`
+  - delete the `ut_state_allow=11` from the `amc_Args.txt` file
+  - move the µTorrent *Run Program* command from the *Run this program when a torrent changes state* box to the *Run this program when a torrent finishes* box.
 
 - If you regularly download shows that were broadcast more that two weeks ago, remove the `--filter "age < 14|| !model.any{ it.age < 14}"` from the µTorrent *Run Command*.
 
