@@ -37,8 +37,8 @@ On the µTorrent menu select *preferences*, then the *advanced, Run Program* ent
 ```
 "C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
+The Filebot.laucher.exe is the non-gui version of the program. Use this instead Filebot.exe if you dont want the console to pop up.   
 The filter parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name matching and performance.   
-For testing your changes without destroying files, change the `--action move` parm to `--action test`.
 
 µTorrent directory set up
 ![](http://i.imgur.com/mH7tNX0.png)
@@ -62,5 +62,12 @@ My AMC script set-up processes only TV shows, runs only when the µTorrent downl
 ###Problems?###
 To quote Bart Simpson, 
 >I did not do it, nobody saw me do it, you cant prove anything.
+
+For testing you set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
+
+If you want to keep seeding, but want to also get the show renamed and copied for viewing, 
+- change the parm to `--action copy`
+- delete the `ut_state_allow=11` from the `amc_Args.txt` file
+- move the µTorrent *Run Program* command from the *Run this program when a torrent changes state* box to the *Run this program when a torrent finishes* box.
 
 The FileBot website has an extensive forum with lots of helpful threads and you can ask for help there. [http://www.filebot.net/forums/](http://www.filebot.net/forums/)
