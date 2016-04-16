@@ -16,6 +16,7 @@
 * [[How to install development versions of DuckieTV]]
   * [Chrome Extension](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension)
   * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
+* [[Pairing DuckieTV with FileBot for a fully automated media center]]
 * [[How to raise a Bug Report]]
 * [[Permissions]]
 * [[Privacy Statement]]
