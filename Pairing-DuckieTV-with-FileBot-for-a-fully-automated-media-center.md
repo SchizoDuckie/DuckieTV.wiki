@@ -65,6 +65,7 @@ To quote Bart Simpson,
 - If you want to keep seeding, but also want to get the show renamed and copied for viewing, 
   - change the parm to `--action copy`
   - delete the `ut_state_allow=11` from the `amc_Args.txt` file
+  - change `clean=y` to `clean=n` 
   - move the µTorrent *Run Program* command from the *Run this program when a torrent changes state* box to the *Run this program when a torrent finishes* box.
 
 - If you regularly download shows that were broadcast more that two weeks ago, remove the `--filter "age < 14|| !model.any{ it.age < 14}"` from the µTorrent *Run Command*.
