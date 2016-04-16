@@ -16,7 +16,7 @@ To help you get started, I am going to show you how I have set up FileBot for my
 - [FileBot](https://www.filebot.net/)
 - [Automated Media Center](https://www.filebot.net/forums/viewtopic.php?f=4&t=215)
 - [AMC FAQ](http://www.filebot.net/forums/viewtopic.php?f=3&t=7)
-- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2)
+- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2#p51)
 - [AMC Usage and Examples](https://www.filebot.net/forums/viewtopic.php?f=4&t=5)
 
 ###My TV show naming preferences###
