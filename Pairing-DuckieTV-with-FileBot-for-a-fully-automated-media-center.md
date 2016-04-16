@@ -15,8 +15,9 @@ To help you get started, I am going to show you how I have set up FileBot for my
 ###Documentation###
 - [FileBot](https://www.filebot.net/)
 - [Automated Media Center](https://www.filebot.net/forums/viewtopic.php?f=4&t=215)
-- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2)
 - [AMC FAQ](http://www.filebot.net/forums/viewtopic.php?f=3&t=7)
+- [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2)
+- [AMC Usage and Examples](https://www.filebot.net/forums/viewtopic.php?f=4&t=5)
 
 ###My TV show naming preferences###
 I keep my shows in the `D:/TV/` folder, and organize the shows by Series-name folders, and episodes by s00e00 titles.   
