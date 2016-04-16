@@ -37,8 +37,8 @@ On the µTorrent menu select *preferences*, then the *advanced, Run Program* ent
 ```
 "C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
-The Filebot.laucher.exe is the non-gui version of the program. Use this instead Filebot.exe if you dont want the console to pop up.   
-The filter parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name matching and performance.   
+The *Filebot.laucher.exe* is the non-gui version of the program. Use this instead of *Filebot.exe* if you don't want the console to pop up.   
+The *filter* parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance.   
 
 µTorrent directory set up
 ![](http://i.imgur.com/mH7tNX0.png)
