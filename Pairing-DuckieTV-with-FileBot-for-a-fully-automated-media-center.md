@@ -25,11 +25,11 @@ But you can change this scheme to suit your needs just by altering the AMC param
 
 ###My µTorrent set up for Filebot###
 - Setup µTorrent directories.  
-I've set up µTorrent to move all files to a unique folder when downloading is completed. This makes it easier for FileBot to find work.
+On the µTorrent *Preferences, Directories* page I've set up µTorrent to move all files to a unique folder when downloading is completed. This makes it easier for FileBot to find work.
 ![](http://i.imgur.com/SA3erjR.png)
 
 - Setup µTorrent to run FileBot.  
-On the µTorrent menu select *preferences*, then the *advanced, Run Program* entry, and paste the following in the *Run this program when a torrent changes state* box.
+On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
 "C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
