@@ -27,10 +27,40 @@ The file naming scheme looks something like this:
 But you can change this scheme to suit your needs just by altering the AMC parameters.
 
 ###My µTorrent set up for Filebot###
-- Start µTorrent, select the *preferences menu*, then the *advanced, Run Program* entry, and paste the following in the *Run this program when a torrent changes state* box.
+- Setup µTorrent directories. 
+I've set up µTorrent to move all files to a unique folder when downloading is completed. This makes it easier for FileBot to find work.
+![](http://i.imgur.com/mH7tNX0.png)
+
+- Setup µTorrent to run FileBot.  
+On the µTorrent menu select *preferences*, then the *advanced, Run Program* entry, and paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
-"C:\Program Files\FileBot\filebot.launcher.exe" -script "C:/program files/filebot/amc.groovy" --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
-```
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+```   
+The filter parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name matching and performance.   
+For testing your changes without destroying files, change the `--action move` parm to `--action test`.
+
+µTorrent directory set up
+![](http://i.imgur.com/mH7tNX0.png)
+
 
 ###My AMC set up for FileBot###
+The `D:/TV/amc_args.txt` file contains the parms to tell AMC what to do
+```
+ut_label=TV
+ut_state_allow=11
+unsorted=n
+music=n
+artwork=n
+extras=n
+skipExtract=y
+clean=y
+seriesFormat=d:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s.pad(2)}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
+```
+My AMC script set-up processes only TV shows, runs only when the µTorrent download state is *Final*, meaning files are left alone until seeding is completed, and I don't bother with artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
+
+###Problems?###
+To quote Bart Simpson, 
+>I did not do it, nobody saw me do it, you cant prove anything.
+
+The FileBot website has an extensive forum with lots of helpful threads and you can ask for help there. [http://www.filebot.net/forums/](http://www.filebot.net/forums/)
