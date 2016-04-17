@@ -1,4 +1,4 @@
-You can install a development version of DuckieTV as a Chrome Extension or as a Standalone Program.
+You can install a development version of DuckieTV as a Chrome Browser Extension or as a Standalone Program.
 
 [[How to Install a Development version of the DuckieTV Chrome Browser Extension]]
 
