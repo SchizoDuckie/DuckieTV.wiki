@@ -72,7 +72,7 @@ Now we can
 
 ###Note:###
 You may wish to disable *PROD* to prevent confusion with TABs or Buttons, so
-- find your *PROD* entry in the extensions list, and click on the **Enable** check box so that it is no longer ticked
+- find your *PROD* entry in the extensions list, and click on the **Enabled** check box so that it is no longer ticked
 ![](http://i.imgur.com/obc3UFi.png)
 
 Now you can
