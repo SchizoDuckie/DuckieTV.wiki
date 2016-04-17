@@ -4,7 +4,7 @@ Created by ![](https://avatars2.githubusercontent.com/u/111710?v=3&s=20) [Schizo
 
 It's available on multiple platforms, being currently supported as a Chrome extension, as well as Stand-Alone binaries for Windows, Linux, Mac and Android.
 
-With the integrated DuckieTorrent client you can connect DuckieTV to your local Torrent client and be updated on the download progress without switching applications.
+With the integrated DuckieTorrent client you can connect DuckieTV to your local Torrent Host and be updated on the download progress without switching applications.
 Deluge, qBitTorrent, Transmission, &micro;Torrent/BitTorrent, Tixati and Vuze clients are supported.
 
 
