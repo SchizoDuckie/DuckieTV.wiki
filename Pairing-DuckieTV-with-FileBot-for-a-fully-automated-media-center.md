@@ -59,8 +59,6 @@ My AMC script set-up processes only TV shows, runs only when the µTorrent downl
 To quote Bart Simpson, 
 >I didn't do it. Nobody saw me do it. You can't prove anything!
 
-- If there is an error with this presentation then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
-
 - For testing your set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
 
 - If you want to keep seeding, but also want to get the show copied and renamed for viewing, 
@@ -72,3 +70,6 @@ To quote Bart Simpson,
 - If you regularly download shows that were broadcast more that two weeks ago, remove the `--filter "age < 14|| !model.any{ it.age < 14}"` from the µTorrent *Run Command*.
 
 - The FileBot website has an extensive forum with lots of helpful threads and you can ask for help there. [http://www.filebot.net/forums/](http://www.filebot.net/forums/)
+
+
+- If there is an error with this presentation then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
