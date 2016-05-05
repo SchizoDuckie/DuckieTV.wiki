@@ -34,7 +34,7 @@ On the µTorrent *Preferences, Directories* page I've set up µTorrent to move a
 On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
-"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
 The *Filebot.laucher.exe* is the non-gui version of the program. Use this instead of *Filebot.exe* if you don't want the console to pop up.   
 The *filter* parm restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance.   
