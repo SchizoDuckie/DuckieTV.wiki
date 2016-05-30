@@ -53,6 +53,7 @@ If you have been using a *PROD* version, you may want to clone it's Database for
   - skip to the [[Load the Browser Extension section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#load-the-browser-extension]] below.
 
 ###Additional manifest setup for the SOURCE package###
+
   Choose to
   ####Set up for DuckieTV in *TAB mode*####
   *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
@@ -64,7 +65,7 @@ If you have been using a *PROD* version, you may want to clone it's Database for
   - Find and rename the file called **manifest.json** to **manifest-tab.json**.
   - Find and rename the file called **manifest-app.json** to **manifest.json**.
 
-  Reminder:* the NIGHTLY comes in a NEWTAB or BROWSERACTION package. There is no need to rename the manifest.json files. 
+  *Reminder:* the NIGHTLY comes in a NEWTAB or BROWSERACTION package. There is no need to rename the manifest.json files. 
 
 Now we can
 ###Load the Browser Extension###
