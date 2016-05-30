@@ -55,7 +55,9 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 ###Additional manifest setup for the SOURCE package###
 
   Choose to
+
   ####Set up for DuckieTV in *TAB mode*####
+
   *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
   - *TAB* mode is the default configuration, no additional set up is required.
 
