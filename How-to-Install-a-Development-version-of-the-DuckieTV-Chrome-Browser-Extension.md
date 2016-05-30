@@ -22,13 +22,13 @@ This is a step by step guide on how to install the latest *DEV* version for Chro
 ###Pre requisites:###
 You have the choice of using (1) the *DEV* from the GitHub source, or (2) the *DEV* from the Nightly builds. The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as  the Chrome Webstore, which is fine as long as you are not intending to do your own debugging. If you want to read or change the code then I recommend option (1).
 
-- (1)
+- (1) SOURCE
 
 DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 **OR**
 
-- (2)
+- (2) NIGHTLY
 
 DuckieTV **Nightly Build packaged version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
@@ -52,19 +52,19 @@ If you have been using a *PROD* version, you may want to clone it's Database for
   - Extract the **DuckieTV-mmddyyyy-chrome-xxxxxx.zip** archive to your favourite development directory/folder.
   - skip to the [[Load the Browser Extension section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#load-the-browser-extension]] below.
 
-###Additional manifet setup for the SOURCE package###
-Choose to
-####Set up for DuckieTV in *TAB mode*####
-*TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
-- *TAB* mode is the default configuration, no additional set up is required.
+###Additional manifest setup for the SOURCE package###
+  Choose to
+  ####Set up for DuckieTV in *TAB mode*####
+  *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
+  - *TAB* mode is the default configuration, no additional set up is required.
 
-OR to
-####Set up for DuckieTV in *Button mode*####
-*Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
-- Find and rename the file called **manifest.json** to **manifest-tab.json**.
-- Find and rename the file called **manifest-app.json** to **manifest.json**.
+  OR to
+  ####Set up for DuckieTV in *Button mode*####
+  *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
+  - Find and rename the file called **manifest.json** to **manifest-tab.json**.
+  - Find and rename the file called **manifest-app.json** to **manifest.json**.
 
-Reminder:* the NIGHTLY comes in a NEWTAB or BROWSERACTION package. There is no need to rename the manifest.json files. 
+  Reminder:* the NIGHTLY comes in a NEWTAB or BROWSERACTION package. There is no need to rename the manifest.json files. 
 
 Now we can
 ###Load the Browser Extension###
