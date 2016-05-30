@@ -52,14 +52,14 @@ If you have been using a *PROD* version, you may want to clone it's Database for
   - Extract the **DuckieTV-mmddyyyy-chrome-xxxxxx.zip** archive to your favourite development directory/folder.
   - skip to the [[Load the Browser Extension section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#load-the-browser-extension]] below.
 
-###Additional manifest setup for the SOURCE package###  
+###Additional manifest setup for the SOURCE package###
 Choose to  
-  ####Set up for DuckieTV in *TAB mode* ####  
+####Set up for DuckieTV in *TAB mode* ####
   *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
   - *TAB* mode is the default configuration, no additional set up is required.
 
   OR to
-  ####Set up for DuckieTV in *Button mode*####
+####Set up for DuckieTV in *Button mode*####
   *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
   - Find and rename the file called **manifest.json** to **manifest-tab.json**.
   - Find and rename the file called **manifest-app.json** to **manifest.json**.
