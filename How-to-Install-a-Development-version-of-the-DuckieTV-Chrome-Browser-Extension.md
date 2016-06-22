@@ -20,17 +20,23 @@ This is a step by step guide on how to install the latest *DEV* version for Chro
 
 
 ###Pre requisites:###
-You have the choice of using (1) the *DEV* from the GitHub source, or (2) the *DEV* from the Nightly builds. The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as  the Chrome Webstore, which is fine as long as you are not intending to do your own debugging. If you want to read or change the code then I recommend option (1).
+You have the choice of using 
 
-- (1) SOURCE
-
-DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+- (1) *SOURCE* the *DEV* from the GitHub source,
 
 **OR**
 
-- (2) NIGHTLY
+- (2) *NIGHTLY* the *DEV* from the Nightly builds.
 
-DuckieTV **Nightly Build packaged version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
+The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as the Chrome Webstore, but is not suitable for your own debugging. If you want to read or change the code then I recommend option (1) *SOURCE*.
+
+- for (1) *SOURCE*
+
+  - DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+
+- for (2) *NIGHTLY*
+
+  - DuckieTV **Nightly Build packaged version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
 ###Backup###
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
@@ -46,26 +52,27 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 ![](http://i.imgur.com/VS30B9O.png)
 
 ###Extracting the archive###
-- for (1) SOURCE
+- for (1) *SOURCE*
   - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
-- for (2) NIGHTLY
+
+- for (2) *NIGHTLY*
   - Extract the **DuckieTV-mmddyyyy-chrome-xxxxxx.zip** archive to your favourite development directory/folder.
   - skip to the [[Load the Browser Extension section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#load-the-browser-extension]] below.
 
 ###Additional manifest setup for the SOURCE package###
-Choose to  
+**Choose to**  
 ####Set up for DuckieTV in *TAB mode* ####
   *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
   - *TAB* mode is the default configuration, no additional set up is required.
 
-OR to   
+**OR to**   
 
 ####Set up for DuckieTV in *Button mode*####
   *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
   - Find and rename the file called **manifest.json** to **manifest-tab.json**.
   - Find and rename the file called **manifest-app.json** to **manifest.json**.
 
-  *Reminder:* the NIGHTLY comes in a NEWTAB or BROWSERACTION package. There is no need to rename the manifest.json files. 
+  *Reminder:* the *NIGHTLY* comes in a *NEWTAB* or *BROWSERACTION* package. There is no need to rename the manifest.json files. 
 
 Now we can
 ###Load the Browser Extension###
@@ -90,7 +97,7 @@ Now you can
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
 ###Additional Notes###
-**(1)** To Import your backup to populate the new *DEV* Database
+**(i)** To Import your backup to populate the new *DEV* Database
 - at the **You have not Series Yet!** page click on the **You can Also Import a Backup** button
 ![](http://i.imgur.com/RheNjW5.png)
 - and then click on the **Choose a Backup to Load** button
@@ -100,7 +107,7 @@ Now you can
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#pre-requisites]].
+**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#pre-requisites]].
 After unpacking the archive, you need to let Chrome know of the change.
 ###Refresh Browser Extension###
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
