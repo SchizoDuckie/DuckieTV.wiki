@@ -34,16 +34,26 @@ On the µTorrent *Preferences, Directories* page I've set up µTorrent to move a
 - Setup µTorrent to run FileBot.  
 On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
+
+To process everything as TV shows
 ```
-"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
 The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.   
-The *filter* parameter restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance. If you are processing movies, music, anime, or older tv series, remove the filter parm.
+The *filter* parameter restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance.
+
+To process TV, Movies, Anime, Music
+```
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+```   
 
 
 ###My AMC set up for FileBot###
 The `D:/TV/amc_args.txt` file contains the parms to tell AMC what to do
+
+To process everything as TV shows
 ```
+ut_label=TV
 ut_state_allow=11
 unsorted=n
 music=n
@@ -55,7 +65,24 @@ seriesFormat=d:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s.pad(2)}e
 ```
 My personal AMC script processes everything as TV shows, runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.
 I don't bother with artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
-Reminder: this is an example only. If you want to handle movies, anime and music files, you will need to make adjustments.
+Reminder: this is an example only. If you want to handle movies, anime and music files, you will need to make adjustments, see the example below.
+
+To process TV, Movies, Anime, Music
+```
+ut_state_allow=11
+unsorted=y
+music=y
+artwork=y
+extras=y
+skipExtract=n
+clean=y
+seriesFormat=D:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s.pad(2)}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
+movieFormat=X:/AVI/{n} ({y}) {vf} {ac}{af}
+animeFormat=A:/Anime/{primaryTitle}/{primaryTitle} - {sxe} - {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’ʻ]/, /'/).replacePart(', Part $1')}
+musicFormat=M:/Music/{n}/{album+'/'}{pi.pad(2)+'. '}{artist} - {t}
+unsortedFormat=U:/Unsorted/{file.structurePathTail}
+```
+
 
 ###Problems?###
 To quote Bart Simpson, 
