@@ -22,11 +22,11 @@ This is a step by step guide on how to install the latest *DEV* version for Chro
 ###Pre requisites:###
 You have the choice of using 
 
-- (1) *SOURCE* the *DEV* from the GitHub source,
+- (1) *SOURCE*: the *DEV* from the GitHub source,
 
 **OR**
 
-- (2) *NIGHTLY* the *DEV* from the Nightly builds.
+- (2) *NIGHTLY*: the *DEV* from the Nightly builds.
 
 The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as the Chrome Webstore, but is not suitable for your own debugging. If you want to read or change the code then I recommend option (1) *SOURCE*.
 
