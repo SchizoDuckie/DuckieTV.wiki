@@ -93,6 +93,6 @@ If you are using the Nightly build then you do not have this option, so skip to 
 
 ###Alternate Download locations if you want to use NWJS 0.14.6###
 
-NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/)
+NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/downloads/)
 
 DuckieTV **Development version for NWJS 0.14.6**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.6.zip)
