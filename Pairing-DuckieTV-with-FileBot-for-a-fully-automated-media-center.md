@@ -23,7 +23,8 @@ To help you get started, I am going to show you how I have set up FileBot for my
 I keep my shows in the `D:/TV/` folder, and organize the shows by Series-name folders, and episodes by s00e00 titles.   
 My file naming scheme looks something like this:
 `D:\TV\Archer\s04e02 The Wind Cries Mary.mp4`   
-But you can change this scheme to better suit your needs just by altering the AMC parameters.
+But you can change this scheme to better suit your needs just by altering the AMC parameters. See [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2#p51) for examples.
+
 
 ###My µTorrent set up for Filebot###
 - Setup µTorrent directories.  
