@@ -102,7 +102,7 @@ If you would rather keep the Databases separate then you need to
 
 
 ###Additional Notes###
-**(1)** If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
+**(i)** If you changed the *DEV* Database location, you will want to Import your backup to populate the new Database
 - At the **You have no Series yet!** page, click the **You can also Import a Backup** button
 ![](http://i.imgur.com/GibvNjr.png)
 - and click on the **Choose a Backup to Load** button
@@ -112,7 +112,7 @@ If you would rather keep the Databases separate then you need to
 - and wait until the import is complete.
 
 
-**(2)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#pre-requisites]].
+**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#pre-requisites]].
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
@@ -120,7 +120,6 @@ If you would rather keep the Databases separate then you need to
 
 ###Alternate Download locations if you want to use NWJS 0.14.6###
 - (1) *SOURCE*
-
   NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/downloads/)
 
   DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.14.6 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.6.zip)
