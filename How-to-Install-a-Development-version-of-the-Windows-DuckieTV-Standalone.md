@@ -34,7 +34,7 @@ Also, the Nightly builds is not ideal for debugging. if you want to read or chan
 
 - (2) NIGHTLY
 
-DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
+  DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
 ###Backup###
 before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.
