@@ -80,6 +80,7 @@ If you would rather keep the Databases separate then you need to
 
   - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.
   - look for line **107** `  "name": "DuckieTV-Standalone",` and change it,
+
     for example: `  "name": "DuckieTV-Standalone-Dev",`
   - and **save** your change.
 
