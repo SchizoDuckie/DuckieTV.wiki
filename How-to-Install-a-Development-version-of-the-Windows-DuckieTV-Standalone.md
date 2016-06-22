@@ -30,8 +30,7 @@ Choose between
 
   - (2) *NIGHTLY*: the Self Installing Nightly package.
 
-While the Nightly build is simpler to install, it does not give you the option to use an alternate database location. 
-But the Nightly builds is not ideal for debugging. if you want to read or change the code then choose (1) *SOURCE*. 
+While the *NIGHTLY* build is simpler to install, it does not give you the option to use an alternate database location, and is not ideal for debugging. if you want to read or change the code then choose *SOURCE*. 
 
 - for (1) *SOURCE*
 
