@@ -58,7 +58,8 @@ Choose to
   *TAB mode* allows you to launch DuckieTV by clicking on a **new Chrome Browser TAB**
   - *TAB* mode is the default configuration, no additional set up is required.
 
-  OR to
+OR to   
+
 ####Set up for DuckieTV in *Button mode*####
   *Button mode* allows you to launch DuckieTV by clicking on the **DuckieTV Icon** placed near the right side of the Chrome Browser Address bar.
   - Find and rename the file called **manifest.json** to **manifest-tab.json**.
