@@ -21,9 +21,9 @@ To help you get started, I am going to show you how I have set up FileBot for my
 
 ###My TV show naming preferences###
 I keep my shows in the `D:/TV/` folder, and organize the shows by Series-name folders, and episodes by s00e00 titles.   
-The file naming scheme looks something like this:
+My file naming scheme looks something like this:
 `D:\TV\Archer\s04e02 The Wind Cries Mary.mp4`   
-But you can change this scheme to suit your needs just by altering the AMC parameters.
+But you can change this scheme to better suit your needs just by altering the AMC parameters.
 
 ###My µTorrent set up for Filebot###
 - Setup µTorrent directories.  
@@ -34,7 +34,7 @@ On the µTorrent *Preferences, Directories* page I've set up µTorrent to move a
 On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
-"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "age < 14|| !model.any{ it.age < 14}" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
 The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.   
 The *filter* parameter restricts the fetching of episodes names from theTVDB.com to those within the last 14 days to improve file name auto-detection matching and performance.   
@@ -43,7 +43,6 @@ The *filter* parameter restricts the fetching of episodes names from theTVDB.com
 ###My AMC set up for FileBot###
 The `D:/TV/amc_args.txt` file contains the parms to tell AMC what to do
 ```
-ut_label=TV
 ut_state_allow=11
 unsorted=n
 music=n
@@ -53,7 +52,9 @@ skipExtract=y
 clean=y
 seriesFormat=d:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s.pad(2)}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
 ```
-My AMC script set-up processes only TV shows, runs only when the µTorrent download state is *Final*, meaning files are left alone until seeding is completed, and I don't bother with artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
+My personal AMC script processes everything as TV shows, runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.
+I don't bother with artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
+Reminder: this is an example only. If you want to handle movies, anime and music files, you will need to make adjustments.
 
 ###Problems?###
 To quote Bart Simpson, 
