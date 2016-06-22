@@ -22,14 +22,16 @@ Choose between (1) the DuckieTV GitHub archive and NWJS pairing, or (2) the Self
 While the Nightly build is simpler to install, it does not give you the option to use an alternate database location. 
 
 Also, the Nightly builds is not ideal for debugging. if you want to read or change the code then I recommend option (1). 
-- (1)
+- (1) SOURCE
 
-NW.js SDK **0.12.3** *or newer*. [Get the latest SDK version at the official download site here](http://nwjs.io/)
+NW.js SDK **0.12.3**. [Get NWJS SDK 0.12.3 at the official download site here](http://dl.nwjs.io/v0.12.3/) and click on the nwjs-symbol-v0.12.3 for your platform version (example: nwjs-symbol-v0.12.3-osx-ia32.zip).
+
+**Note:** if you want to use the latest NWJS LTS SDK version (0.14.6) of NWJS, [[jump here for alternate download location|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#Alternate Download locations if you want to use NWJS 0.14.6]].
 
 DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 **OR**
-- (2)
+- (2) NIGHTLY
 
 DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
@@ -87,3 +89,10 @@ If you are using the Nightly build then you do not have this option, so skip to 
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+
+
+###Alternate Download locations if you want to use NWJS 0.14.6###
+
+NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/)
+
+DuckieTV **Development version for NWJS 0.14.6**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.6.zip)
