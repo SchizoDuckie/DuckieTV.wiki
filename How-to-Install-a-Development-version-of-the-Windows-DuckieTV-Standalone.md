@@ -28,7 +28,7 @@ Also, the Nightly builds is not ideal for debugging. if you want to read or chan
 
   **Note:** if you want to use the latest NWJS LTS SDK version (0.14.6), [[jump here for alternate download location|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#alternate-download-locations-if-you-want-to-use-nwjs-0146]].
 
-  DuckieTV **Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+  DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.12.3 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 **OR**
 
@@ -96,4 +96,6 @@ If you are using the Nightly build then you do not have this option, so skip to 
 
 NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/downloads/)
 
-DuckieTV **Development version for NWJS 0.14.6**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.6.zip)
+DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.14.6 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.6.zip)
+
+[[Return back to next step|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#backup]]
