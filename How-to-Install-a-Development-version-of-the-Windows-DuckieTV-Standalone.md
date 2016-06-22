@@ -24,16 +24,16 @@ This guide is based on my installation on the **Windows 7** platform, but should
 ###Pre requisites:###
 Choose between
 
-  (1) *SOURCE*: the DuckieTV GitHub archive and NWJS pairing.
+  - (1) *SOURCE*: the DuckieTV GitHub archive and NWJS pairing.
 
 **OR**
 
-  (2) *NIGHTLY*: the Self Installing Nightly package.
+  - (2) *NIGHTLY*: the Self Installing Nightly package.
 
   While the Nightly build is simpler to install, it does not give you the option to use an alternate database location. 
   But the Nightly builds is not ideal for debugging. if you want to read or change the code then choose (1) *SOURCE*. 
 
-- (1) *SOURCE*
+- for (1) *SOURCE*
 
   - NW.js SDK **0.12.3**. [Get NWJS SDK 0.12.3 at the official download site here](http://dl.nwjs.io/v0.12.3/) and click on the *nwjs-symbol-v0.12.3* for your platform (example: nwjs-symbol-v0.12.3-osx-ia32.zip).
 
@@ -41,9 +41,7 @@ Choose between
 
   - DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.12.3 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
-**OR**
-
-- (2) *NIGHTLY*
+- for (2) *NIGHTLY*
 
   - DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
@@ -62,14 +60,12 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 
 ###Extracting the archives###
 
-- (1) *SOURCE*
+- for (1) *SOURCE*
   - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.
   - and do the same for the __nwjs-v\*-\*.\*__ archive.
   - now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.
 
-**OR**
-
-- (2) *NIGHTLY*
+- for (2) *NIGHTLY*
   - Launch the program to install *DEV*.
 
 ###Using prior Databases###
@@ -80,27 +76,23 @@ If you were previously using a *PROD* release, you can choose to continue using 
 If you would rather keep the Databases separate then you need to
 
 ###Change *DEV* Database location###
-- (1) *SOURCE*
+- for (1) *SOURCE*
 
   - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.
   - look for line **107** `  "name": "DuckieTV-Standalone",` and change it,
     for example: `  "name": "DuckieTV-Standalone-Dev",`
   - and **save** your change.
 
-**OR**
-
-- (2) *NIGHTLY*
+- for (2) *NIGHTLY*
 
   - Skip to the [[Start up DEV section|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#start-up-dev]].
 
 ###Start up *DEV*###
-- (1) *SOURCE*
+- for (1) *SOURCE*
 
   - find the program **NWJS** and launch it. You are now running the *DEV* version!!
 
-**OR**
-
-- (2) *NIGHTLY*
+- for (2) *NIGHTLY*
 
   - find the program **DuckieTV** and launch it. You are now running the *DEV* version!!
 
@@ -123,7 +115,7 @@ If you would rather keep the Databases separate then you need to
 
 
 ###Alternate Download locations if you want to use NWJS 0.14.6###
-- (1) *SOURCE*
+- for (1) *SOURCE*
 
   - NW.js SDK **0.14.6**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/downloads/)
 
