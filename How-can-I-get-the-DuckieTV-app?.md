@@ -24,4 +24,5 @@ Development Nightly builds
 --------------------------
 Once a day the development source is packaged into installable builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
 
-* you can find the nightly build downloads [here](https://github.com/DuckieTV/Nightlies/releases). 
+* You can find the [nightly build downloads here](https://github.com/DuckieTV/Nightlies/releases). 
+* You can raise a [Nightly issue ticket on Github here](https://github.com/SchizoDuckie/DuckieTV/issues/new)
