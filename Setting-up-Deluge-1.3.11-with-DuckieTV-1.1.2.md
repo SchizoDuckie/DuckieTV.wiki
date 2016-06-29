@@ -30,31 +30,31 @@ Now we can
 Start up **DuckieTV** and
 ###configure the DuckieTV Deluge Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/FjQ4Ysu.png)
+![](http://i.imgur.com/U7y6nrr.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/x0Pzq3r.png)
+![](http://i.imgur.com/nFzG2Vx.png)
 
 - Now click on the **Deluge** radio button
-![](http://i.imgur.com/d3v4swS.png)
+![](http://i.imgur.com/B3ruppg.png)
 
 - And then click on the **Reload DuckieTV to use Deluge** button
-![](http://i.imgur.com/f75rbTZ.png)
+![](http://i.imgur.com/jNnfWdU.png)
 
 - Next, click on the **Deluge Integration** button
-![](http://i.imgur.com/oKbsaH9.png)
+![](http://i.imgur.com/W6vzbS1.png)
 
 - if you want to change the default Deluge **Web UI password**, read the **FAQ** [here](http://dev.deluge-torrent.org/wiki/Faq#WebUI) and enter your chosen **Web UI password** in the **Password** box.
-![](http://i.imgur.com/9GLOBbh.png)
+![](http://i.imgur.com/LPF5NRA.png)
 
 - if you are running Deluge on a different computer then enter its ip address in the **Deluge Address** box.
-![](http://i.imgur.com/1A08BHj.png)
+![](http://i.imgur.com/e6O6HmK.png)
 
 - Now click on the **Test and Save** button
-![](http://i.imgur.com/Lh61YqW.png)
+![](http://i.imgur.com/kMK5DKx.png)
 
 - You are connected!
-![](http://i.imgur.com/CgotfYZ.png)
+![](http://i.imgur.com/q0513ZH.png)
 
 If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side.
 
