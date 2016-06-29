@@ -25,28 +25,28 @@ Once you have installed **qBitTorrent**, start it up and
 Start up **DuckieTV** and
 ###configure the DuckieTV qBitTorrent 3.2+ Integration.###
 - Start up **DuckieTV** and click on the **Settings** Icon
-![](http://i.imgur.com/d5R0M1x.png)
+![](http://i.imgur.com/lG4WvSW.png)
 
 - Click on the **Torrent** button
-![](http://i.imgur.com/A65dlv9.png)
+![](http://i.imgur.com/Geku4Kp.png)
 
-- Click on the **qBitTorrent 3.2+** radio button
-![](http://i.imgur.com/tkSGgEh.png)
+- Click on the **qBitTorrent 3.2+** button
+![](http://i.imgur.com/EckJHuQ.png)
 
 - Click the **Reload DuckieTV to use qBitTorrent 3.2+** button
-![](http://i.imgur.com/rqQzYlj.png)
+![](http://i.imgur.com/e44eRHu.png)
 
 - Click on the **qBitTorrent 3.2+ integration** button
-![](http://i.imgur.com/Dxk1HQs.png)
+![](http://i.imgur.com/ADclTtD.png)
 
 - Enter the same **username** and **password** that you used on qBitTorrent
-![](http://i.imgur.com/IeMFZGL.png)
+![](http://i.imgur.com/c3EfZaK.png)
 
 - if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/iUY3KDp.png)
+![](http://i.imgur.com/u8iuDcr.png)
 
 - Click on the **Test and Save** button
-![](http://i.imgur.com/mHgFJfc.png)
+![](http://i.imgur.com/EOVM94B.png)
 
 - You are connected!
 ![](http://i.imgur.com/tdTLQw2.png)
