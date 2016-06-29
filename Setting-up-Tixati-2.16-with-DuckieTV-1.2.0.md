@@ -28,31 +28,31 @@ Note the **/** separating the username and password, a requirement for this pane
 Start up **DuckieTV** and
 ###configure the DuckieTV Tixati Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/eSzBDn5.png)
+![](http://i.imgur.com/sBuzbK6.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/khn7rSZ.png)
+![](http://i.imgur.com/0kxbujs.png)
 
 - Now click on the **Tixati** button
-![](http://i.imgur.com/E25ywQb.png)
+![](http://i.imgur.com/NVFCYSx.png)
 
 - Click on the **Reload DuckieTV to use Tixati** button
-![](http://i.imgur.com/nrpKe10.png)
+![](http://i.imgur.com/OLOeiMB.png)
 
 - And then click on the **Tixati Integration** button
-![](http://i.imgur.com/dvxJj1J.png)
+![](http://i.imgur.com/kIs0Amm.png)
 
 - Now enter the **Username** and **Password** that you previously set up on Tixati
-![](http://i.imgur.com/tPdbv9P.png)
+![](http://i.imgur.com/5jiyiSX.png)
 
 - if you are running Tixati on a different computer than DuckieTV then enter its ip address in the **Tixati Address** box
-![](http://i.imgur.com/LzJb1S5.png)
+![](http://i.imgur.com/nkzufQ9.png)
 
 - And click on the **Test and Save** button
-![](http://i.imgur.com/V0lbJTf.png)
+![](http://i.imgur.com/PLzHdvJ.png)
 
 - You are connected!
-![](http://i.imgur.com/ceibE2P.png)
+![](http://i.imgur.com/GeEEMJE.png)
 
 If all went well, you should see a green dot next to the **DuckieTV Tixati Icon** on the left hand side.
 
