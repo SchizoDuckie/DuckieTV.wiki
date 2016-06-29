@@ -35,7 +35,7 @@ Start up **DuckieTV** and
 - And then click on the **Torrent** button
 ![](http://i.imgur.com/nFzG2Vx.png)
 
-- Now click on the **Deluge** radio button
+- Now click on the **Deluge** button
 ![](http://i.imgur.com/B3ruppg.png)
 
 - And then click on the **Reload DuckieTV to use Deluge** button
