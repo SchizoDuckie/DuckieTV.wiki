@@ -53,31 +53,31 @@ Now we can
 Start up **DuckieTV** and
 ###configure the DuckieTV Vuze Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/pVGwh66.png)
+![](http://i.imgur.com/5B2fHdg.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/4Wjhr9B.png)
+![](http://i.imgur.com/LIkKVmr.png)
 
-- Now click on the **Vuze** radio button
-![](http://i.imgur.com/KltACs7.png)
+- Now click on the **Vuze** button
+![](http://i.imgur.com/IOhYrOW.png)
 
 - And then click on the **Reload DuckieTV to use Vuze** button
-![](http://i.imgur.com/V8o8j27.png)
+![](http://i.imgur.com/veCAzGu.png)
 
 - Next, click on the **Vuze Integration** button
-![](http://i.imgur.com/deBWtie.png)
+![](http://i.imgur.com/ms68ifc.png)
 
 - Enter the same **Username** and **Password** that you used on the Vuze **HTML Web UI** settings page
-![](http://i.imgur.com/SNhLgPl.png)
+![](http://i.imgur.com/aZGLmKZ.png)
 
 - if you are running Vuze on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/MhuFXBP.png)
+![](http://i.imgur.com/ahxh4kG.png)
 
 - Now click on the **Test and Save** button
 ![](http://i.imgur.com/VMJtK2z.png)
 
 - You are connected!
-![](http://i.imgur.com/vKbvW3q.png)
+![](http://i.imgur.com/ynnZB5D.png)
 
 If all went well, you should see a green dot next the the **DuckieTV Vuze Icon** on the left hand side.
 
