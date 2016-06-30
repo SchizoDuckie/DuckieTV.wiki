@@ -1,11 +1,11 @@
 This is a step by step guide on how to set up **Transmission 2.84+** with DuckieTV 1.1.2+.
-This guide is based on my installation on a **Windows 7** platform of **Transmission-Qt**, the windows flavour of **Transmission**, but this guide should hold true across the other platforms (more or less).
+This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 ###Advanced Settings###
 If you are wanting to set up DuckieTV to connect to a Transmission seed box service, then read this [guide](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example) instead.
 
 ###Pre requisites:###
-Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](http://sourceforge.net/projects/trqtw/)
+Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](https://download.transmissionbt.com/files/) *(bottom of the list, 64bit transmission-2.92-x64.msi & 32bit transmission-2.92-x86.msi )*
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
@@ -30,31 +30,31 @@ Once you have installed **Transmission**, start it up and
 Start up **DuckieTV** and
 ###configure the DuckieTV Transmission Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/fopVA7B.png)
+![](http://i.imgur.com/8Twkzw6.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/76TAYZ3.png)
+![](http://i.imgur.com/6cdR9hz.png)
 
-- Now click on the **Transmission** radio button
-![](http://i.imgur.com/JIs1JS1.png)
+- Now click on the **Transmission** button
+![](http://i.imgur.com/VRrM4Yp.png)
 
 - And then click on the **Reload DuckieTV to use Transmission** button
-![](http://i.imgur.com/YKnaGb7.png)
+![](http://i.imgur.com/2Y5FpX8.png)
 
 - Next, click on the **Transmission Integration** button
-![](http://i.imgur.com/zyLxBQn.png)
+![](http://i.imgur.com/k50zqPn.png)
 
 - Enter the same **Username** and **Password** that you used on the Transmission **Remote Control** settings page
-![](http://i.imgur.com/5vjFxf6.png)
+![](http://i.imgur.com/LNPsLsN.png)
 
 - if you are running Transmission on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/2KbJB8Y.png)
+![](http://i.imgur.com/A9r7oCt.png)
 
 - And press the **Test and Save** button
-![](http://i.imgur.com/mMNd2j3.png)
+![](http://i.imgur.com/hJYvrkX.png)
 
 - you are connected!
-![](http://i.imgur.com/gWRzTh7.png)
+![](http://i.imgur.com/Z9qv575.png)
 If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.
 
 ###Problems?###
