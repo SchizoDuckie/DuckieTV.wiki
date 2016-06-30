@@ -4,7 +4,7 @@ This guide is based on my installation on the **Windows 7** platform, but this g
 ###Pre requisites:###
 Vuze Bittorrent **5.6.x.x** *or newer*. [Get the latest version at the official download site here](https://www.vuze.com/)
 
-Vuze Web Remote **0.5.9** *or newer*. [Installed using the Vuze Plugin manager, described below.]() 
+Vuze Web Remote **0.5.9** *or newer*. [Installed using the Vuze Plugin manager, described below.](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-5.6-with-DuckieTV-1.1.2#access-the-vuze-plugin-manager) 
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
