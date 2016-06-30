@@ -31,31 +31,31 @@ Once you have installed **&micro;Torrent**, start it up and
 Start up **DuckieTV** and
 ###configure the DuckieTV &micro;Torrent Web UI Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/jW1va34.png)
+![](http://i.imgur.com/ZXPP0KA.png)
 
 - And then click on the **Torrent** button
-![](http://i.imgur.com/ZIr1skY.png)
+![](http://i.imgur.com/atobidY.png)
 
-- Now click on the **&micro;Torrent Web UI** radio button
-![](http://i.imgur.com/LiBicIG.png)
+- Now click on the **&micro;Torrent Web UI** button
+![](http://i.imgur.com/fEQ76G3.png)
 
 - And then click on the **Reload DuckieTV to use &micro;Torrent Web UI** button
-![](http://i.imgur.com/NiA8yi8.png)
+![](http://i.imgur.com/ecDDKcl.png)
 
 - Next, click on the **&micro;Torrent Web UI Integration** button
-![](http://i.imgur.com/7BNx9YN.png)
+![](http://i.imgur.com/KF5hOyk.png)
 
 - Enter the same **Username** and **Password** that you used on the &micro;Torrent **Web UI** settings page
-![](http://i.imgur.com/wPskbyF.png)
+![](http://i.imgur.com/btVLfU6.png)
 
 - if you are running &micro;Torrent on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/zVK8xCy.png)
+![](http://i.imgur.com/2OyMlcW.png)
 
 - And press the **Test and Save** button
-![](http://i.imgur.com/3fA7Kv3.png)
+![](http://i.imgur.com/RbUn7Ty.png)
 
 - you are connected!
-![](http://i.imgur.com/J89f7Tq.png)
+![](http://i.imgur.com/O6HAJ1d.png)
 If all went well, you should see a green dot next to the **&micro;Torrent Web UI Icon** on the left hand side.
 
 ###Problems?###
