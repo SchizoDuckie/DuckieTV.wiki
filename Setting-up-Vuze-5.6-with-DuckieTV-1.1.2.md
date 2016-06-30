@@ -74,7 +74,7 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/ahxh4kG.png)
 
 - Now click on the **Test and Save** button
-![](http://i.imgur.com/VMJtK2z.png)
+![](http://i.imgur.com/WoedMyS.png)
 
 - You are connected!
 ![](http://i.imgur.com/ynnZB5D.png)
