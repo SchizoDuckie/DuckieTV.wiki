@@ -49,7 +49,7 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/EOVM94B.png)
 
 - You are connected!
-![](http://i.imgur.com/tdTLQw2.png)
+![](http://i.imgur.com/6ZOkZGK.png)
 
 If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side.
 
