@@ -8,7 +8,7 @@ qBitTorrent **prior to version 3.2**.
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **qBitTorrent**, start it up and
+Start up **qBitTorrent** and
 ###access the Web UI configuration page.###
 - Click on the **Tools** menu, and select the **Options** entry
 ![](http://i.imgur.com/zF9zQgK.png)
@@ -25,31 +25,31 @@ Once you have installed **qBitTorrent**, start it up and
 Start up **DuckieTV** and
 ###configure the DuckieTV qBitTorrent Integration.###
 - Start up DuckieTV and click on the **Settings** Icon
-![](http://i.imgur.com/ktxtuqM.png)
+![](http://i.imgur.com/dDqDlyX.png)
 
 - Click on the **Torrent** button
-![](http://i.imgur.com/O4ApjMU.png)
+![](http://i.imgur.com/ro7I1J0.png)
 
-- Click on the **qBitTorrent** radio button
-![](http://i.imgur.com/mXSH5Fb.png)
+- Click on the **qBitTorrent (pre 3.2)** button
+![](http://i.imgur.com/vxdulQm.png)
 
-- Click the **Reload DuckieTV to use qBitTorrent** button
-![](http://i.imgur.com/6AfXwub.png)
+- Click the **Reload DuckieTV to use qBitTorrent (pre 3.2)** button
+![](http://i.imgur.com/BGH8q0V.png)
 
-- Click on the **qBitTorrent integration** button
-![](http://i.imgur.com/HlfyQnx.png)
+- Click on the **qBitTorrent (pre 3.2) integration** button
+![](http://i.imgur.com/kh65Gb1.png)
 
 - Enter the same **username** and **password** that you used on qBitTorrent
-![](http://i.imgur.com/zJWgY7g.png)
+![](http://i.imgur.com/yVMURmk.png)
 
 - if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/YRoToJY.png)
+![](http://i.imgur.com/0C0pWfM.png)
 
 - Click on the **Test and Save** button
-![](http://i.imgur.com/q03256n.png)
+![](http://i.imgur.com/JKw2WTN.png)
 
 - You are connected!
-![](http://i.imgur.com/TkjAFRL.png)
+![](http://i.imgur.com/lLtf8Qe.png)
 
 If all went well, you should see a green dot next to the qBitTorrent Icon on the left hand side.
 
