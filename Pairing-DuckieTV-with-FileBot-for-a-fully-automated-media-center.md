@@ -12,8 +12,9 @@ To help you get started, I am going to show you how I have set up FileBot for my
 - Java RE **8 Update 74+**. The FileBot installer will automatically download this if it is required.
 - AMC. The latest Groovy script is fetched automatically when you invoke Filebot from your Torrent Host.
 
-###Documentation###
+###Recommended Reading / Documentation###
 - [FileBot](https://www.filebot.net/)
+- [Scripts and Automation](http://www.filebot.net/script.html)
 - [Automated Media Center](https://www.filebot.net/forums/viewtopic.php?f=4&t=215)
 - [AMC FAQ](http://www.filebot.net/forums/viewtopic.php?f=3&t=7)
 - [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2#p51)
