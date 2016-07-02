@@ -40,7 +40,7 @@ On the µTorrent *Preferences, Advanced, Run Program* page, paste the following 
 "C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "any{episode; age < 92}{true}" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
 The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.   
-I also filter episode to those within the last 3 months. This helps episode title matching by excluding series that have similar names and could prevent a successful renaming match. If you regularly download episodes that have been aired morethan 3 months ago you should consider adjusting the filter or even removing it altogether.
+I also filter episode to those within the last 3 months. This helps episode title matching by excluding series that have similar names and could prevent a successful renaming match. If you regularly download episodes that have been aired more than 3 months ago, then you should consider adjusting the filter age, or even removing the filter parm altogether.
 
 
 ###My AMC set up for FileBot###
