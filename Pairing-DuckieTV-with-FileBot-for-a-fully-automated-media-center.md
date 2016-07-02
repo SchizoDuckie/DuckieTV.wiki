@@ -15,6 +15,7 @@ To help you get started, I am going to show you how I have set up FileBot for my
 ###Recommended Reading / Documentation###
 - [FileBot](https://www.filebot.net/)
 - [Scripts and Automation](http://www.filebot.net/script.html)
+- [FileBot Format Expressions](http://www.filebot.net/naming.html)
 - [Automated Media Center](https://www.filebot.net/forums/viewtopic.php?f=4&t=215)
 - [AMC FAQ](http://www.filebot.net/forums/viewtopic.php?f=3&t=7)
 - [AMC default formats](https://www.filebot.net/forums/viewtopic.php?f=5&t=2#p51)
@@ -36,9 +37,10 @@ On the µTorrent *Preferences, Directories* page I've set up µTorrent to move a
 On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
-"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
+"C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "any{episode; age < 92}{true}" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
-The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.
+The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.   
+I also filter episode to those within the last 3 months. This helps episode title matching by excluding series that have similar names and could prevent a successful renaming match. If you regularly download episodes that have been aired morethan 3 months ago you should consider adjusting the filter or even removing it altogether.
 
 
 ###My AMC set up for FileBot###
@@ -52,10 +54,10 @@ artwork=n
 extras=n
 skipExtract=y
 clean=y
-seriesFormat=d:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s.pad(2)}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
-movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac}{af}
+seriesFormat=D:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
+movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac}{af}.replace('6ch','5.1').replace('AC3','DD')
 ```
-My personal AMC script runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.
+My personal AMC script runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.   
 I don't bother downloading music, artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
 
 ###Problems?###
