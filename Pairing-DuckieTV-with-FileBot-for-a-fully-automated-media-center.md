@@ -68,10 +68,10 @@ To quote Bart Simpson,
 - For testing your set up, you can do a *Dry Run* by changing the `--action move` parm to `--action test`.   
 
 - If you want to keep seeding, but also want to get the show copied and renamed for viewing, 
-  - change the parm to `--action copy`
   - delete the `ut_state_allow=11` from the `amc_Args.txt` file
   - change `clean=y` to `clean=n` 
   - move the µTorrent *Run Program* command from the *Run this program when a torrent changes state* box to the *Run this program when a torrent finishes* box.
+  - change the command `-- action move` to `--action copy`
 
 - The FileBot website has an extensive forum with lots of helpful threads and you can ask for help there. [http://www.filebot.net/forums/](http://www.filebot.net/forums/)
 
