@@ -55,7 +55,7 @@ artwork=n
 extras=n
 skipExtract=y
 clean=y
-seriesFormat=D:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/s{s}e{e.pad(2)} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
+seriesFormat=D:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/{s00e00} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
 movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac}{af}.replace('6ch','5.1').replace('2ch','2.0').replace('AC3','DD')
 ```
 My personal AMC script runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.   
