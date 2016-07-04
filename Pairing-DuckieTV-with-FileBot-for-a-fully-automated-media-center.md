@@ -56,7 +56,7 @@ extras=n
 skipExtract=y
 clean=y
 seriesFormat=D:/TV/{n.sortName('$2, $1').replaceTrailingBrackets()}/{s00e00} {t.replaceAll(/[!?.]+$/).replaceAll(/[`´‘’?]/, "'").lowerTrail()}
-movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac}{af}.replace('6ch','5.1').replace('2ch','2.0').replace('AC3','DD')
+movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac.replace('AC3','DD')}{af.replace('6ch','5.1').replace('2ch','2.0')}
 ```
 My personal AMC script runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.   
 I don't bother downloading music, artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
