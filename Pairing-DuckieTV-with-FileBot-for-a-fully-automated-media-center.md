@@ -62,6 +62,35 @@ movieFormat=X:/AVI/{n.sortName('$2, $1').lowerTrail()} ({y}) {vf} {ac.replace('A
 My personal AMC script runs only when the µTorrent download state is *Final*, which means files are left alone until seeding is completed.   
 I don't bother downloading music, artwork, extras, subtitles or archives. All other files in the downloaded torrent directory are deleted after the show is renamed and moved to its final folder.
 
+###Options###
+Here is a list of useful options, lifted straight from the FileBot AMC page for your convenience. Note you can get AMC to inform Kodi, Plex or even Emby to rescan their libraries.
+```
+**--def music=y** Process music files as well. Disabled by default.
+--conflict skip Never override existing files if the same media is downloaded multiple times
+--conflict auto Override existing media only if new media is better
+--def subtitles=en,de,fr Download subtitles for the given languages
+--def artwork=y Fetch artwork/nfo
+--def extras=y Generate *.url files and fetch all available backdrops
+--def kodi=host Tell the given Kodi/XBMC instance to rescan it's library
+--def plex=host:token Tell the given Plex instance to rescan it's library. Plex Home instances require an authentication token.
+--def emby=host:apikey Tell the given Emby instance to rescan it's library.
+--def pushover=userkey[:apikey] Send update notifications to your devices via Pushover. It is recommended that you create your own API key.
+--def pushbullet=apikey Send full reports to all your PushBullet devices
+--def gmail=username:password Use the following gmail account to send and receive full reports. You must use an App Password for security reasons.
+--def mail=host:port:from Send email via private mail server
+--def mailto=email Send report to the given email address (optional, email to yourself if not set)
+--def reportError=y Report errors via email
+--def storeReport=y Save reports to local filesystem
+--def skipExtract=y Do not extract archives
+--def deleteAfterExtract=y Delete archives after extraction
+--def clean=y Automatically remove empty folders and clutter files that may be left behind after moving the video files, or temporary extracted files after copying
+--def exec="echo '{file}'" Run program on newly processed files
+--def unsorted=y Move media files that cannot be identified to a separate folder
+--def ignore=regex Ignore filepaths that match the given regular expression
+--def minFileSize=0 Only process video files larger than the given number (in bytes). Defaults to 50 MB.
+--def minLengthMS=0 Only process videos longer than the given number (in milliseconds). Defaults to 10 minutes.
+--def excludeList=amc.txt Keep a list of previously processed files to be ignored in future runs (if you run this script on the same files repeatedly you must enable this option)
+```
 ###Problems?###
 To quote Bart Simpson, 
 >I didn't do it. Nobody saw me do it. You can't prove anything!
