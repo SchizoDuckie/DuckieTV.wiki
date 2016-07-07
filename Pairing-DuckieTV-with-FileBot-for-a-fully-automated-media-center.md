@@ -70,13 +70,13 @@ Here is a list of useful options, lifted straight from the FileBot AMC page for 
 **--conflict auto** Override existing media only if new media is better   
 **--def subtitles=en,de,fr** Download subtitles for the given languages   
 **--def artwork=y** Fetch artwork/nfo   
-**--def extras=y** Generate *.url files and fetch all available backdrops   
+**--def extras=y** Generate \*.url files and fetch all available backdrops   
 **--def kodi=host** Tell the given Kodi/XBMC instance to rescan it's library   
-**--def plex=host:token** Tell the given Plex instance to rescan it's library. Plex Home instances require an authentication token.   
+**--def plex=host:token** Tell the given Plex instance to rescan it's library. Plex Home instances require an [authentication token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token).   
 **--def emby=host:apikey** Tell the given Emby instance to rescan it's library.   
-**--def pushover=userkey[:apikey]** Send update notifications to your devices via Pushover. It is recommended that you create your own API key.   
-**--def pushbullet=apikey** Send full reports to all your PushBullet devices   
-**--def gmail=username:password** Use the following gmail account to send and receive full reports. You must use an App Password for security reasons.   
+**--def pushover=userkey[:apikey]** Send update notifications to your devices via [Pushover](https://pushover.net/). It is recommended that you [create your own API key](https://pushover.net/apps/clone/FileBot).   
+**--def pushbullet=apikey** Send full reports to all your [PushBullet](https://www.pushbullet.com/) devices   
+**--def gmail=username:password** Use the following gmail account to send and receive full reports. You must use an [App Password](https://support.google.com/accounts/answer/185833?hl=en) for security reasons.   
 **--def mail=host:port:from** Send email via private mail server    
 **--def mailto=email** Send report to the given email address (optional, email to yourself if not set)   
 **--def reportError=y** Report errors via email   
@@ -86,7 +86,7 @@ Here is a list of useful options, lifted straight from the FileBot AMC page for 
 **--def clean=y** Automatically remove empty folders and clutter files that may be left behind after moving the video files, or temporary extracted files after copying   
 **--def exec="echo '{file}'"** Run program on newly processed files   
 **--def unsorted=y** Move media files that cannot be identified to a separate folder   
-**--def ignore=regex** Ignore filepaths that match the given regular expression   
+**--def ignore=regex** Ignore filepaths that match the given [regular expression](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html#sum)   
 **--def minFileSize=0** Only process video files larger than the given number (in bytes). Defaults to 50 MB.   
 **--def minLengthMS=0** Only process videos longer than the given number (in milliseconds). Defaults to 10 minutes.   
 **--def excludeList=amc.txt** Keep a list of previously processed files to be ignored in future runs (if you run this script on the same files repeatedly you must enable this option)   
