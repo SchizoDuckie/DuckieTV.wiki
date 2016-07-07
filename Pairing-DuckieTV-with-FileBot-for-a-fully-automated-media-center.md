@@ -30,18 +30,19 @@ But you can change this scheme to better suit your needs just by altering the AM
 
 
 ###My µTorrent set up for Filebot###
-- Setup µTorrent directories.  
-On the µTorrent *Preferences, Directories* page I've set up µTorrent to move all files to a unique folder when downloading is completed. This makes it easier for FileBot to find work.
-![](http://i.imgur.com/SA3erjR.png)
+- Setup µTorrent download directory.  
+On the µTorrent *Preferences, Directories* page I've set up µTorrent with a default download directory. This makes it easier for FileBot to find work.
+![](http://i.imgur.com/HroklmQ.png)
 
 - Setup µTorrent to run FileBot.  
-On the µTorrent *Preferences, Advanced, Run Program* page, paste the following in the *Run this program when a torrent changes state* box.
+On the µTorrent *Preferences, Advanced, Run Program* page, I've pasted the following (see below) in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
 "C:\Program Files\FileBot\filebot.launcher.exe" -script fn:amc --action move -non-strict -no-xattr --log-file "d:/tv/amc.log" --filter "any{episode; age < 92}{true}" --def "@d:/TV/amc_args.txt" "ut_label=%L" "ut_state=%S" "ut_title=%N" "ut_kind=%K" "ut_file=%F" "ut_dir=%D"
 ```   
 The *Filebot.launcher.exe* is the non-gui version of the program. If you want the console to pop up then use *Filebot.exe*.   
-I also filter episode to those within the last 3 months. This helps episode title matching by excluding series that have similar names and could prevent a successful renaming match. If you regularly download episodes that have been aired more than 3 months ago, then you should consider adjusting the filter age, or even removing the filter parm altogether.
+I also filter episode to those within the last 3 months. This helps episode title matching by excluding series that have similar names that could prevent a successful renaming match. If you regularly download episodes that have been aired more than 3 months ago, then you should consider adjusting the filter age value, or even removing the filter parm altogether.   
+Note: The filter only applies to episodes. Movies ignore the filter :-)
 
 
 ###My AMC set up for FileBot###
