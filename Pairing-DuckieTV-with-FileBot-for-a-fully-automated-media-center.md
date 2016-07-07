@@ -30,11 +30,11 @@ But you can change this scheme to better suit your needs just by altering the AM
 
 
 ###My µTorrent set up for Filebot###
-- Setup µTorrent download directory.  
+- ####Setup µTorrent download directory.####   
 On the µTorrent *Preferences, Directories* page I've set up µTorrent with a default download directory. This makes it easier for FileBot to find work.
 ![](http://i.imgur.com/HroklmQ.png)
 
-- Setup µTorrent to run FileBot.  
+- ####Setup µTorrent to run FileBot.####   
 On the µTorrent *Preferences, Advanced, Run Program* page, I've pasted the following (see below) in the *Run this program when a torrent changes state* box.
 ![](http://i.imgur.com/jd6YX0B.png)
 ```
