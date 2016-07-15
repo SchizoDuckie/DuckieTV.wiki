@@ -100,7 +100,7 @@ To quote Bart Simpson,
 - If you want to keep seeding, but also want to get the show copied and renamed for viewing, 
   - change `ut_state_allow=11` to `ut_state_allow=5` in the `amc_Args.txt` file
   - change `clean=y` to `clean=n` 
-  - change the command `--action move` to `--action copy`
+  - change the µTorrent *Run this Program* command from `--action move` to `--action copy`
 
 - The FileBot website has an extensive forum with lots of helpful threads and you can ask for help there. [http://www.filebot.net/forums/](http://www.filebot.net/forums/)
 
