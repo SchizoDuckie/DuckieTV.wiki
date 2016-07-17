@@ -1,7 +1,7 @@
 ###Pre requisites:###
   - NW.js **0.12.3**. [Get NWJS 0.12.3 at the official download site here](http://dl.nwjs.io/v0.12.3/) and click on the *nwjs-v0.12.3* for your platform (example: nwjs-v0.12.3-win-ia32.zip).
 
-  **Note:** if you want to use the latest NWJS version then [[jump here for alternate download location|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone#alternate-download-locations-for-the-latest-nwjs-versions]].
+  **Note:** if you want to use the latest NWJS version then [[jump here for alternate download location|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#alternate-download-locations-for-the-latest-nwjs-versions]].
 
   - DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.12.3 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
