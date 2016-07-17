@@ -63,7 +63,7 @@ Now you can
 - and wait until the import is complete.
 
 
-**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#pre-requisites]].
+**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-SOURCE#pre-requisites]].
 After unpacking the archive, you need to let Chrome know of the change.
 ###Refresh Browser Extension###
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
