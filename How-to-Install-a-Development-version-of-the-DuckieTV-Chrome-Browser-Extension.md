@@ -28,7 +28,7 @@ You have the choice of using
 
 - (2) *NIGHTLY*: the *DEV* from the Nightly builds.
 
-The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as the Chrome Webstore, but is not suitable for your own debugging. If you want to read or change the code then I recommend option (1) *SOURCE*.
+The code is the same. The only difference between the two is that the Nightly builds are packaged in the same way as the Chrome Webstore, and is therefore not suitable for your own debugging or modification. If you want to read or change the code then I recommend option (1) *SOURCE*.
 
 - for (1) *SOURCE*
 
