@@ -40,7 +40,7 @@ Now you can
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
 ###Note###
- *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHLTY#pre-requisites]].
+ *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY#pre-requisites]].
 After unpacking the archive, you need to let Chrome know of the change.
 
 ###Refresh Browser Extension###
