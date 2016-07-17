@@ -39,19 +39,10 @@ Now you can
 ###Start up *DEV*###
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
-###Additional Notes###
-**(i)** To Import your backup to populate the new *DEV* Database
-- at the **You have not Series Yet!** page click on the **You can Also Import a Backup** button
-![](http://i.imgur.com/RheNjW5.png)
-- and then click on the **Choose a Backup to Load** button
-![](http://i.imgur.com/I0UAbsN.png)
-- **Select** your backup and click on the **Open** button
-![](http://i.imgur.com/iKvAzZ7.png)
-- and wait until the import is complete.
-
-
-**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension#pre-requisites]].
+###Note###
+ *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHLTY#pre-requisites]].
 After unpacking the archive, you need to let Chrome know of the change.
+
 ###Refresh Browser Extension###
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
 - and click on the **Reload** link to update the Browser.
