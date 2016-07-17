@@ -14,8 +14,8 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 - and then click on the **Save** button to store your backup.
 ![](http://i.imgur.com/VS30B9O.png)
 
-###Extracting the archives###
-  - Launch the program to install *DEV*.
+###Installing the Nightly Package###
+  - Just launch the program to install *DEV*.
 
 ###Start up *DEV*###
   - find the program **DuckieTV** and launch it. You are now running the *DEV* version!!
