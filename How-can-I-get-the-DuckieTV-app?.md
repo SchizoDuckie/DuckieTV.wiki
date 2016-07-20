@@ -7,22 +7,22 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 * [Get the latest release direct from GitHub here](https://github.com/SchizoDuckie/DuckieTV/releases/)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
-Install DuckieTV For Chrome
+Install DuckieTV For Chrome Browser
 ---------------------------
-DuckieTV for Chrome comes in two versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to open DuckieTV. 
+DuckieTV for the Chrome Browser comes in two versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to the right of the address bar to open DuckieTV. 
 
 * [DuckieTV 'New Tab mode': Installs itself as your new tab page](https://chrome.google.com/webstore/detail/hkbamkappmgfjjahmnlngibomenmbbdf/)
 * [DuckieTV 'Browser Action mode': Adds a button next to your address bar](https://chrome.google.com/webstore/detail/cdfkaloficjmdjbgmckaddgfcghgidei/)
 
 Try DuckieTV online
 -------------------
-You can now also try DuckieTV online, provided you have Chrome, Safari, Opera or an Android browser. Note that is using a third party service to work around cross-domain limitations and can be broken at any time.
+You can now also try DuckieTV online, provided you have Chrome, Safari, Opera or an Android browser. Note that is using a third party service to work around cross-domain limitations and can be broken at any time. This is a demonstration version, not suitable for daily use.
 
 * Try it [here](http://DuckieTV.github.io/DuckieTV/)
 
 Development Nightly builds
 --------------------------
-Once a day the development source is packaged into installable builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
+Once a day the development source is packaged into install-able builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
 
 * You can find the [nightly build downloads here](https://github.com/DuckieTV/Nightlies/releases). 
 * You can raise a [Nightly issue ticket on Github here](https://github.com/SchizoDuckie/DuckieTV/issues/new)
