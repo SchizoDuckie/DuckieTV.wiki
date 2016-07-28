@@ -7,7 +7,7 @@ Deluge **1.3.x** *or newer*. [Get the latest version at the official download si
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **Deluge**, we need to 
+Once you have installed and launched **Deluge**, we need to 
 ###enable the Web UI plugin.###
 - Click on the **Edit** menu and select **Preferences**
 ![](http://i.imgur.com/Ti9qDby.png)
@@ -39,6 +39,7 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/B3ruppg.png)
 
 - And then click on the **Reload DuckieTV to use Deluge** button
+**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**
 ![](http://i.imgur.com/jNnfWdU.png)
 
 - Next, click on the **Deluge Integration** button
