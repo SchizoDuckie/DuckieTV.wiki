@@ -1,3 +1,41 @@
 ![](http://i.imgur.com/0tvePNZ.png)
 
-rTorrent official site http://rakshasa.github.io/rtorrent/
+This is a step by step guide on how to set-up **rTorrent** with DuckieTV.
+
+###Pre requisites:###
+rTorrent **0.9.x** *or newer*. [Get the latest version at the official download site here](https://rakshasa.github.io/rtorrent/)
+
+DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+
+
+Once you have installed, configured and started **rTorrent**, we need to start up **DuckieTV** and
+###configure the DuckieTV rTorrent Integration.###
+- Start up DuckieTV and click on the **Settings** Icon
+![](http://i.imgur.com/U7y6nrr.png)
+
+- And then click on the **Torrent** button
+![](http://i.imgur.com/nFzG2Vx.png)
+
+- Now click on the **rTorrent** button
+![](http://i.imgur.com/gTW0SbO.png)
+
+- Next, click on the **rTorrent Integration** button
+![](http://i.imgur.com/fJoLxit.png)
+
+- if you are running rTorrent on a different computer then enter its ip address in the **rTorrent Address** box.
+![](http://i.imgur.com/NarKxKv.png)
+
+- Now click on the **Test and Save** button
+![](http://i.imgur.com/nowWjog.png)
+
+- You are connected!
+![](http://i.imgur.com/pzZj7DT.png)
+
+If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side.
+
+###Problems?###
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV rTorrent icon** on the left. This will retry the connection attempt.
+- If the connection is still not established, try closing both **rTorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV rTorrent icon** to try establishing a connection.
+- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
+![](http://i.imgur.com/5HfVWcz.png) 
+and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
