@@ -6,7 +6,7 @@ Tixati **2.xx** *or newer*. [Get the latest version at the official download sit
 
 DuckieTV **1.2.0** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
-Once you have installed **Tixati**, we need to 
+Once you have installed and started **Tixati**, we can    
 ###access the Web Interface settings page.###
 
 - Click on the **Settings Icon**
@@ -36,7 +36,8 @@ Start up **DuckieTV** and
 - Now click on the **Tixati** button
 ![](http://i.imgur.com/NVFCYSx.png)
 
-- Click on the **Reload DuckieTV to use Tixati** button
+- Click on the **Reload DuckieTV to use Tixati** button   
+**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
 ![](http://i.imgur.com/OLOeiMB.png)
 
 - And then click on the **Tixati Integration** button
