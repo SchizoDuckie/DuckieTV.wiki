@@ -9,7 +9,7 @@ Vuze Web Remote **0.5.9** *or newer*. [Installed using the Vuze Plugin manager, 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **Vuze Bittorrent** (I recommend using the *customize* option so you can choose to *decline* any of the additional *giftware*), you next need to install the **Vuze Web Remote** Plugin. So Start **Vuze** up, and
+Once you have installed **Vuze Bittorrent** (I recommend using the *customize* option so you can choose to *decline* any of the additional *giftware*), you next need to install the **Vuze Web Remote** Plugin. So Start **Vuze**, and
 
 ###access the Vuze Plugin Manager.###
 - Click on the **Plugin** menu entry and select the **Installation Wizard**
@@ -61,7 +61,8 @@ Start up **DuckieTV** and
 - Now click on the **Vuze** button
 ![](http://i.imgur.com/IOhYrOW.png)
 
-- And then click on the **Reload DuckieTV to use Vuze** button
+- And then click on the **Reload DuckieTV to use Vuze** button    
+**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
 ![](http://i.imgur.com/veCAzGu.png)
 
 - Next, click on the **Vuze Integration** button
