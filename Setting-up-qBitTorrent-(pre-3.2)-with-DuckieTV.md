@@ -8,7 +8,7 @@ qBitTorrent **prior to version 3.2**.
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Start up **qBitTorrent** and
+Once you have installed and started **qBitTorrent** we can 
 ###access the Web UI configuration page.###
 - Click on the **Tools** menu, and select the **Options** entry
 ![](http://i.imgur.com/zF9zQgK.png)
@@ -33,7 +33,8 @@ Start up **DuckieTV** and
 - Click on the **qBitTorrent (pre 3.2)** button
 ![](http://i.imgur.com/vxdulQm.png)
 
-- Click the **Reload DuckieTV to use qBitTorrent (pre 3.2)** button
+- Click the **Reload DuckieTV to use qBitTorrent (pre 3.2)** button    
+**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
 ![](http://i.imgur.com/BGH8q0V.png)
 
 - Click on the **qBitTorrent (pre 3.2) integration** button
