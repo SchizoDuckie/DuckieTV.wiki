@@ -10,7 +10,7 @@ Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **Transmission**, start it up and
+Once you have installed and started **Transmission**, we can   
 
 ###access the Remote Control configuration page.###
 - Click on the **Edit** menu and select the **Preferences** entry
@@ -38,7 +38,8 @@ Start up **DuckieTV** and
 - Now click on the **Transmission** button
 ![](http://i.imgur.com/VRrM4Yp.png)
 
-- And then click on the **Reload DuckieTV to use Transmission** button
+- And then click on the **Reload DuckieTV to use Transmission** button   
+**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
 ![](http://i.imgur.com/2Y5FpX8.png)
 
 - Next, click on the **Transmission Integration** button
