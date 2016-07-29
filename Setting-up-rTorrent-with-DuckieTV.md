@@ -1,5 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 This is a step by step guide on how to set-up **rTorrent** with DuckieTV.
 
 ###Pre requisites:###
