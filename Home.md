@@ -5,7 +5,7 @@ Created by ![](https://avatars2.githubusercontent.com/u/111710?v=3&s=20) [Schizo
 It's available on multiple platforms, being currently supported as a Chrome extension, as well as Stand-Alone binaries for Windows, Linux, Mac and Android.
 
 With the integrated DuckieTorrent client you can connect DuckieTV to your local Torrent Host and be updated on the download progress without switching applications.
-Deluge, qBitTorrent, Transmission, &micro;Torrent/BitTorrent, Tixati, rTorrent and Vuze clients are supported.
+Deluge, qBitTorrent, rTorrent, Tixati, Transmission, &micro;Torrent/BitTorrent and Vuze clients are supported.
 
 
 As of v0.60 DuckieTV also is also finally becoming a worthy SickBeard competitor by introducing an automatic downloading of shows that have aired and translations into 15 languages (English, Deutch, Español, Français, Italiano, 日本, 한국어, Nederlands, Norsk bokmål, Português, Русский, Română, Slovenščina, Svenska, 简体中文).
