@@ -7,6 +7,6 @@ Guides for setting up various torrent clients to work with DuckieTV.
 * [Tixati](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Tixati-with-DuckieTV)
 * [Transmission](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Transmission-with-DuckieTV)
 * [&micro;Torrent](https://github.com/SchizoDuckie/DuckieTV/wiki/uTorrent)
-  * [&micro;Torrent API](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-API-with-DuckieTV)
-  * [&micro;Torrent Web UI](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV)
+  * [API](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-API-with-DuckieTV)
+  * [Web UI](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV)
 * [Vuze](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-with-DuckieTV)
