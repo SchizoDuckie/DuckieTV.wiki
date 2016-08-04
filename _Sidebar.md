@@ -4,6 +4,7 @@
 * [Can I help DuckieTV with Language Translations?](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F)
 * [Setting up Torrent Clients for DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting up Torrent Clients for DuckieTV)
   * [Deluge](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV)
+  * [Ktorrent](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Ktorrent-with-DuckieTV)
   * [[qBitTorrent]]
     * [Pre v3.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV)
     * [v3.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-3.2-with-DuckieTV)
