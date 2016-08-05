@@ -1,9 +1,8 @@
-![](http://i.imgur.com/0tvePNZ.png)
 This is a step by step guide on how to set up **Ktorrent** with DuckieTV.
 This guide is based on my installation on a **Ubuntu 15** platform, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
-Ktorrent **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.Ktorrentbt.com/download/)
+Ktorrent **3.4.1** *or newer*. [Get the latest version at the official download site here](http://ktorrent.org/?q=downloads)
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
@@ -29,26 +28,22 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/6cdR9hz.png)
 
 - Now click on the **Ktorrent** button
-![](http://i.imgur.com/VRrM4Yp.png)
-
-- And then click on the **Reload DuckieTV to use Ktorrent** button   
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/2Y5FpX8.png)
+![](http://i.imgur.com/IfPZ0jT.png)
 
 - Next, click on the **Ktorrent Integration** button
-![](http://i.imgur.com/k50zqPn.png)
+![](http://i.imgur.com/Z07uxu3.png)
 
-- Enter the same **Username** and **Password** that you used on the Ktorrent **Remote Control** settings page
-![](http://i.imgur.com/LNPsLsN.png)
+- Enter the same **Username** and **Password** that you used on the Ktorrent **Web Interface** settings page
+![](http://i.imgur.com/OjdLrb7.png)
 
 - if you are running Ktorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
-![](http://i.imgur.com/A9r7oCt.png)
+![](http://i.imgur.com/7pgICNF.png)
 
 - And press the **Test and Save** button
-![](http://i.imgur.com/hJYvrkX.png)
+![](http://i.imgur.com/zyBZuqp.png)
 
 - you are connected!
-![](http://i.imgur.com/Z9qv575.png)
+![](http://i.imgur.com/1sLuqsD.png)
 If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side.
 
 ###Problems?###
