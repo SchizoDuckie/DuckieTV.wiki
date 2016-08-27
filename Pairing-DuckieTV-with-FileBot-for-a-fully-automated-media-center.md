@@ -2,7 +2,7 @@ If you are looking to organise your DuckieTV shows for use with a media center, 
 
 **FileBot** is a *file organiser* and *renamer* that runs under *Java RE*, and paired with the *Groovy script* **AMC**, you can manage your TV show files as soon as they are downloaded by your torrent Host.
 
-The Filebot web site has set-up instructions for most of the Torrent Hosts that DuckieTV can connect to: [µTorrent, qBitTorrent, Deluge, rTorrent, Transmission, and Vuze.](http://www.filebot.net/forums/viewtopic.php?f=4&t=215#p1561) The exception is Tixati, but that will probably be available soon too.
+The Filebot web site has set-up instructions for most of the Torrent Hosts that DuckieTV can connect to: [µTorrent, qBitTorrent, Deluge, rTorrent, Transmission, and Vuze.](http://www.filebot.net/forums/viewtopic.php?f=4&t=215#p1561).
 
 
 To help you get started, I am going to show you how I have set up FileBot for my personal use on my Windows 7 platform with &micro;Torrent.   
