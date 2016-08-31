@@ -5,7 +5,7 @@ This guide is based on my installation on a **Windows 7** platform, but this gui
 If you are wanting to set up DuckieTV to connect to a Transmission Web Server, then read this [guide](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example) instead.
 
 ###Pre requisites:###
-Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](https://download.transmissionbt.com/files/) *(bottom of the list, 64bit transmission-2.92-x64.msi & 32bit transmission-2.92-x86.msi )*
+Transmission **2.84** *or newer*. [Get the latest **Mac & Unix** version at the official download site here](http://www.transmissionbt.com/download/) and [the **Windows** version at the official download site here](https://sourceforge.net/projects/trqtw/)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
