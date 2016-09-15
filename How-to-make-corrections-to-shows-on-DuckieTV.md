@@ -9,7 +9,7 @@ TVDB is used for all season and episode info and as a fall back for info missing
 What to do
 ----------
 Get yourself registered to both [TMDB](https://www.themoviedb.org/) and [TVDB](http://thetvdb.com/) so you can submit updates to the shows!    
-Updates you make will get picked up by Trakt.TV during its update cycle, and then passed to DuckieTV when it does its update cycle.
+Updates you make will get picked up by Trakt.TV during its update cycle, and then passed in turn to DuckieTV when it does its update cycle (Once every 1 to 12 hours, depending on your settings).
 
 Miscellaneous
 -------------
