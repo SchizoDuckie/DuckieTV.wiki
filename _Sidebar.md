@@ -1,8 +1,8 @@
 ### Navigation
 * [[Home]]
-* [How can I get the DuckieTV app?](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F)
-* [Can I help DuckieTV with Language Translations?](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F)
-* [Setting up Torrent Clients for DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting up Torrent Clients for DuckieTV)
+* [[How can I get the DuckieTV app?]]
+* [[Can I help DuckieTV with Language Translations?]]
+* [[Setting up Torrent Clients for DuckieTV]]
   * [Deluge](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV)
   * [Ktorrent](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Ktorrent-with-DuckieTV)
   * [[qBitTorrent]]
@@ -18,6 +18,7 @@
 * [[How to install development versions of DuckieTV]]
   * [Chrome Extension](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension)
   * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
+* [[How can I make fonts larger or smaller?]]
 * [[Pairing DuckieTV with FileBot for a fully automated media center]]
 * [[How to raise a Bug Report]]
 * [[How to make corrections to shows on DuckieTV]]
