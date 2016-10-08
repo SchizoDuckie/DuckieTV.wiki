@@ -18,7 +18,7 @@
 * [[How to install development versions of DuckieTV]]
   * [Chrome Extension](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension)
   * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
-* [[How can I make fonts larger or smaller?]]
+* [[How can I make the fonts larger or smaller?]]
 * [[Pairing DuckieTV with FileBot for a fully automated media center]]
 * [[How to raise a Bug Report]]
 * [[How to make corrections to shows on DuckieTV]]
