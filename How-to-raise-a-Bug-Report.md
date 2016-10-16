@@ -4,20 +4,20 @@ The best way to help us out is to raise an [issue ticket on Github](https://gith
 
 Include a screenshot of the miss-behaving page if possible.
 - For Windows systems, press the **Print-Screen** key to take a picture and save it in to the clipboard, and press **Ctrl-v** to paste straight into the body of the ticket.
-- For OSx systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + V** to paste straight into the body of the ticket.
+- For OSx systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + v** to paste straight into the body of the ticket.
 - For Linux systems, follow this guide [http://www.wikihow.com/Take-a-Screenshot-in-Linux](http://www.wikihow.com/Take-a-Screenshot-in-Linux).
 
 A couple of additional screenshots that are particularly useful to us in most cases are:
-- The statistics section at the bottom of the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.
+- The statistics section about half way down the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.
 ![](http://i.imgur.com/2ZTuYLx.png)
 
-- Errors in the console log. accessed by pressing the **F12** key to open the development tools page, and clicking on the **console** tab.
+- Errors in the console log. Accessed by pressing the **F12** key to open the *Development Tools* page, and then clicking on the **console** tab.
 ![](http://i.imgur.com/5HfVWcz.png)
 
 ###Opt-In error Tracking###
 _Available with v1.1.3+_
 
-If you have a problem with DuckieTV, we can ask you to enable this functionality temporarily and repeat the scenario that lead to your error.
+If you have a problem with DuckieTV, we may ask you to enable this functionality temporarily and repeat the scenario that led to your error.
 
 This will help us get to the core of your problems more easily.
 Please don't enable this unless asked to. We don't want your data!
@@ -26,5 +26,5 @@ When you do enable this functionality, please report the Unique Tracking ID to u
 
 - To enable error tracking scroll to the bottom of the About page and press the **Enable opt-in error tracking** button
 ![](http://i.imgur.com/Z8YZOsF.png)
-- the Unique Tracking ID is circled in red below.
+- the Unique Tracking ID is circled in red below. You can select the Tracking ID with the mouse and copy and paste it in your report.
 ![](http://i.imgur.com/nUoG0zV.png)
