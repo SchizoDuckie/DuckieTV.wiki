@@ -11,7 +11,7 @@ What to do
 Get yourself registered on both [TMDB](https://www.themoviedb.org/) and [TVDB](http://thetvdb.com/) so you can submit updates to the shows!    
 Updates you make will get picked up by Trakt.TV during its update cycle, and then passed in turn to DuckieTV when it does its own update cycle (Once every 1 to 12 hours, depending on your settings).
 
-NOTE: It can take up to a few days before Trakt.tv updates a series info, if you are a VIP on Trakt.tv you can force a serie to update it's info at any time.
+NOTE: It can take up to a few days before Trakt.tv updates a series info, but if you are a VIP on Trakt.tv you can force a serie to update it's info at any time.
 
 Miscellaneous
 -------------
