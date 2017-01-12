@@ -1,9 +1,10 @@
 ###Pre requisites:###
-  - NW.js **0.12.3**. [Get NWJS 0.12.3 at the official download site here](http://dl.nwjs.io/v0.12.3/) and click on the *nwjs-v0.12.3* for your platform (example: nwjs-v0.12.3-win-ia32.zip).
+  - NW.js **0.19.x Stable SDK**. [Get the latest NWJS Stable SDK release at the official download site here](https://nwjs.io/downloads/) and click on the *SDK* button for your platform.
+  You could also download the latest *Beta* but you run a higher risk that DuckieTV may have incompatibilities.
 
-  **Note:** if you want to use the latest NWJS version then [[jump here for alternate download location|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#alternate-download-locations-for-the-latest-nwjs-versions]].
+  **Note:** for legacy Windows XP and Mac OS X 10.6 support [Get NWJS SDK 0.14.7 at the official download site here](https://dl.nwjs.io/v0.14.7) and click on the *nwjs-sdk-v0.14.7* package for your platform (example: nwjs-sdk-v0.14.7-win-ia32.zip) 
 
-  - DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.12.3 at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+  - DuckieTV **Development version**. [Get the latest DuckieTV version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
 
 ###Backup###
 before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.
@@ -55,15 +56,3 @@ If you would rather keep the Databases separate then you need to
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
-
-
-###Alternate Download locations for the latest NWJS versions###
-  The current *angular* tree of the DuckieTV source only supports NWJS 0.12.3.
-  The *nwjs0.14.x* tree of the DuckieTV source supports any of newer versions of NWJS, but for best compatibility, DuckieTV prefers NWJS LTS (Long Term Support) SDK (Software Development Kit) 0.14.x versions.
-  You could also download NWJS 0.15 or even 0.16(beta) but you run a higher risk that DuckieTV may have incompatibilities.
-
-  - NW.js LTS SDK **0.14.x**. [Get the current LTS SDK version at the official download site here](http://nwjs.io/downloads/)
-
-  - DuckieTV **Development version**. [Get the latest DuckieTV version for NWJS0.14.x at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/nwjs0.14.x.zip)
-
-[[Return back to next step|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#backup]]
