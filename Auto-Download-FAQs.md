@@ -27,11 +27,12 @@ DuckieTV then monitors the progress of the download, and once complete, the corr
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Why is Auto-Download disabled
-When you install DuckietV for the first time, the Auto-Download service is disabled because the Auto-Download service is dependant on the following steps having previously been completed:    
+When you install DuckieTV for the first time, the Auto-Download service is disabled because the Auto-Download service is dependant on the following steps having previously been completed:    
 * Build your collection of Favourite series and episodes.   
 * Mark any episodes you have already seen, or already downloaded.    
 * Set up and connect to your preferred torrent Host.    
 * Specify Auto-Download settings, and torrent search criteria.    
+
 Once all the above steps have been complete, you can then enable the Auto-Download service. 
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
