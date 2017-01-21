@@ -18,12 +18,21 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 
 
 ###What is Auto-Download
-explanation text
+The Auto-Download service automatically downloads TV series' episodes.    
+When the DuckieTV app is active, it launches the Auto-Download service every 15 minutes.    
+During an Auto-Download cycle, the service first collects a list of all the episodes in your favourites collection that have yet to be downloaded, and whose broadcast date and time falls within the period that you have specified in you DuckieTV settings.    
+Then the service, using the default search engine, looks for torrents that conform to the search criteria you have previously specified, and if a match is found, the service then submits that torrent magnet to your connected torrent Host for downloading.    
+DuckieTV then monitors the progress of the download, and once complete, the corresponding episode is marked as downloaded in DuckieTV's database.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Why is Auto-Download disabled
-explanation text
+When you install DuckietV for the first time, the Auto-Download service is disabled because the Auto-Download service is dependant on the following steps having previously been completed:    
+* Build your collection of Favourite series and episodes.   
+* Mark any episodes you have already seen, or already downloaded.    
+* Set up and connect to your preferred torrent Host.    
+* Specify Auto-Download settings, and torrent search criteria.    
+Once all the above steps have been complete, you can then enable the Auto-Download service. 
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
