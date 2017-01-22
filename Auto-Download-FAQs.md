@@ -38,13 +38,22 @@ Once all the above steps have been complete, you can then enable the Auto-Downlo
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Auto-Download basic setup
-Once you have 
+To get started using the Auto-Download Service on DuckieTV you need to review and/or change the following settings: 
 
-####Auto-Download Search Engine
-explanation text
+####Auto-Download Search provider
+The default Search Provider that the Auto-Download will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
+![](http://i.imgur.com/MNffxA9.png)
+**Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that it can mark the relevant episode as downloaded once the torrent download is complete. Since DuckieTV cannot examine the contents of .torrent files, their hash keys are not available to the Auto-Download service.   
 
 ####Auto-Download Period
-explanation text
+The Auto-Download Period defines the window of time within which an episode's broadcast date-time is eligible for downloading by the Auto-Download Service.    
+By default the period is set to 1 day. For example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
+If you do not keep the DuckieTV app running 24/7, then you should change the Period to cover the time that the app is not active, so that DuckieTV can *Catch-Up* with episodes that it has not been able to download while inactive.    
+The maximum Period you can set is 21 days.    
+**For DuckieTV 1.1.3** you can find the Period setting on the *Settings, Torrent* side panel, in the *Auto-Download Period* section.    
+![](http://i.imgur.com/WZHR0IF.png)
+**For DuckieTV 1.1.4 and newer** you can find the Period setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Period* section.    
+![](http://i.imgur.com/IywKLZG.png)
 
 ####Auto-Download Seeders
 explanation text
