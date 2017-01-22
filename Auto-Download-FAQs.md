@@ -10,7 +10,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[I don't run DuckieTV 24/7, can I still use Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-period]]    
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
-[[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
+[[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
 
 ###What is Auto-Download?
 The Auto-Download service automatically downloads TV series' episodes.    
@@ -81,7 +81,42 @@ explanation text
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Auto-Download Monitor
-explanation text
+**Available on DuckieTV 1.1.4 and newer**   
+You can keep an eye on what the Auto-Download Service is up to, with the Auto-Download Monitor side panel.   
+The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
+![]()
+
+####Auto-Download Monitor messages
+When you first open the monitor you may see a *No Activity* message.   
+- No Activity, `<host>` offline    
+    DuckieTV does not have a connection to your preferred torrent Host. Check that the host is running and review your DuckieTV Torrent Host settings. You can find a useful wiki here https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV    
+![](http://i.imgur.com/bigMy34.png) 
+- No Activity, `<host>` connecting    
+    This will briefly be displayed while DuckieTV is negotiating a connection with your Torrent Host.    
+![](http://i.imgur.com/DrEPcvO.png)
+- No Activity, `<host>` connected    
+    This will display briefly while the monitor is waiting for the Auto-Download Service to post its progress updates.    
+![](http://i.imgur.com/Rzu5tTU.png)
+- Search Criteria table    
+    This is the normal view when the monitor is receiving updates from the Auto-Download Service.    
+![]()
+
+####Auto-Download details
+When the Auto-Download Service is processing episodes for downloading, it sends the monitor an update for every episode it is examining.    
+Below is a list of the most common status text and a brief description:
+- autoDL disabled
+- autoDL disabled HS
+- autoDL disabled noMagnet
+- downloaded
+- filtered out by GE
+- filtered out by GI
+- filtered out by GS
+- has magnet
+- magnet launched
+- nothing found
+- onair + `delay (Days, hours:minutes)>`
+- seeders `x` < `y`
+- watched
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
 
