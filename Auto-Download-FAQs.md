@@ -145,7 +145,7 @@ this series' torrents.
     You can also set a custom delay for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Auto-Download Delay* value.   
     ![](http://i.imgur.com/9XoYUnv.png)
 - seeders `x` < `y`    
-    This episode's most suitable torrent has currently got less Seeders that the preferred limit you have set.    
+    This episode's most suitable torrent has currently less Seeders than the preferred limit that you have set.    
 - watched    
     This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.
 
