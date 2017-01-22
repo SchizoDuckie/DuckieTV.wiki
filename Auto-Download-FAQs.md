@@ -46,8 +46,9 @@ The default Search Provider that the Auto-Download will use to search for torren
 **Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that it can mark the relevant episode as downloaded once the torrent download is complete. Since DuckieTV cannot examine the contents of .torrent files, their hash keys are not available to the Auto-Download service.   
 
 ####Auto-Download Period
-The Auto-Download Period defines the window of time within which an episode's broadcast date-time is eligible for downloading by the Auto-Download Service.    
-By default the period is set to 1 day. For example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
+The Auto-Download Period defines the window of time during which the service should be looking for an episode's torrent to download.    
+By default the period is set to 1 day.   
+So for example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
 If you do not keep the DuckieTV app running 24/7, then you should change the Period to cover the time that the app is not active, so that DuckieTV can *Catch-Up* with episodes that it has not been able to download while inactive.    
 The maximum Period you can set is 21 days.    
 **For DuckieTV 1.1.3** you can find the Period setting on the *Settings, Torrent* side panel, in the *Auto-Download Period* section.    
@@ -56,7 +57,21 @@ The maximum Period you can set is 21 days.
 ![](http://i.imgur.com/IywKLZG.png)
 
 ####Auto-Download Seeders
-explanation text
+Use the Auto-Download Seeders setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well seeded torrents generally download faster. The Default is 50 seeders.    
+**For DuckieTV 1.1.3** you can find the Seeders setting on the *Settings, Torrent* side panel, in the *Min. Seeders Required* section.    
+![](http://i.imgur.com/t87fY5E.png)
+**For DuckieTV 1.1.4 and newer** you can find the Seeders setting on the *Settings, Auto-Download Torrents* side panel, in the *Min. Seeders Required* section.    
+![](http://i.imgur.com/M5N6uVP.png)
+
+####Auto-Download Delay
+**Available on DuckieTV 1.1.4 and newer**    
+Generally, torrents for episodes do not normally become available until some time after the episodes has been broadcast. So this settings is used to stop the Auto-Download Service from looking for torrents until after the set delay time has expired.   
+Auto-Download adds the delay time to the episode's run time when determining when it should start looking for torrents.       
+The default delay is 15 minutes.    
+So for example, if an episode usually starts at 9pm, and plays for 1 hour, then the service waits until 10.15pm before it goes looking for that episode's torrents.    
+The maximum delay you can set is 21 days, 0 hours, 0 minutes.    
+You can find the Delay setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Delay* section.    
+![](http://i.imgur.com/S8pTwPs.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
