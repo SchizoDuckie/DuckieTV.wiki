@@ -77,8 +77,24 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 
 ###Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
+You can control which torrents are selected by the Auto-Download Service by using the two sets of torrent search parameters, the *Global* and the *Custom Serie*.    
 
-explanation text
+####Global Torrent Search parameters
+This set of Torrent Search parameters define provide *Default* criteria that the Auto-Download uses when searching for torrents for episodes. They also provide defaults for manual torrent searches using the Torrent Dialogues.    
+You can find these Global Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
+- **Preferred Quality**    
+- **Global Include Mode**    
+- **Global Include List**    
+- **Global Exclude List**    
+- **Global Minimum Size**    
+- **Global Maximum Size**    
+Each setting has an accompanying description provided.    
+![](http://i.imgur.com/el7kzt7.png)
+
+####Custom Series Torrent Search parameters
+This set of Torrent Search parameters apply only to a particular Series, can override or supplement the *Global* parameters.    
+You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.
+![](http://i.imgur.com/OMwjrZl.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
@@ -132,14 +148,18 @@ Below is a list of the **Status** text with a brief description:
     This episode has already been downloaded.
 - **filtered out GE**    
     The *Global Exclude* list is filtering out this episode's torrents.    
-    You can set the *Global Exclude* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Exclude List* section.
+    You can set the *Global Exclude* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Exclude List* section.    
     ![](http://i.imgur.com/RUSqgZ5.png)   
+    You can choose to *ignore* the *Global Exclude List* for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Ignore the Global Excludes for this Show* check box.   
+    ![](http://i.imgur.com/bvEEjVf.png)    
 - **filtered out GI**    
     The *Global Include* list is filtering out this episode's torrents.   
     You can set the *Global Include* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Include List* section.
     ![](http://i.imgur.com/zOM7ora.png)   
     You can also set a custom Include for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
     ![](http://i.imgur.com/3xQ4tAV.png)    
+    You can choose to *ignore* the *Global Include List* for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Ignore the Global Includes for this Show* check box.   
+    ![](http://i.imgur.com/QZNd7ac.png)    
 - **filtered out GS**    
     The *Global Size (Min or Max)* is filtering out this episode's torrents.   
     You can set the *Global Minimum / Maximum Size* by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Minimum / Maximum Size* section.    
