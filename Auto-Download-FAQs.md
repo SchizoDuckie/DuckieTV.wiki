@@ -76,77 +76,91 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Auto-Download advanced setup
+**Available on DuckieTV 1.1.4 and newer**    
+
 explanation text
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ###Auto-Download Monitor
 **Available on DuckieTV 1.1.4 and newer**   
-You can keep an eye on what the Auto-Download Service is up to, with the Auto-Download Monitor side panel.   
+You can keep an eye on the Auto-Download Service activities, on the Auto-Download Monitor side panel.   
 The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
 ![](http://i.imgur.com/oNu2UpC.png)
 
 ####Auto-Download Monitor messages
+**Available on DuckieTV 1.1.4 and newer**   
 When you first open the monitor you may see a *No Activity* message.   
-- No Activity, `<host>` offline    
-    DuckieTV does not have a connection to your preferred torrent Host. Check that the host is running and review your DuckieTV Torrent Host settings. You can find a useful wiki here https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV    
+- **No Activity, `<host>` offline**   
+    This means that DuckieTV does not have a connection to your preferred torrent Host.    
+    Check that your torrent host is running and review your DuckieTV *Torrent Client* settings. You may find this wiki useful: https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV    
 ![](http://i.imgur.com/bigMy34.png) 
-- No Activity, `<host>` connecting    
+- **No Activity, `<host>` connecting**    
     This will briefly be displayed while DuckieTV is negotiating a connection with your Torrent Host.    
 ![](http://i.imgur.com/DrEPcvO.png)
-- No Activity, `<host>` connected    
+- **No Activity, `<host>` connected**    
     This will display briefly while the monitor is waiting for the Auto-Download Service to post its progress updates.    
 ![](http://i.imgur.com/Rzu5tTU.png)
-- Search Criteria table    
+- **Search Criteria table**    
     This is the normal view when the monitor is receiving updates from the Auto-Download Service.    
 ![](http://i.imgur.com/RnsztMp.png)
 
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
+
 ####Auto-Download Monitor details
+
 When the Auto-Download Service is processing episodes for downloading, it sends the monitor an update for every episode it is examining.    
 Below is a list of the **Status** text with a brief description:
-- autoDL disabled    
-    This means that this series is not being auto-downloaded.   This is due to you having previously visited that series' *Details* side panel, and clicking on that series' *Settings* button, and **un-ticking** the *Auto-Download this show* check box.   
+- **autoDL disabled**    
+    This means that this series is not being auto-downloaded.   
+    This is due to you having previously visited that series' *Details* side panel, and clicking on that series' *Settings* button, and **un-ticking** the *Auto-Download this show* check box.   
     ![](http://i.imgur.com/9sjCgH3.png)
-- autoDL disabled HS    
-    This means that this series' *Special Episodes* are not being auto-downloaded. This is due to you having chosen to **Hide** *Special Episodes* from the calendar, by visiting the *Settings, Calendar* side panel and clicking the *Hide Specials on Calendar* button.    
+- **autoDL disabled HC**    
+    This means that this series is not being auto-downloaded.   
+    This is due to you having previously chosen to **Hide** the series from the calendar, by visiting that series' *Details* side panel, and clicking on the *Hide Series on Calendar!* button.    
+    ![](http://i.imgur.com/MQ4fDBa.png) 
+- **autoDL disabled HS**    
+    This means that this series' *Special Episodes* are not being auto-downloaded.    
+    This is due to you having previously chosen to **Hide** *Special Episodes* from the calendar, by visiting the *Settings, Calendar* side panel and clicking on the *Hide Specials on Calendar* button.    
     ![](http://i.imgur.com/Wdd9mIf.png) 
-- autoDL disabled noMagnet    
-    This means that the Default Search Provider you are using does not have any **Magnet** torrents for this episode. You may need to change the default Search Provider if you want the Auto-Download Service to manage this series' downloads.
-- downloaded    
+- **autoDL disabled NM**    
+    This means that the Default Search Provider you are using does not have any **Magnet** torrents for this episode.   
+    You may need to change the default Search Provider if you want the Auto-Download Service to manage this series' downloads.    
+    You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
+    ![](http://i.imgur.com/n98e5Lz.png)
+- **downloaded**    
     This episode has already been downloaded.
-- filtered out by GE    
-    This episode's torrents have not passed the filter criteria you have set. The *Global Exclude* list is filtering out this series' torrents.    
+- **filtered out GE**    
+    The *Global Exclude* list is filtering out this episode's torrents.    
     You can set the *Global Exclude* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Exclude List* section.
     ![](http://i.imgur.com/RUSqgZ5.png)   
-- filtered out by GI    
-    This episode's torrents have not passed the filter criteria you have set. The *Global Include* list is filtering out 
-this series' torrents.   
+- **filtered out GI**    
+    The *Global Include* list is filtering out this episode's torrents.   
     You can set the *Global Include* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Include List* section.
     ![](http://i.imgur.com/zOM7ora.png)   
     You can also set a custom Include for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
     ![](http://i.imgur.com/3xQ4tAV.png)    
-- filtered out by GS    
-    This episode's torrents have not passed the filter criteria you have set. The *Global Size (Min or Max)* is filtering out this series' torrents.   
+- **filtered out GS**    
+    The *Global Size (Min or Max)* is filtering out this episode's torrents.   
     You can set the *Global Minimum / Maximum Size* by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Minimum / Maximum Size* section.    
     ![](http://i.imgur.com/oRIc1kW.png)   
     You can also set a custom Min/Max size for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search Minimum / Maximum Size* values.   
     ![](http://i.imgur.com/zf8h65f.png)    
-- has magnet    
+- **has magnet**    
     This episode's torrent is currently loaded on your connected torrent host.    
-- magnet launched    
+- **magnet launched**    
     The Auto-Download Service has in this cycle found a suitable torrent for this episode and has submitted it to your connected torrent host.    
-- nothing found    
+- **nothing found**    
     The auto-Download Service was unable to find a suitable torrent for this episode.    
-- onair + `delay (Days, hours:minutes)>`    
-    **Available on DuckieTV 1.1.4 and newer**    
+- **onair + `delay (Days, hours:minutes)`**    
     The Auto-Download is currently waiting for the delay that you have set to expire before looking for torrents for this episode.    
     You can find the Delay setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Delay* section.    
     ![](http://i.imgur.com/S8pTwPs.png)     
     You can also set a custom delay for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Auto-Download Delay* value.   
     ![](http://i.imgur.com/9XoYUnv.png)
-- seeders `x` < `y`    
-    This episode's most suitable torrent has currently less Seeders than the preferred limit that you have set.    
-- watched    
+- **seeders `x` < `y`**    
+    This episode's most suitable torrent has currently less Seeders than the preferred limit that you have previously set.    
+- **watched**    
     This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
