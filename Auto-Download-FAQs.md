@@ -1,5 +1,3 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download feature.
 
 #Index
@@ -77,10 +75,10 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 
 ###Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
-You can control which torrents are selected by the Auto-Download Service by using the two sets of torrent search parameters, the *Global* and the *Custom Serie*.    
+You can control how episode torrents are selected by the Auto-Download Service by using the two sets of torrent search parameters, the *Global* and the *Custom Series*.    
 
 ####Global Torrent Search parameters
-This set of Torrent Search parameters define provide *Default* criteria that the Auto-Download uses when searching for torrents for episodes. They also provide defaults for manual torrent searches using the Torrent Dialogues.    
+This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. They also provide defaults for manual torrent searches when using the Torrent Search Dialogues.    
 You can find these Global Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
 - **Preferred Quality**    
 - **Global Include Mode**    
@@ -92,7 +90,7 @@ Each setting has an accompanying description provided.
 ![](http://i.imgur.com/el7kzt7.png)
 
 ####Custom Series Torrent Search parameters
-This set of Torrent Search parameters apply only to a particular Series, can override or supplement the *Global* parameters.    
+This set of Torrent Search parameters apply only to a particular Series, and can override or supplement the *Global* parameters.    
 You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.
 ![](http://i.imgur.com/OMwjrZl.png)
 
