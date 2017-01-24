@@ -1,5 +1,8 @@
 ###Pre requisites:###
-  - DuckieTV **Nightly Build packaged version** [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
+  - DuckieTV **Nightly Build packaged version** ~~[Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)~~    
+
+**The BuildBot is currently broken and is being rewritten. The latest good release is**  https://github.com/DuckieTV/Nightlies/releases/tag/nightly-01122017
+
 
 ###Backup###
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
