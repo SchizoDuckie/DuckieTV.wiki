@@ -14,7 +14,7 @@ In this guide, I will be using:
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
-**Fair warning:** *DEV* is a work in progress. You may find incomplete features and/or come across unexpected errors or surprises.
+**Fair warning:** *DEV* is a work in progress (a canary release). You may find incomplete features and/or come across unexpected errors or surprises.
 
 
 This is a step by step guide on how to install the latest *DEV* version for Windows.
