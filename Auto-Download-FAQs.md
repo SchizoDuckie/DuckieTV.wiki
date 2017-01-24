@@ -20,13 +20,13 @@ DuckieTV then monitors the progress of the download, and once complete, the corr
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
 ##Why is Auto-Download disabled?
-When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependant on the following steps having previously been completed:    
+When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependant on the following steps having been previously completed:    
 * Built your collection of Favourite series and episodes.   
 * Marked any episodes you have already seen, or already downloaded.    
 * Set up and connected to your preferred torrent Host.    
 * Specified Auto-Download settings, and torrent search criteria.    
 
-Once all the above steps have been complete, you can then enable the Auto-Download service.    
+You would normally only enable the Auto-Download service once you have complete the above steps.    
 
 **For DuckieTV 1.1.3**, you will find the Auto-Download enable switch in the *Settings, Torrents* side panel, in the *Auto-Download Torrents* section, as shown below
 ![](http://i.imgur.com/HQyI2yQ.png)
@@ -39,15 +39,15 @@ Once all the above steps have been complete, you can then enable the Auto-Downlo
 To get started using the Auto-Download Service on DuckieTV you need to review and/or change the following settings: 
 
 ###Auto-Download Search provider
-The default Search Provider that the Auto-Download will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
+The default *Search Provider* that the Auto-Download Service will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
 ![](http://i.imgur.com/MNffxA9.png)
 **Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that it can mark the relevant episode as downloaded once the torrent download is complete. Since DuckieTV cannot examine the contents of .torrent files, their hash keys are not available to the Auto-Download service.   
 
 ###Auto-Download Period
-The Auto-Download Period defines the window of time during which the service should be looking for an episode's torrent to download.    
+The Auto-Download *Period* defines the window of time during which the service should be looking for an episode's torrent to download.    
 By default the period is set to 1 day.   
 So for example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
-If you do not keep the DuckieTV app running 24/7, then you should change the Period to cover the time that the app is not active, so that DuckieTV can *Catch-Up* with episodes that it has not been able to download while inactive.    
+If you do not keep the DuckieTV app running 24/7, then you should change the Period to cover the time that the app is usually left inactive, so that DuckieTV can *Catch-Up* and download episodes once you have started the app again.    
 The maximum Period you can set is 21 days.    
 **For DuckieTV 1.1.3** you can find the Period setting on the *Settings, Torrent* side panel, in the *Auto-Download Period* section.    
 ![](http://i.imgur.com/WZHR0IF.png)
@@ -55,7 +55,8 @@ The maximum Period you can set is 21 days.
 ![](http://i.imgur.com/IywKLZG.png)
 
 ###Auto-Download Seeders
-Use the Auto-Download Seeders setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well seeded torrents generally download faster. The Default is 50 seeders.    
+Use the Auto-Download *Seeders* setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well-seeded torrents generally download faster.    
+The Default is 50 seeders.    
 **For DuckieTV 1.1.3** you can find the Seeders setting on the *Settings, Torrent* side panel, in the *Min. Seeders Required* section.    
 ![](http://i.imgur.com/t87fY5E.png)
 **For DuckieTV 1.1.4 and newer** you can find the Seeders setting on the *Settings, Auto-Download Torrents* side panel, in the *Min. Seeders Required* section.    
@@ -63,9 +64,9 @@ Use the Auto-Download Seeders setting to stop the Auto-Download service from fet
 
 ###Auto-Download Delay
 **Available on DuckieTV 1.1.4 and newer**    
-Generally, torrents for episodes do not normally become available until some time after the episodes has been broadcast. So this settings is used to stop the Auto-Download Service from looking for torrents until after the set delay time has expired.   
+Generally, episode torrents do not normally become available until some time after the episodes has been broadcast. So this settings is used to stop the Auto-Download Service from looking for torrents until after the set delay time has expired.   
 Auto-Download adds the delay time to the episode's run time when determining when it should start looking for torrents.       
-The default delay is 15 minutes.    
+The default delay is 15 minutes, and the template is `Days Hours:Minutes`.    
 So for example, if an episode usually starts at 9pm, and plays for 1 hour, then the service waits until 10.15pm before it goes looking for that episode's torrents.    
 The maximum delay you can set is 21 days, 0 hours, 0 minutes.    
 You can find the Delay setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Delay* section.    
@@ -78,20 +79,50 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Global* and *Custom Series*.    
 
 ###Global Torrent Search parameters
-This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. They also provide defaults for manual torrent searches when using the Torrent Search Dialogues.    
+This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. These defaults also apply to manual torrent searches, when using the Torrent Search Dialogues.    
 You can find these Global Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
 - **Preferred Quality**    
+    This allows you to limit your episode searches to a specific quality.    
+    For example: If you select '720p' this will append '720p' to the default `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
+    This does not work as a 'minimum quality' search!    
 - **Global Include Mode**    
-- **Global Include List**    
+    This settings changes the way the *Global Includes List* behaves.    
+    When set to **All** the list will cause torrent searches to show only torrents that contain *all its words*.    
+    When set to **Any** the list will show torrents that contain *one or more of its words*.    
+- **Global Include List**   
+    You can restrict your torrent search results to those titles that *include any one (or all)* of the words you add to this list (separate each word with a space).    
 - **Global Exclude List**    
+    You can restrict your torrent search results to those titles that *do not include* any one of the words you add to this list (separate each word with a space).    
 - **Global Minimum Size**    
+    You can restrict your torrent search results to those titles which are larger that this minimum size in MegaBytes.    
 - **Global Maximum Size**    
-Each setting has an accompanying description provided.    
+    You can restrict your torrent search results to those titles which are smaller than this maximum size in MegaBytes.    
 ![](http://i.imgur.com/el7kzt7.png)
 
 ###Custom Series Torrent Search parameters
 This set of Torrent Search parameters apply only to a particular Series, and can override or supplement the *Global* parameters.    
-You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.
+You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.    
+- **Display Specials on the Calendar**    
+    If you have *Enabled* the *Global Hide Specials* setting, you can use this custom override to display this Series' Special episodes on the Calendar.    
+- **AutoDownload this Show**    
+    Use this option to *Disable* auto-downloading for this Series.    
+- **Custom AutoDownload Delay**    
+    Use this option to set a custom Delay period for this Series. The template is `Days Hours:Minutes`.    
+- **Search Provider for this Show**    
+    Use this option to select a custom Search Provider for this Series.
+- **Custom Search String**    
+    Use this option to provide a custom string which will be appended to the `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
+- **Ignore the Global Quality for this Show**    
+    Ticking this box will allow torrent searches to ignore the *Global Quality* for this Series. For Example, you would use this when you have provided your own custom quality string in the *Custom Search String* field above.   
+- **Ignore the Global Includes for this Show**    
+    Ticking this box will allow torrent searches to ignore the *Global Includes List* for this Series.    
+- **Ignore the Global Excludes for this Show**    
+    Ticking this box will allow torrent searches to ignore the *Global Excludes List* for this Series.    
+- **Custom Search Minimum Size in Megabytes**    
+    You can set a minimum Megabytes size for torrent files of this Series using this option.
+- **Custom Search Maximum Size in Megabytes**    
+    You can set a maximum Megabytes size for torrent files of this Series using this option.
+
 ![](http://i.imgur.com/OMwjrZl.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
