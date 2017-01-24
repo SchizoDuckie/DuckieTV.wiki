@@ -129,7 +129,7 @@ You can define custom torrent search parameters for each series by visiting a se
 
 ##Auto-Download Monitor
 **Available on DuckieTV 1.1.4 and newer**   
-You can keep an eye on the Auto-Download Service activities, on the Auto-Download Monitor side panel.   
+You can keep an eye on the Auto-Download Service activities, by viewing the *Auto-Download Monitor* side panel.   
 The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
 ![](http://i.imgur.com/oNu2UpC.png)
 
