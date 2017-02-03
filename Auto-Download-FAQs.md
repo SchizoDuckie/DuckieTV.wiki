@@ -2,7 +2,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 
 #Index
 
-[[What is Auto-Download|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#what-is-auto-download]]    
+[[What is Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#what-is-auto-download]]    
 [[Why is Auto-Download disabled?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#why-is-auto-download-disabled]]    
 [[How do I get started using Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-basic-setup]]    
 [[I don't run DuckieTV 24/7, can I still use Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-period]]    
