@@ -107,7 +107,8 @@ You can define custom torrent search parameters for each series by visiting a se
 - **AutoDownload this Show**    
     Use this option to *Disable* auto-downloading for this Series.    
 - **Custom AutoDownload Delay**    
-    Use this option to set a custom Delay period for this Series. The template is `Days Hours:Minutes`.    
+    Use this option to set a custom Delay period for this Series.    
+The template is `Days Hours:Minutes`.    
 - **Search Provider for this Show**    
     Use this option to select a custom Search Provider for this Series.
 - **Custom Search String**    
