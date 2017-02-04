@@ -103,7 +103,7 @@ You can find these Global Search parameters by visiting the *Settings, Torrent S
 This set of Torrent Search parameters apply only to a particular Series, and can override or supplement the *Global* parameters.    
 You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.    
 - **Display Specials on the Calendar**    
-    If you have *Enabled* the *Global Hide Specials* setting, you can use this custom override to display this Series' Special episodes on the Calendar.    
+    If you have *Enabled* the *Global Hide Specials* setting, you can use this custom override to display this Series' Special episodes on the Calendar. As you may know, only episodes shown on the calendar are eligible for auto-downloading.    
 - **AutoDownload this Show**    
     Use this option to *Disable* auto-downloading for this Series.    
 - **Custom AutoDownload Delay**    
