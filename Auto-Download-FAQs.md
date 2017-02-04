@@ -44,8 +44,8 @@ The default *Search Provider* that the Auto-Download Service will use to search 
 **Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that it can mark the relevant episode as downloaded once the torrent download is complete. Since DuckieTV cannot examine the contents of .torrent files, their hash keys are not available to the Auto-Download service.   
 
 ###Auto-Download Period
-The Auto-Download *Period* defines the window of time during which the service should be looking for an episode's torrent to download.    
-By default the period is set to 1 day.   
+The service will only search for torrents whose episodes are broadcast during the window of time defined by the Auto-Download *Period* setting.    
+The period is set by default to 1 day.   
 So for example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
 If you do not keep the DuckieTV app running 24/7, then you should change the Period to cover the time that the app is usually left inactive, so that DuckieTV can *Catch-Up* and download episodes once you have started the app again.    
 The maximum Period you can set is 21 days.    
