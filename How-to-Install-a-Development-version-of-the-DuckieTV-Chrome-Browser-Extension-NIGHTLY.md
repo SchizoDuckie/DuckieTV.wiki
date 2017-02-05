@@ -1,7 +1,11 @@
 ###Pre requisites:###
-  - DuckieTV **Nightly Build packaged version** ~~[Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)~~    
+  - DuckieTV **Nightly Chrome Browser Action version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-browser-action-m/ikhklcamhmfmjbhckdjoabiepglbhaid)   
+**OR**    
+  - DuckieTV **Nightly Chrome Browser New-Tab version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc)   
 
-**The BuildBot is currently broken and is being rewritten. The latest good release is**  https://github.com/DuckieTV/Nightlies/releases/tag/nightly-01122017
+**Footnote:**    
+  - You will be able to distinguish the *DEV* nightlies from the *PROD* regular builds because the nightlies have the Duckie logo turned up side down.   
+  - You can run a nightly browser action and the regular browser action side by side, but there can only be one active 'new tab' extension in chrome.    
 
 
 ###Backup###
@@ -17,28 +21,6 @@ If you have been using a *PROD* version, you may want to clone it's Database for
 - and then click on the **Save** button to store your backup.
 ![](http://i.imgur.com/VS30B9O.png)
 
-###Extracting the archive###
-  - Extract the **DuckieTV-mmddyyyy-chrome-xxxxxx.zip** archive to your favourite development directory/folder.
-
-Now we can
-###Load the Browser Extension###
-- Start by clicking on the Chrome Browser Customize menu button (also know as the Hamburger button)
-![](http://i.imgur.com/4soy5Df.png)
-- And scroll down the list to **More Tools** and select the **Extensions** menu entry
-![](http://i.imgur.com/QHfJuPC.png)
-- now click on the **Developer Mode** check box
-![](http://i.imgur.com/BwIZANp.png)
-- next we click on the **Load Unpacked Extension** button
-![](http://i.imgur.com/y5HBbDl.png)
-- and find where you saved the **unpacked archive** and click on the **OK** button
-![](http://i.imgur.com/ob1QN2w.png)
-
-###Note:###
-You may wish to disable *PROD* to prevent confusion with TABs or Buttons, so
-- find your *PROD* entry in the extensions list, and click on the **Enabled** check box so that it is no longer ticked
-![](http://i.imgur.com/obc3UFi.png)
-
-Now you can
 ###Start up *DEV*###
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!
 
@@ -52,14 +34,6 @@ Now you can
 ![](http://i.imgur.com/iKvAzZ7.png)
 - and wait until the import is complete.
 
-
-**(ii)**  *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY#pre-requisites]].
-After unpacking the archive to the same folder as before, you need to let Chrome know of the changes by
-
-###Refreshing the Browser Extension###
-- from your Chrome Browser, access the Extensions page and find the existing *DEV* extension
-- and click on the **Reload** link to update the Browser.
-![](http://i.imgur.com/JB63UDl.png)
 
 ###Problems?###
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
