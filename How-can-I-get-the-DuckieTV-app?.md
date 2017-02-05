@@ -16,7 +16,8 @@ DuckieTV for the Chrome Browser comes in two versions: One that installs itself 
 
 Try DuckieTV online
 -------------------
-You can now also try DuckieTV online, provided you have Chrome, Safari, Opera or an Android browser. Note that is using a third party service to work around cross-domain limitations and can be broken at any time. This is a demonstration version, not suitable for daily use.
+You can now also try DuckieTV online, provided you have *Chromium* based Browser, such as Chrome, Safari, or Opera for example. You can find a general list of compatible browsers [here](https://en.wikipedia.org/wiki/Chromium_(web_browser)#Other_browsers_based_on_Chromium).    
+Note that is using a third party service to work around cross-domain limitations and can be broken at any time. This is a demonstration version, not suitable for daily use.
 
 * Try it [here](http://DuckieTV.github.io/DuckieTV/)
 
