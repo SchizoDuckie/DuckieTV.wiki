@@ -22,7 +22,9 @@ You can now also try DuckieTV online, provided you have Chrome, Safari, Opera or
 
 Development Nightly builds
 --------------------------
-Once a day the development source is packaged into install-able builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
+Once a day the development source is packaged into install-able **CANARY** builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
 
-* You can find the [nightly build downloads here](https://github.com/DuckieTV/Nightlies/releases). 
+* You can find the *Standalone Nightly* [binary downloads here](https://github.com/DuckieTV/Nightlies/releases).    
+* The Chrome *Browser Action Nightly* [is here](https://chrome.google.com/webstore/detail/duckietv-browser-action-m/ikhklcamhmfmjbhckdjoabiepglbhaidnightly).    
+* The Chrome *New Tab Nightly* [is here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc).    
 * You can raise a [Nightly issue ticket on Github here](https://github.com/SchizoDuckie/DuckieTV/issues/new)
