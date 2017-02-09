@@ -50,6 +50,6 @@ If all went well, you should see a green dot next to the **Ktorrent Icon** on th
 - Did you get the *username* or *password* on the DuckieTV Ktorrent Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password*, so when you try again, you will need to enter both the new *username* and *password* again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Ktorrent icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Ktorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Ktorrent icon** to try establishing a connection.
-- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
