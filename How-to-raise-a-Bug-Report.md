@@ -11,7 +11,7 @@ A couple of additional screenshots that are particularly useful to us in most ca
 - The statistics section about half way down the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.
 ![](http://i.imgur.com/2ZTuYLx.png)
 
-- Errors in the console log. Accessed by pressing the **F12** key to open the *Development Tools* page, and then clicking on the **console** tab.
+- Errors in the console log. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the *Development Tools* page, and then clicking on the **console** tab.
 ![](http://i.imgur.com/5HfVWcz.png)
 
 ###Opt-In error Tracking###
