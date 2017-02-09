@@ -35,6 +35,6 @@ If all went well, you should see a green dot next to the **DuckieTV rTorrent Ico
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV rTorrent icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **rTorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV rTorrent icon** to try establishing a connection.
 - Connected but not working? Did you wipe the *Base Path* from **/RPC2** or changed it to something? Note that this field is not a folder (directory), so unless you are using a seedbox whose documentation requires a change, leave it as **/RPC2**.
-- Still not working? Check the **DuckieTV console log** for errors, by pressing the **F12** key to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not working? Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
