@@ -1,7 +1,5 @@
 ###Pre requisites:###
-  - DuckieTV **Nightly build version**. ~~[Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)~~    
-
-**The BuildBot is currently broken and is being rewritten. The latest good release is**  https://github.com/DuckieTV/Nightlies/releases/tag/nightly-01122017
+  - DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)    
 
 ###Backup###
 before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.
