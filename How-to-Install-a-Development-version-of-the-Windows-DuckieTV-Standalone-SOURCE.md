@@ -1,5 +1,5 @@
 ###Pre requisites:###
-  - NW.js **0.19.x Stable SDK**. [Get the latest NWJS Stable SDK release at the official download site here](https://nwjs.io/downloads/) and click on the *SDK* button for your platform.
+  - NW.js **0.20.1 (or newer) Stable SDK**. [Get the latest NWJS Stable SDK release at the official download site here](https://nwjs.io/downloads/) and click on the *SDK* button for your platform.
   You could also download the latest *Beta* but you run a higher risk that DuckieTV may have incompatibilities.
 
   **Note:** for legacy Windows XP and Mac OS X 10.6 support [Get NWJS SDK 0.14.7 at the official download site here](https://dl.nwjs.io/v0.14.7) and click on the *nwjs-sdk-v0.14.7* package for your platform (example: nwjs-sdk-v0.14.7-win-ia32.zip) 
