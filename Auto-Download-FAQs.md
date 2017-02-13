@@ -76,26 +76,26 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 
 ##Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
-You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Global* and *Custom Series*.    
+You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Preferred* and *Custom Series*.    
 
-###Global Torrent Search parameters
+###Preferred Torrent Search parameters
 This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. These defaults also apply to manual torrent searches, when using the Torrent Search Dialogues.    
-You can find these Global Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
+You can find these Preferred Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
 - **Preferred Quality**    
     This allows you to limit your episode searches to a specific quality.    
     For example: If you select '720p' this will append '720p' to the default `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
     This does not work as a 'minimum quality' search!    
-- **Global Include Mode**    
-    This settings changes the way the *Global Includes List* behaves.    
-    When set to **All** the list will cause torrent searches to show only torrents that contain *all its words*.    
-    When set to **Any** the list will show torrents that contain *one or more of its words*.    
-- **Global Include List**   
-    You can restrict your torrent search results to those titles that *include any one (or all)* of the words you add to this list (separate each word with a space).    
-- **Global Exclude List**    
-    You can restrict your torrent search results to those titles that *do not include* any one of the words you add to this list (separate each word with a space).    
-- **Global Minimum Size**    
+- **Keyword Filters Match Mode**    
+    This settings changes the way the *Require Keywords* behaves.    
+    When set to **All** then torrent searches will show only torrents that contain *all of the Require Keywords*.    
+    When set to **Any** then torrent searches will show only torrents that contain *one or more of the Require Keywords*.    
+- **Require Keywords**   
+    You can restrict your torrent search results to those titles that *include any one (or all)* of the keywords you add to this list (separate each word with a space).    
+- **Ignore Keywords**    
+    You can restrict your torrent search results to those titles that *do not include* any one of the keywords you add to this list (separate each word with a space).    
+- **Minimum Size**    
     You can restrict your torrent search results to those titles which are larger that this minimum size in MegaBytes.    
-- **Global Maximum Size**    
+- **Maximum Size**    
     You can restrict your torrent search results to those titles which are smaller than this maximum size in MegaBytes.    
 ![](http://i.imgur.com/el7kzt7.png)
 
@@ -113,18 +113,18 @@ The template is `Days Hours:Minutes`.
     Use this option to select a custom Search Provider for this Series.
 - **Custom Search String**    
     Use this option to provide a custom string which will be appended to the `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
-- **Ignore the Global Quality for this Show**    
+- **Do not use the Preferred Quality for this Show**    
     Ticking this box will allow torrent searches to ignore the *Global Quality* for this Series. For Example, you would use this when you have provided your own custom quality string in the *Custom Search String* field above.   
-- **Ignore the Global Includes for this Show**    
-    Ticking this box will allow torrent searches to ignore the *Global Includes List* for this Series.    
-- **Ignore the Global Excludes for this Show**    
-    Ticking this box will allow torrent searches to ignore the *Global Excludes List* for this Series.    
+- **Disable the REQUIRE keywords for this Show**    
+    Ticking this box will allow torrent searches to ignore the *Require Keywords* list for this Series.    
+- **Disable the IGNORE keywords for this Show**    
+    Ticking this box will allow torrent searches to ignore the *Ignore Keywords* list for this Series.    
 - **Custom Search Minimum Size in Megabytes**    
     You can set a minimum Megabytes size for torrent files of this Series using this option.
 - **Custom Search Maximum Size in Megabytes**    
     You can set a maximum Megabytes size for torrent files of this Series using this option.
 
-![](http://i.imgur.com/OMwjrZl.png)
+![](http://i.imgur.com/JLgGYY4.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 
@@ -176,25 +176,25 @@ Below is a list of the **Status** text with a brief description:
     ![](http://i.imgur.com/n98e5Lz.png)
 - **downloaded**    
     This episode has already been downloaded.
-- **filtered out GE**    
-    The *Global Exclude* list is filtering out this episode's torrents.    
-    You can set the *Global Exclude* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Exclude List* section.    
+- **filtered out IK**    
+    The *Ignore Keywords* list is filtering out this episode's torrents.    
+    You can set the *Ignore Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Ignore Keywords* section.    
     ![](http://i.imgur.com/RUSqgZ5.png)   
-    You can choose to *ignore* the *Global Exclude List* for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Ignore the Global Excludes for this Show* check box.   
+    You can choose to *ignore* the *Ignore Keywords* list for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Disable the IGNORE keywords for this Show* check box.   
     ![](http://i.imgur.com/bvEEjVf.png)    
-- **filtered out GI**    
-    The *Global Include* list is filtering out this episode's torrents.   
-    You can set the *Global Include* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Include List* section.
+- **filtered out RK**    
+    The *Require Keywords* list is filtering out this episode's torrents.   
+    You can set the *Require Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Require Keywords* section.
     ![](http://i.imgur.com/zOM7ora.png)   
-    You can also set a custom Include for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
+    You can also set a custom Require Keywords for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
     ![](http://i.imgur.com/3xQ4tAV.png)    
-    You can choose to *ignore* the *Global Include List* for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Ignore the Global Includes for this Show* check box.   
+    You can choose to *ignore* the *Require Keywords* list for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Disable REQUIRE keywords for this Show* check box.   
     ![](http://i.imgur.com/QZNd7ac.png)    
-- **filtered out GS**    
-    The *Global Size (Min or Max)* is filtering out this episode's torrents.   
-    You can set the *Global Minimum / Maximum Size* by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Global Minimum / Maximum Size* section.    
+- **filtered out MS**    
+    The *Minimum or Maximum Size* is filtering out this episode's torrents.   
+    You can set the *Minimum/Maximum Size* by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Minimum/Maximum Size* section.    
     ![](http://i.imgur.com/oRIc1kW.png)   
-    You can also set a custom Min/Max size for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search Minimum / Maximum Size* values.   
+    You can also set a custom Min/Max size for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search Minimum/Maximum Size* values.   
     ![](http://i.imgur.com/zf8h65f.png)    
 - **has magnet**    
     This episode's torrent is currently loaded on your connected torrent host.    
