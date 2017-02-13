@@ -97,7 +97,7 @@ You can find these Preferred Search parameters by visiting the *Settings, Torren
     You can restrict your torrent search results to those titles which are larger that this minimum size in MegaBytes.    
 - **Maximum Size**    
     You can restrict your torrent search results to those titles which are smaller than this maximum size in MegaBytes.    
-![](http://i.imgur.com/el7kzt7.png)
+![](http://i.imgur.com/3HXEz2o.png)
 
 ###Custom Series Torrent Search parameters
 This set of Torrent Search parameters apply only to a particular Series, and can override or supplement the *Global* parameters.    
@@ -160,7 +160,7 @@ Below is a list of the **Status** text with a brief description:
 - **autoDL disabled**    
     This means that this series is not being auto-downloaded.   
     This is due to you having previously visited that series' *Details* side panel, and clicking on that series' *Settings* button, and **un-ticking** the *Auto-Download this show* check box.   
-    ![](http://i.imgur.com/9sjCgH3.png)
+    ![](http://i.imgur.com/4bhUzYZ.png)
 - **autoDL disabled HC**    
     This means that this series is not being auto-downloaded.   
     This is due to you having previously chosen to **Hide** the series from the calendar, by visiting that series' *Details* side panel, and clicking on the *Hide Series on Calendar!* button.    
@@ -173,29 +173,29 @@ Below is a list of the **Status** text with a brief description:
     This means that the Default Search Provider you are using does not have any **Magnet** torrents for this episode.   
     You may need to change the default Search Provider if you want the Auto-Download Service to manage this series' downloads.    
     You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
-    ![](http://i.imgur.com/n98e5Lz.png)
+    ![](http://i.imgur.com/m80Q64Y.png)
 - **downloaded**    
     This episode has already been downloaded.
 - **filtered out IK**    
     The *Ignore Keywords* list is filtering out this episode's torrents.    
     You can set the *Ignore Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Ignore Keywords* section.    
-    ![](http://i.imgur.com/RUSqgZ5.png)   
+    ![](http://i.imgur.com/M5eLSDY.png)   
     You can choose to *ignore* the *Ignore Keywords* list for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Disable the IGNORE keywords for this Show* check box.   
-    ![](http://i.imgur.com/bvEEjVf.png)    
+    ![](http://i.imgur.com/DvhDhtA.png)    
 - **filtered out RK**    
     The *Require Keywords* list is filtering out this episode's torrents.   
     You can set the *Require Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Require Keywords* section.
-    ![](http://i.imgur.com/zOM7ora.png)   
-    You can also set a custom Require Keywords for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
-    ![](http://i.imgur.com/3xQ4tAV.png)    
+    ![](http://i.imgur.com/ac0RCWs.png)   
+    You can also set a custom Require (ALL) Keywords for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
+    ![](http://i.imgur.com/PhnSenp.png)    
     You can choose to *ignore* the *Require Keywords* list for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and **ticking** the *Disable REQUIRE keywords for this Show* check box.   
-    ![](http://i.imgur.com/QZNd7ac.png)    
+    ![](http://i.imgur.com/F2p4bmj.png)    
 - **filtered out MS**    
     The *Minimum or Maximum Size* is filtering out this episode's torrents.   
     You can set the *Minimum/Maximum Size* by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Minimum/Maximum Size* section.    
-    ![](http://i.imgur.com/oRIc1kW.png)   
+    ![](http://i.imgur.com/MPV7Sbn.png)   
     You can also set a custom Min/Max size for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search Minimum/Maximum Size* values.   
-    ![](http://i.imgur.com/zf8h65f.png)    
+    ![](http://i.imgur.com/SzZbXHx.png)    
 - **has magnet**    
     This episode's torrent is currently loaded on your connected torrent host.    
 - **magnet launched**    
@@ -207,7 +207,7 @@ Below is a list of the **Status** text with a brief description:
     You can find the Delay setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Delay* section.    
     ![](http://i.imgur.com/S8pTwPs.png)     
     You can also set a custom delay for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Auto-Download Delay* value.   
-    ![](http://i.imgur.com/9XoYUnv.png)
+    ![](http://i.imgur.com/0li2qs4.png)
 - **seeders `x` < `y`**    
     This episode's most suitable torrent has currently less Seeders than the preferred limit that you have previously set.    
 - **watched**    
