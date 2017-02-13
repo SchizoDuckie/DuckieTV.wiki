@@ -7,11 +7,12 @@ Include a screenshot of the miss-behaving page if possible.
 - For OSx systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + v** to paste straight into the body of the ticket.
 - For Linux systems, follow this guide [http://www.wikihow.com/Take-a-Screenshot-in-Linux](http://www.wikihow.com/Take-a-Screenshot-in-Linux).
 
-A couple of additional screenshots that are particularly useful to us in most cases are:
-- The statistics section about half way down the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.
+Additional data that can be particularly useful to us in most cases are:
+- The statistics section about half way down the **ABOUT** page, accessed by clicking on the **Info Icon** ![](http://i.imgur.com/ovW1gIU.png) near the bottom left of the main DuckieTV page.    
+**Note:** If you are using DuckieTV Standalone then you can click on the **Statistics** header to copy the data from the *statistics section* to your clipboard so you can paste it into the body of your ticket.
 ![](http://i.imgur.com/2ZTuYLx.png)
 
-- Errors in the console log. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the *Development Tools* page, and then clicking on the **console** tab.
+- Errors in the console log. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the *Development Tools* page, and then clicking on the **console** tab. Select and copy and paste into the body of your ticket.
 ![](http://i.imgur.com/5HfVWcz.png)
 
 ###Opt-In error Tracking###
