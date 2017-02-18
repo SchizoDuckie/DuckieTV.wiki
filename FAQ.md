@@ -10,6 +10,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
+[[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 
 ##Can I help DuckieTV with Language Translations?
@@ -49,6 +50,18 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs
 ***
 ##How to set up Torrent Clients?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+##I can't connect the DuckieTV torrent client using localhost in the address field?
+- On some platforms the *localhost* has been commented out or removed from the host table.    
+For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` file with a plain text editor (such as notepad) and make sure there is an entry that looks like this:    
+`127.0.0.1   localhost`
+If there is an entry like    
+`::  localhost`
+Comment it out to look like this    
+`#:: localhost`     
+- If the above does not work, then just replace *localhost* with *127.0.0.1* in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
