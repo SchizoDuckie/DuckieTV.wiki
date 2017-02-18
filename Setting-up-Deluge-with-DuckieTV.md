@@ -60,7 +60,7 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side.
 
 ###Problems?###
-- Did you get the *username* or *password* on the DuckieTV Deluge Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password*, so when you try again, you will need to enter both the new *username* and *password* again.
+- Did you get the *password* on the DuckieTV Deluge Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *password* (or any of the other fields), so when you try again, you will need to enter the new *password* again, as well as any of the other fields you may have changed previously.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Deluge icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Deluge** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Deluge icon** to try establishing a connection.
 - Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the development tools page, and clicking on the **console** tab to view the log.
