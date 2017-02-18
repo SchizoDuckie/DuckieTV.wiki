@@ -54,14 +54,11 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Cli
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ##I can't connect the DuckieTV torrent client using localhost in the address field?
-- On some platforms the *localhost* has been commented out or removed from the host table.    
-For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` file with a plain text editor (such as notepad) and make sure there is an entry that looks like this:    
-`127.0.0.1   localhost`
-If there is an entry like    
-`::  localhost`
-Comment it out to look like this    
-`#:: localhost`     
-- If the above does not work, then just replace *localhost* with *127.0.0.1* in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
+- If your DNS is not resolving *localhost*, you may need to add it to your host table.    
+For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` file with a plain text editor (such as notepad) and make sure there is an entry that looks like this: `127.0.0.1   localhost`   
+If it looks like this: `#127.0.0.1   localhost` then remove the `#`     
+If there is an entry like: `::  localhost` then comment it out to look like this `#::  localhost`      
+- If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
