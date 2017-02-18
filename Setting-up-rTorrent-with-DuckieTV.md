@@ -32,6 +32,7 @@ Once you have installed, configured and started **rTorrent**, we need to start u
 If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side.
 
 ###Problems?###
+- When you press the *Test and Save* button, and the test **fails**, DuckieTV does **not save** any of the *fields* you changed, so when you try again, you will need to enter and correct all the *fields* again. 
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV rTorrent icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **rTorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV rTorrent icon** to try establishing a connection.
 - Connected but not working? Did you wipe the *Base Path* from **/RPC2** or changed it to something? Note that this field is not a folder (directory), so unless you are using a seedbox whose documentation requires a change, leave it as **/RPC2**.
