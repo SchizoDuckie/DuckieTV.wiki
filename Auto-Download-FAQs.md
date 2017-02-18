@@ -9,7 +9,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
-
+***
 ##What is Auto-Download?
 The Auto-Download service automatically downloads TV series' episodes.    
 When the DuckieTV app is active, it launches the Auto-Download service every 15 minutes.    
@@ -18,7 +18,7 @@ Then the service uses the default search engine to look for torrents that confor
 DuckieTV then monitors the progress of the download, and once complete, the corresponding episode is marked as downloaded in DuckieTV's database.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
-
+***
 ##Why is Auto-Download disabled?
 When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependant on the following steps having been previously completed:    
 * Built your collection of Favourite series and episodes.   
@@ -34,7 +34,7 @@ You would normally only enable the Auto-Download service once you have complete 
 ![](http://i.imgur.com/dbnjiu4.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
-
+***
 ##Auto-Download basic setup
 To get started using the Auto-Download Service on DuckieTV you need to review and/or change the following settings: 
 
@@ -73,7 +73,7 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 ![](http://i.imgur.com/S8pTwPs.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
-
+***
 ##Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
 You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Preferred* and *Custom Series*.    
@@ -127,7 +127,7 @@ The template is `Days Hours:Minutes`.
 ![](http://i.imgur.com/JLgGYY4.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
-
+***
 ##Auto-Download Monitor
 **Available on DuckieTV 1.1.4 and newer**   
 You can keep an eye on the Auto-Download Service activities, by viewing the *Auto-Download Monitor* side panel.   
@@ -152,7 +152,7 @@ When you first open the monitor you may see a *No Activity* message.
 ![](http://i.imgur.com/RnsztMp.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
-
+***
 ###Auto-Download Monitor details
 
 When the Auto-Download Service is processing episodes for downloading, it sends the monitor an update for every episode it is examining.    
@@ -214,5 +214,5 @@ Below is a list of the **Status** text with a brief description:
     This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
-
+***
 - If there is an error with this presentation, or you want a new Auto-Download question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
