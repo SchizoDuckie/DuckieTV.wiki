@@ -13,7 +13,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
-
+***
 ##Can I help DuckieTV with Language Translations?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F     
 
@@ -68,6 +68,7 @@ For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` fi
 If it looks like this: `#127.0.0.1   localhost` then remove the `#`     
 If there is an entry like: `::  localhost` then comment it out to look like this `#::  localhost`      
 - If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
+![](http://i.imgur.com/bEt1ktn.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
