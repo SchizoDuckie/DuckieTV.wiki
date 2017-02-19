@@ -35,7 +35,7 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fon
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ##How do I set the download path for a series?
-For Torrent Clients that support this (currently Deluge, qBittorrent 3.2+, rTorrent, Transmission, Vuze), you can set the series *Download Path* by visiting that series' details side panel, clicking on its *settings* button, which will bring up a popup. At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
+For Torrent Clients that support this (currently Deluge, qBittorrent 3.3.1 (and newer), rTorrent, Transmission, Vuze), you can set the series *Download Path* by visiting that series' details side panel, clicking on its *settings* button, which will bring up a popup. At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
 To remove a previously saved Download Path use the *Clear* button.
 ![](http://i.imgur.com/59cCwLO.png)
 
