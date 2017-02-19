@@ -4,7 +4,7 @@ The best way to help us out is to raise an [issue ticket on Github](https://gith
 
 Include a screenshot of the miss-behaving page if possible.
 - For Windows systems, press the **Print-Screen** key to take a picture and save it in to the clipboard, and press **Ctrl-v** to paste straight into the body of the ticket.
-- For OSx systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + v** to paste straight into the body of the ticket.
+- For OSX systems, press  **Command + Control + Shift + 3** to take a snapshot and save it to the clipboard, and **Command + v** to paste straight into the body of the ticket.
 - For Linux systems, follow this guide [http://www.wikihow.com/Take-a-Screenshot-in-Linux](http://www.wikihow.com/Take-a-Screenshot-in-Linux).
 
 Additional data that can be particularly useful to us in most cases are:
