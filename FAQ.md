@@ -7,6 +7,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-corrections-to-shows-on-duckietv]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-the-fonts-larger-or-smaller]]   
 [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-raise-a-bug-report]]   
+[[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
@@ -30,6 +31,13 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-correction
 ***
 ##How can I make the fonts larger or smaller?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+##How do I set the download path for a series?
+For Torrent Clients that support this (currently Deluge, qBittorrent 3.2+, rTorrent, Transmission, Vuze), you can set the series *Download Path* by visiting that series' details side panel, clicking on its *settings* button, which will bring up a popup. At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
+To remove a previously saved Download Path use the *Clear* button.
+![](http://i.imgur.com/59cCwLO.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
