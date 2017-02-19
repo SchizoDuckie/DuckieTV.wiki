@@ -12,7 +12,7 @@ Additional data that can be particularly useful to us in most cases are:
 **Note:** If you are using DuckieTV Standalone then you can click on the **Statistics** header to copy the data from the *statistics section* to your clipboard so you can paste it into the body of your ticket.
 ![](http://i.imgur.com/2ZTuYLx.png)
 
-- Errors in the console log. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the *Development Tools* page, and then clicking on the **console** tab. Select and copy and paste into the body of your ticket.
+- If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, errors in the console log are very useful. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the *Development Tools* page, and then clicking on the **console** tab. Select and copy and paste into the body of your ticket.
 ![](http://i.imgur.com/5HfVWcz.png)
 
 ###Opt-In error Tracking###
