@@ -65,6 +65,6 @@ If all went well, you should see a green dot next to the **&micro;Torrent Web UI
 - If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV**. To shut down &micro;Torrent properly, **do not use the Window Close X** button, (circled in yellow in the image below), but use the **File** menu and select **Exit**. 
 ![](http://i.imgur.com/3aMVS5f.png)
   After starting them up again, click on the **DuckieTV &micro;Torrent Web UI icon** to try establishing a connection.
-- Still not connected? Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (Mac osX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not connected? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
