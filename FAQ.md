@@ -11,7 +11,8 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
-[[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-transmission-seedbox]]   [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
+[[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-transmission-seedbox]]   
+[[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
@@ -82,7 +83,7 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 ***
 ***
 ##How to connect with a Transmission Seedbox?
-Read https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example.    
+Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ##How to install development versions of DuckieTV?
