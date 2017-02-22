@@ -81,11 +81,11 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-***
 ##How to connect with a Transmission Seedbox?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ##How to install development versions of DuckieTV?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV    
 
