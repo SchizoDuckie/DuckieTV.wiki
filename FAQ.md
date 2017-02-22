@@ -9,6 +9,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   
 [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-raise-a-bug-report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
+[[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
 [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
@@ -55,6 +56,21 @@ To remove a previously saved Download Path use the *Clear* button.
 ***
 ##How do I raise a Bug Report?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+##How to connect with a ruTorrent Seedbox?
+If you currently use the ruTorrent WEBUI from your Chrome Browser to manage your torrents on your rTorrent Seedbox, you can probably connect DuckieTV to it as well.   
+Begin by reading https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-rTorrent-with-DuckieTV to familiarise yourself with the basics (ignore the pre-requisites section).    
+But before actually making set-up changes on DuckieTV's *rTorrent Integration* panel, you are going to need to find out what *base path* to use.   
+This will depend on what your Seedbox provider is using, and if they do not explicitly say so in their help documentation, then you can find out by using your Chrome Browser's *Development Tools*.    
+So on your chrome browser, having connected to your rTorrent server via the ruTorrent WEB UI, press the **F12** key to open the browser's *Development Tools* page, and click on the **Network** tab.    
+You should see activity as the ruTorrent WEB UI polls the rTorrent server for updates.    
+Click on one of the entries and take a look at the header. you should see the full path used to access the rTorrent command.    
+This picture should help give you the general idea    
+![](http://i.imgur.com/tbwFd3c.png)    
+So if for example, you are using a Seedbox from *online.net*, you might see something like: `http://sd-xxxxx.dedibox.fr/rutorrent/RPC2/`    
+So in your DuckieTV *rTorrent Integration* panel, you would enter the **address** as `http://sd-xxxxx.dedibox.fr`, and the **Base Path** as `/rutorrent/RPC2/`.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
