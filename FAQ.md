@@ -9,6 +9,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   
 [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-raise-a-bug-report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
+[[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
 [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
@@ -71,6 +72,11 @@ This picture should help give you the general idea
 ![](http://i.imgur.com/tbwFd3c.png)    
 So if for example, you are using a Seedbox from *online.net*, you might see something like: `http://sd-xxxxx.dedibox.fr/rutorrent/RPC2/`    
 So in your DuckieTV *rTorrent Integration* panel, you would enter the **address** as `http://sd-xxxxx.dedibox.fr`, and the **Base Path** as `/rutorrent/RPC2/`.
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+##How to connect with a Deluge Seedbox?
+Read https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Username** and **Password**.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
