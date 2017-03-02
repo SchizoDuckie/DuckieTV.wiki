@@ -136,7 +136,7 @@ In the paths below, `<profile>` can be one of the following:
 ####Android
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
+    `to be confirmed (tbc)`    
   - Chrome Browser Extension *BrowserAction*    
     `tbc`    
   - Chrome Browser Extension *NewTab*    
@@ -154,28 +154,28 @@ In the paths below, `<profile>` can be one of the following:
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
+    `~/.config/Google/Chrome/Default/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
   - Chrome Browser Extension *NewTab*    
-    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
+    `~/.config/Google/Chrome/Default/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
+    `~/.config/Google/Chrome/Default/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
   - Chrome Browser Extension *NewTab*    
-    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
+    `~/.config/Google/Chrome/Default/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 ####OSX
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
+    `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
   - Chrome Browser Extension *NewTab*    
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
+    `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
   - Chrome Browser Extension *NewTab*    
