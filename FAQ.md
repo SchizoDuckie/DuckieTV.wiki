@@ -152,18 +152,18 @@ In the paths below, `<profile>` can be one of the following:
 ####Linux
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`    
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`     
+    `~/.config/DuckieTV-Standalone/Default/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 ####OSX
 - Stable    
