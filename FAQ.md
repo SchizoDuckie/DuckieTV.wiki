@@ -168,18 +168,18 @@ In the paths below, `<profile>` can be one of the following:
 ####OSX
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`    
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`     
+    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 ####Windows
 - Stable    
