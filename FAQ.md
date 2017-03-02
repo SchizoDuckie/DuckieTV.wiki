@@ -16,6 +16,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
+[[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 ***
 ##Can I help DuckieTV with Language Translations?
@@ -119,11 +120,89 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+##Where does DuckieTV keep its local database?
+The path to the local DuckieTV database may be different depending on a number of factors:     
+- the platform **OS**
+- using DuckieTV **Standalone** or **Chrome Browser Extension**
+- using DuckieTV **Stable** or **Nightly**    
+
+After a first time installation of DuckieTV the name of the database will be `1`, and if the database has been reinitialised, then that number may be incremented by 1 each time, to `2`, `3`, etc.     
+
+In the paths below, `<profile>` can be one of the following:
+- Default
+- Profile 1 (or Profile 2, etc)
+- <username> (the current OS login name)
+
+####Android
+- Stable    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`    
+- Nightly    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`     
+
+####Linux
+- Stable    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`    
+- Nightly    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`     
+
+####OSX
+- Stable    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`    
+- Nightly    
+  - Standalone (nwjs 0.13.x and newer)   
+    `tbc`    
+  - Chrome Browser Extension *BrowserAction*    
+    `tbc`    
+  - Chrome Browser Extension *NewTab*    
+    `tbc`     
+
+####Windows
+- Stable    
+  - Standalone (nwjs 0.13.x and newer)   
+    `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
+  - Chrome Browser Extension *BrowserAction*    
+    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
+  - Chrome Browser Extension *NewTab*    
+    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
+- Nightly    
+  - Standalone (nwjs 0.13.x and newer)   
+    `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
+  - Chrome Browser Extension *BrowserAction*    
+    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
+  - Chrome Browser Extension *NewTab*    
+    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ##Why does the Tray not work on Ubuntu?
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-
 ***
 - If there are any errors with the answers to these FAQs, or you want a new question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
