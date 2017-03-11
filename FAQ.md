@@ -18,7 +18,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
-***
+[[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/_edit#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    ***
 ##Can I help DuckieTV with Language Translations?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F     
 
@@ -202,6 +202,13 @@ In the paths below, `<profile>` can be one of the following:
 ##Why does the Tray not work on Ubuntu?
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+##Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
+The **Stable** releases of the *Standalone DuckieTV* app do not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
+So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
+All Chrome Browser Extension versions of DuckieTV include access the the DT panels, since this is provided by the Chrome Browser itself.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
