@@ -1,8 +1,8 @@
 This is a step by step guide on how to set up **Ktorrent** with DuckieTV.
-This guide is based on my installation on a **Ubuntu 15** platform, but this guide should hold true across the other platforms (more or less).
+This guide is based on my installation on a **Ubuntu 16.10** platform, but this guide should hold true across the other platforms (more or less).
 
 ###Pre requisites:###
-Ktorrent **3.4.1** *or newer*. [Get the latest version at the official download site here](http://ktorrent.org/?q=downloads)
+Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
@@ -12,6 +12,14 @@ Once you have installed and started **Ktorrent**, we can
 ###enable the Web and Magnet plugins.###
 - Click on the **Plugins** tool bar and enable all the plugins you wish to use. At the very minimum, make sure you enable the **Web Interface** and **Magnet Generator** plugins by clicking on their check boxes.
 ![](http://i.imgur.com/2Xvy78w.png)
+
+- You may wish to enable the following on the Ktorrent *toolbar*, if they are not already visible: *About Ktorrent* so you can check which version you are using, and *Configure Ktorrent* so you access the configure settings.    
+    - Right click on a blank spot on the *toolbar* and select the **Configure toolbars...** option
+    ![](http://i.imgur.com/yMYBCkN.png)
+    - click on **About Ktorrent** in the *Available Actions* window and then click on the `>` button to shift the entry to the *Current Actions* window.
+    - repeat for the **Configure Ktorrent** entry.
+    - click on the **Apply** and **OK** buttons.
+    ![](http://i.imgur.com/mxSN5wg.png)
 
 - Next, click on the **Configure** tool bar and then click on the **Web Interface** icon to view its settings
 ![](http://i.imgur.com/1stSDks.png)
