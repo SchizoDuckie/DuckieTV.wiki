@@ -1,7 +1,7 @@
 This is a step by step guide on how to set up **Ktorrent** with DuckieTV.
 This guide is based on my installation on a **Ubuntu 16.10** platform, but this guide should hold true across the other platforms (more or less).
 
-###Pre requisites:###
+### Pre requisites:
 Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
@@ -9,7 +9,7 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 
 Once you have installed and started **Ktorrent**, we can   
 
-###enable the Web and Magnet plugins.###
+### enable the Web and Magnet plugins.
 - Click on the **Plugins** tool bar and enable all the plugins you wish to use. At the very minimum, make sure you enable the **Web Interface** and **Magnet Generator** plugins by clicking on their check boxes.
 ![](http://i.imgur.com/2Xvy78w.png)
 
@@ -28,7 +28,7 @@ Once you have installed and started **Ktorrent**, we can
 ![](http://i.imgur.com/GyhpIf2.png)
 
 Start up **DuckieTV** and
-###configure the DuckieTV Ktorrent Integration.###
+### configure the DuckieTV Ktorrent Integration.
 - Start up DuckieTV and click on the **Settings** Icon
 ![](http://i.imgur.com/8Twkzw6.png)
 
@@ -54,7 +54,7 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/1sLuqsD.png)
 If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side.
 
-###Problems?###
+### Problems?
 - Did you get the *username* or *password* on the DuckieTV Ktorrent Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (as well as any other field you may have changed previously) again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Ktorrent icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Ktorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Ktorrent icon** to try establishing a connection.
