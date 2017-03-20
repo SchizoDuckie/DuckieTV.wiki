@@ -1,13 +1,13 @@
 This is a step by step guide on how to set-up **Tixati** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
-###Pre requisites:###
+### Pre requisites:
 Tixati **2.xx** *or newer*. [Get the latest version at the official download site here](http://www.tixati.com/download/)
 
 DuckieTV **1.2.0** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 Once you have installed and started **Tixati**, we can    
-###access the Web Interface settings page.###
+### access the Web Interface settings page.
 
 - Click on the **Settings Icon**
 ![](http://i.imgur.com/7NNKfeR.png)
@@ -26,7 +26,7 @@ Note the **/** separating the username and password, a requirement for this pane
 ![](http://i.imgur.com/jboef4l.png)
 
 Start up **DuckieTV** and
-###configure the DuckieTV Tixati Integration.###
+### configure the DuckieTV Tixati Integration.
 - Start up DuckieTV and click on the **Settings** Icon
 ![](http://i.imgur.com/sBuzbK6.png)
 
@@ -57,7 +57,7 @@ Start up **DuckieTV** and
 
 If all went well, you should see a green dot next to the **DuckieTV Tixati Icon** on the left hand side.
 
-###Problems?###
+### Problems?
 - Did you get the *username* or *password* on the DuckieTV Tixati Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you previously changed) again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Tixati icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Tixati** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Tixati icon** to try establishing a connection.
