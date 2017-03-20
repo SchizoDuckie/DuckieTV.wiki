@@ -1,4 +1,4 @@
-###References###
+### References
 In this guide, I will be using:
 
  *PROD* to refer to the *Production DuckieTV Browser Extension* version (from the Chrome Google Webstore), and
@@ -9,7 +9,7 @@ In this guide, I will be using:
 
  *SOURCE* to refer to the GitHub source Development version of DEV, to save my aching fingers some work ;-)
 
-###Installation###
+### Installation
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
@@ -19,7 +19,7 @@ So you are keen to try out the greatest and latest version of DuckieTV. Terrific
 This is a step by step guide on how to install the latest *DEV* version for Chrome Browsers.
 
 
-###Pre requisites:###
+### Pre requisites:
 You have the choice of using 
 
 - (1) *SOURCE*: the *DEV* from the GitHub source,
