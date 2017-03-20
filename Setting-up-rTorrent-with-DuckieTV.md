@@ -1,13 +1,13 @@
 This is a step by step guide on how to set-up **rTorrent** with DuckieTV.
 
-###Pre requisites:###
+### Pre requisites:
 rTorrent **0.9.x** *or newer*. [Get the latest version at the official download site here](https://rakshasa.github.io/rtorrent/)
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed, configured and started **rTorrent**, we need to start up **DuckieTV** and
-###configure the DuckieTV rTorrent Integration.###
+### configure the DuckieTV rTorrent Integration.
 - Start up DuckieTV and click on the **Settings** Icon
 ![](http://i.imgur.com/U7y6nrr.png)
 
@@ -31,7 +31,7 @@ Once you have installed, configured and started **rTorrent**, we need to start u
 
 If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side.
 
-###Problems?###
+### Problems?
 - When you press the *Test and Save* button, and the test **fails**, DuckieTV does **not save** any of the *fields* you changed, so when you try again, you will need to enter and correct all the *fields* again. 
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV rTorrent icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **rTorrent** and **DuckieTV** and starting them up again. Then click on the **DuckieTV rTorrent icon** to try establishing a connection.
