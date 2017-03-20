@@ -1,4 +1,4 @@
-###References###
+### References
 In this guide, I will be using:
 
  *PROD* to refer to the *Production Standalone DuckieTV* version (the published release), and
@@ -10,7 +10,7 @@ In this guide, I will be using:
  *SOURCE* to refer to the GitHub source Development version of DEV, to save my aching fingers some work ;-)
 
 
-###Installation###
+### Installation
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
@@ -21,7 +21,7 @@ This is a step by step guide on how to install the latest *DEV* version for Wind
 This guide is based on my installation on the **Windows 7** platform, but should hold true for other platforms (more or less).
 
 
-###Pre requisites:###
+### Pre requisites:
 Choose between
 
   - (1) *SOURCE*: the DuckieTV GitHub archive and NWJS pairing.
