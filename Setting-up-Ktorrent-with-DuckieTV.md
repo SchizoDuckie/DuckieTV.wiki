@@ -14,45 +14,45 @@ Once you have installed and started **Ktorrent**, we can
 ![](http://i.imgur.com/2Xvy78w.png)
 
 - You may wish to enable the following on the Ktorrent *toolbar*, if they are not already visible: *About Ktorrent* so you can check which version you are using, and *Configure Ktorrent* so you access the configure settings.    
-    - Right click on a blank spot on the *toolbar* and select the **Configure toolbars...** option
+    - Right click on a blank spot on the *toolbar* and select the **Configure toolbars...** option    
     ![](http://i.imgur.com/yMYBCkN.png)
-    - click on **About Ktorrent** in the *Available Actions* window and then click on the `>` button to shift the entry to the *Current Actions* window.
-    - repeat for the **Configure Ktorrent** entry.
-    - click on the **Apply** and **OK** buttons.
+    - click on **About Ktorrent** in the *Available Actions* window and then click on the `>` button to shift the entry to the *Current Actions* window.    
+    - repeat for the **Configure Ktorrent** entry.    
+    - click on the **Apply** and **OK** buttons.    
     ![](http://i.imgur.com/mxSN5wg.png)
 
-- Next, click on the **Configure** tool bar and then click on the **Web Interface** icon to view its settings
+- Next, click on the **Configure** tool bar and then click on the **Web Interface** icon to view its settings    
 ![](http://i.imgur.com/1stSDks.png)
 
-- Now tick the **Login required** check box, and enter a **Username** and **Password**. Then click on the **Apply** and **OK** buttons.
+- Now tick the **Login required** check box, and enter a **Username** and **Password**. Then click on the **Apply** and **OK** buttons.    
 ![](http://i.imgur.com/GyhpIf2.png)
 
 Start up **DuckieTV** and
 ### configure the DuckieTV Ktorrent Integration.
-- Start up DuckieTV and click on the **Settings** Icon
+- Start up DuckieTV and click on the **Settings** Icon    
 ![](http://i.imgur.com/8Twkzw6.png)
 
-- And then click on the **Torrent** button
+- And then click on the **Torrent** button    
 ![](http://i.imgur.com/6cdR9hz.png)
 
-- Now click on the **Ktorrent** button
+- Now click on the **Ktorrent** button    
 ![](http://i.imgur.com/IfPZ0jT.png)
 
-- Next, click on the **Ktorrent Integration** button
+- Next, click on the **Ktorrent Integration** button    
 ![](http://i.imgur.com/Z07uxu3.png)
 
-- Enter the same **Username** and **Password** that you used on the Ktorrent **Web Interface** settings page
+- Enter the same **Username** and **Password** that you used on the Ktorrent **Web Interface** settings page    
 ![](http://i.imgur.com/OjdLrb7.png)
 
-- if you are running Ktorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
+- if you are running Ktorrent on a different computer than DuckieTV then enter its ip address in the **Address** box    
 ![](http://i.imgur.com/7pgICNF.png)
 
-- And press the **Test and Save** button
+- And press the **Test and Save** button    
 ![](http://i.imgur.com/zyBZuqp.png)
 
-- you are connected!
+- you are connected!    
 ![](http://i.imgur.com/1sLuqsD.png)
-If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side.
+If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side.    
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV Ktorrent Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (as well as any other field you may have changed previously) again.
