@@ -10,49 +10,49 @@ DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download 
 
 Once you have installed and started **qBitTorrent** we can 
 ### access the Web UI configuration page.
-- Click on the **Tools** menu, and select the **Options** entry
+- Click on the **Tools** menu, and select the **Options** entry    
 ![](http://i.imgur.com/zF9zQgK.png)
 
-- Click on the **Web UI Icon**
+- Click on the **Web UI Icon**    
 ![](http://i.imgur.com/mGuwMhd.png)
 
-- Enable the Web UI Interface by clicking the **check-box** and enter a **Username** and **Password**
+- Enable the Web UI Interface by clicking the **check-box** and enter a **Username** and **Password**    
 ![](http://i.imgur.com/YyFnDtW.png)
 
-- Click the **Apply** and **OK** buttons
+- Click the **Apply** and **OK** buttons    
 ![](http://i.imgur.com/5yeOAQD.png)
 
 Start up **DuckieTV** and
 ### configure the DuckieTV qBitTorrent Integration.
-- Start up DuckieTV and click on the **Settings** Icon
+- Start up DuckieTV and click on the **Settings** Icon    
 ![](http://i.imgur.com/dDqDlyX.png)
 
-- Click on the **Torrent** button
+- Click on the **Torrent** button    
 ![](http://i.imgur.com/ro7I1J0.png)
 
-- Click on the **qBitTorrent (pre 3.2)** button
+- Click on the **qBitTorrent (pre 3.2)** button    
 ![](http://i.imgur.com/vxdulQm.png)
 
 - Click the **Reload DuckieTV to use qBitTorrent (pre 3.2)** button    
 **_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
 ![](http://i.imgur.com/BGH8q0V.png)
 
-- Click on the **qBitTorrent (pre 3.2) integration** button
+- Click on the **qBitTorrent (pre 3.2) integration** button    
 ![](http://i.imgur.com/kh65Gb1.png)
 
-- Enter the same **username** and **password** that you used on qBitTorrent
+- Enter the same **username** and **password** that you used on qBitTorrent    
 ![](http://i.imgur.com/yVMURmk.png)
 
-- if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box
+- if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box    
 ![](http://i.imgur.com/0C0pWfM.png)
 
-- Click on the **Test and Save** button
+- Click on the **Test and Save** button    
 ![](http://i.imgur.com/JKw2WTN.png)
 
-- You are connected!
+- You are connected!    
 ![](http://i.imgur.com/lLtf8Qe.png)
 
-If all went well, you should see a green dot next to the qBitTorrent Icon on the left hand side.
+If all went well, you should see a green dot next to the qBitTorrent Icon on the left hand side.    
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV qBitTorrent Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
