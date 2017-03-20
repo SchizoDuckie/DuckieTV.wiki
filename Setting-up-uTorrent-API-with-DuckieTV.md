@@ -8,37 +8,37 @@ But don't despair. If you are using OSX, Linux, Android, or have &micro;Torrent 
  
 This guide is based on my **Windows 7** platform, but it should hold true across the other Windows platforms (more or less).
 
-###Pre requisites:###
+### Pre requisites:
 &micro;Torrent **3.3.0** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
-###configure &micro;Torrent###
+### configure &micro;Torrent
 - there is no special configuration required. Once you have installed **&micro;Torrent**, start it up.
 
 Start up **DuckieTV** and
-###connect DuckieTV with &micro;Torrent.###
+### connect DuckieTV with &micro;Torrent.
 - Start up DuckieTV and click on the **&micro;Torrent** Icon
 ![](http://i.imgur.com/T4D8WdE.png)
 
-- click on the **Yes** button of the &micro;Torrent **allow access** dialogue.
+- click on the **Yes** button of the &micro;Torrent **allow access** dialogue.    
 ![](http://i.imgur.com/UUoIOGq.png)
 
 - you are connected!
 ![](http://i.imgur.com/m3Ayiyb.png)
 If all went well, you should see a green dot next to the **&micro;Torrent Icon** on the left hand side.
 
-###Problems?###
-- Sometimes, the authorisation token that DuckieTV needs to issue commands to &micro;Torrent expires, or is invalidated, as can happen for instance, after &micro;Torrent has performed a program upgrade. To fix this you can
-  - Click on the **&micro;Torrent** Icon
+### Problems?
+- Sometimes, the authorisation token that DuckieTV needs to issue commands to &micro;Torrent expires, or is invalidated, as can happen for instance, after &micro;Torrent has performed a program upgrade. To fix this you can    
+  - Click on the **&micro;Torrent** Icon    
 ![](http://i.imgur.com/T4D8WdE.png)
-  - and then click on the **Clear &micro;Torrent Authorisation** button.
+  - and then click on the **Clear &micro;Torrent Authorisation** button.   
 ![](http://i.imgur.com/mCvQfvF.png)
-  - this will delete the old authorisation and request a new one. When you get the &micro;Torrent **allow access** dialogue, click the **Yes** button to establish a new authorised connection.
+  - this will delete the old authorisation and request a new one. When you get the &micro;Torrent **allow access** dialogue, click the **Yes** button to establish a new authorised connection.    
 ![](http://i.imgur.com/UUoIOGq.png)
 
 - Not connecting yet? Try shutting down DuckieTV and starting it up again.   
 
-- Still not connected? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not connected? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.   
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
