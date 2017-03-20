@@ -1,6 +1,6 @@
 This wiki contains Frequently Asked Questions about DuckieTV features, settings, common problems, etc.
 
-#Index
+# Index    
 
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-i-help-duckietv-with-language-translations]]    
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-get-the-duckietv-app]]    
@@ -20,27 +20,27 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 ***
-##Can I help DuckieTV with Language Translations?
+## Can I help DuckieTV with Language Translations?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How can I get the DuckieTV app?
+## How can I get the DuckieTV app?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How can I make corrections to shows on DuckieTV?
+## How can I make corrections to shows on DuckieTV?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How can I make the fonts larger or smaller?
+## How can I make the fonts larger or smaller?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?
+## How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?
 Sometimes the series' title is not identical to the one that the *torrent scene* use for that series' episodes.   
 For example, the most popular torrents for the 2017 British TV series *Taboo* are currently labelled *Taboo UK* by the *torrent scene*, to distinguish them from torrents of the unrelated USA 2002 Taboo TV series.   
 Another point of difference is when a series' episode numbering is different from the ones used by the *torrent scene*. For example, episode *The Daily Show - s22e67* will only have torrents labelled *The Daily Show 2017 02 16* available.    
@@ -51,7 +51,7 @@ We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How do I set the download path for a series?
+## How do I set the download path for a series?
 For Torrent Clients that support this (currently Deluge, qBittorrent 3.3.1 (and newer), rTorrent, Transmission, Vuze), you can set the series *Download Path* by visiting that series' details side panel, clicking on its *settings* button, which will bring up a popup.    
 - For DuckieTV Standalone with *local* torrent hosts:    
    At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
@@ -65,17 +65,17 @@ For Torrent Clients that support this (currently Deluge, qBittorrent 3.3.1 (and 
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How do I raise a Bug Report?
+## How do I raise a Bug Report?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to connect with a Deluge Seedbox?
+## How to connect with a Deluge Seedbox?
 Read https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Username** and **Password**.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to connect with a ruTorrent Seedbox?
+## How to connect with a ruTorrent Seedbox?
 If you currently use the ruTorrent WEBUI from your Chrome Browser to manage your torrents on your rTorrent Seedbox, you can probably connect DuckieTV to it as well.   
 Begin by reading https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-rTorrent-with-DuckieTV to familiarise yourself with the basics (ignore the pre-requisites section).    
 But before actually making set-up changes on DuckieTV's *rTorrent Integration* panel, you are going to need to find out what *base path* to use.   
@@ -90,27 +90,27 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to connect with a Transmission Seedbox?
+## How to connect with a Transmission Seedbox?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to install development versions of DuckieTV?
+## How to install development versions of DuckieTV?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to set up Auto-Download?
+## How to set up Auto-Download?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs   
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##How to set up Torrent Clients?
+## How to set up Torrent Clients?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##I can't connect the DuckieTV torrent client using localhost in the address field?
+## I can't connect the DuckieTV torrent client using localhost in the address field?
 - If your DNS is not resolving *localhost*, you may need to add it to your host table.    
 For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` file with a plain text editor (such as notepad) and make sure there is an entry that looks like this:   
 `127.0.0.1   localhost`   
@@ -121,7 +121,7 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##Where does DuckieTV keep its local database?
+## Where does DuckieTV keep its local database?
 The path to the local DuckieTV database may be different depending on a number of factors:     
 - the platform **OS**
 - using DuckieTV **Standalone** or **Chrome Browser Extension**
@@ -134,23 +134,23 @@ In the paths below, `<profile>` can be one of the following:
 - Profile 1 (or Profile 2, etc)
 - <username> (the current OS login name)
 
-####Android
+#### Android
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `to be confirmed (tbc)`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `The Android Chrome Browser does not support extensions`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`    
+    `The Android Chrome Browser does not support extensions`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `tbc`    
   - Chrome Browser Extension *BrowserAction*    
-    `tbc`    
+    `The Android Chrome Browser does not support extensions`    
   - Chrome Browser Extension *NewTab*    
-    `tbc`     
+    `The Android Chrome Browser does not support extensions`     
 
-####Linux
+#### Linux
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -166,7 +166,7 @@ In the paths below, `<profile>` can be one of the following:
   - Chrome Browser Extension *NewTab*    
     `~/.config/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
-####OSX
+#### OSX
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -182,7 +182,7 @@ In the paths below, `<profile>` can be one of the following:
   - Chrome Browser Extension *NewTab*    
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
-####Windows
+#### Windows
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -200,13 +200,13 @@ In the paths below, `<profile>` can be one of the following:
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##Why does the Tray not work on Ubuntu?
+## Why does the Tray not work on Ubuntu?
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-##Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
+## Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
 The **Stable** releases of the *Standalone DuckieTV* app do not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
 So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
 All Chrome Browser Extension versions of DuckieTV include access the the DT panels, since this is provided by the Chrome Browser itself.    
