@@ -1,14 +1,14 @@
 This is a step by step guide on how to set-up **Deluge** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
-###Pre requisites:###
+### Pre requisites:   
 Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed and started **Deluge**, we need to 
-###enable the Web UI plugin.###
+### enable the Web UI plugin.    
 - Click on the **Edit** menu and select **Preferences**
 ![](http://i.imgur.com/Ti9qDby.png)
 
@@ -19,7 +19,7 @@ Once you have installed and started **Deluge**, we need to
 ![](http://i.imgur.com/RVGU1hl.png)
 
 Now we can 
-###access the Web Ui configuration page.###
+### access the Web Ui configuration page.   
 
 - Access the **Web UI** settings page by clicking on  the **Web UI** entry in the **Categories** list.
 ![](http://i.imgur.com/eoV4kS4.png)
@@ -28,7 +28,7 @@ Now we can
 ![](http://i.imgur.com/9jbgVSx.png)
 
 Start up **DuckieTV** and
-###configure the DuckieTV Deluge Integration.###
+### configure the DuckieTV Deluge Integration.   
 - Start up DuckieTV and click on the **Settings** Icon
 ![](http://i.imgur.com/U7y6nrr.png)
 
@@ -59,7 +59,7 @@ Start up **DuckieTV** and
 
 If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side.
 
-###Problems?###
+### Problems?   
 - Did you get the *password* on the DuckieTV Deluge Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *password* (or any of the other fields), so when you try again, you will need to enter the new *password* again, as well as any of the other fields you may have changed previously.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Deluge icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Deluge** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Deluge icon** to try establishing a connection.
