@@ -8,25 +8,25 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 
 Once you have installed, configured and started **rTorrent**, we need to start up **DuckieTV** and
 ### configure the DuckieTV rTorrent Integration.
-- Start up DuckieTV and click on the **Settings** Icon
+- Start up DuckieTV and click on the **Settings** Icon    
 ![](http://i.imgur.com/U7y6nrr.png)
 
-- And then click on the **Torrent** button
+- And then click on the **Torrent** button    
 ![](http://i.imgur.com/nFzG2Vx.png)
 
-- Now click on the **rTorrent** button
+- Now click on the **rTorrent** button    
 ![](http://i.imgur.com/gTW0SbO.png)
 
-- Next, click on the **rTorrent Integration** button
+- Next, click on the **rTorrent Integration** button    
 ![](http://i.imgur.com/fJoLxit.png)
 
-- if you are running rTorrent on a different computer then enter its ip address in the **rTorrent Address** box.
+- if you are running rTorrent on a different computer then enter its ip address in the **rTorrent Address** box.    
 ![](http://i.imgur.com/NarKxKv.png)
 
-- Now click on the **Test and Save** button
+- Now click on the **Test and Save** button    
 ![](http://i.imgur.com/nowWjog.png)
 
-- You are connected!
+- You are connected!    
 ![](http://i.imgur.com/pzZj7DT.png)
 
 If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side.
