@@ -10,7 +10,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
 ***
-##What is Auto-Download?
+## What is Auto-Download?
 The Auto-Download service automatically downloads TV series' episodes.    
 When the DuckieTV app is active, it launches the Auto-Download service every 15 minutes.    
 During an Auto-Download cycle, the service first builds a list of all the episodes in your favourites collection that have yet to be downloaded, and whose broadcast date and time falls within the period that you have specified in your DuckieTV settings.    
