@@ -1,11 +1,11 @@
 DuckieTV supports the same zoom commands that are available on the Chrome Browser.    
 
-##Keys   
+## Keys   
 **Ctrl -** zooms out (smaller)    
 **Ctrl =** zoom in (larger)    
 **Ctrl 0** reset to 100%    
 
-##The zoom scale
+## The zoom scale
  25%   
  33%   
  50%   
@@ -22,3 +22,5 @@ DuckieTV supports the same zoom commands that are available on the Chrome Browse
 300%   
 400%   
 500%   
+
+The zoom commands are available for all the platforms that DuckieTV supports, *except* for Android.     
