@@ -1,6 +1,6 @@
 This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download feature.
 
-#Index
+# Index
 
 [[What is Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#what-is-auto-download]]    
 [[Why is Auto-Download disabled?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#why-is-auto-download-disabled]]    
@@ -19,7 +19,7 @@ DuckieTV then monitors the progress of the download, and once complete, the corr
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-##Why is Auto-Download disabled?
+## Why is Auto-Download disabled?
 When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependant on the following steps having been previously completed:    
 * Built your collection of Favourite series and episodes.   
 * Marked any episodes you have already seen, or already downloaded.    
@@ -28,22 +28,22 @@ When you install DuckieTV for the first time, the Auto-Download service is disab
 
 You would normally only enable the Auto-Download service once you have complete the above steps.    
 
-**For DuckieTV 1.1.3**, you will find the Auto-Download enable switch in the *Settings, Torrents* side panel, in the *Auto-Download Torrents* section, as shown below
+**For DuckieTV 1.1.3**, you will find the Auto-Download enable switch in the *Settings, Torrents* side panel, in the *Auto-Download Torrents* section, as shown below    
 ![](http://i.imgur.com/HQyI2yQ.png)
-**For DuckieTV 1.1.4 and newer**, you will find the Auto-Download enable switch in the *Settings, Auto-Download Torrents* side panel, as shown below
+**For DuckieTV 1.1.4 and newer**, you will find the Auto-Download enable switch in the *Settings, Auto-Download Torrents* side panel, as shown below    
 ![](http://i.imgur.com/dbnjiu4.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-##Auto-Download basic setup
-To get started using the Auto-Download Service on DuckieTV you need to review and/or change the following settings: 
+## Auto-Download basic setup
+To get started using the Auto-Download Service on DuckieTV you need to review and/or change the following settings:    
 
-###Auto-Download Search provider
+### Auto-Download Search provider
 The default *Search Provider* that the Auto-Download Service will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
 ![](http://i.imgur.com/MNffxA9.png)
 **Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that it can mark the relevant episode as downloaded once the torrent download is complete. Since DuckieTV cannot examine the contents of .torrent files, their hash keys are not available to the Auto-Download service.   
 
-###Auto-Download Period
+### Auto-Download Period
 The service will only search for torrents whose episodes are broadcast during the window of time defined by the Auto-Download *Period* setting.    
 The period is set by default to 1 day.   
 So for example, if the current date-time was 22-Jan-2016 4pm, the Auto-Download Service would examine all episodes whose broadcast date-time falls within the period of 21-Jan-2016 12am through to 22-Jan-2016 4pm.   
@@ -54,7 +54,7 @@ The maximum Period you can set is 21 days.
 **For DuckieTV 1.1.4 and newer** you can find the Period setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Period* section.    
 ![](http://i.imgur.com/IywKLZG.png)
 
-###Auto-Download Seeders
+### Auto-Download Seeders
 Use the Auto-Download *Seeders* setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well-seeded torrents generally download faster.    
 The Default is 50 seeders.    
 **For DuckieTV 1.1.3** you can find the Seeders setting on the *Settings, Torrent* side panel, in the *Min. Seeders Required* section.    
@@ -62,7 +62,7 @@ The Default is 50 seeders.
 **For DuckieTV 1.1.4 and newer** you can find the Seeders setting on the *Settings, Auto-Download Torrents* side panel, in the *Min. Seeders Required* section.    
 ![](http://i.imgur.com/M5N6uVP.png)
 
-###Auto-Download Delay
+### Auto-Download Delay
 **Available on DuckieTV 1.1.4 and newer**    
 Generally, episode torrents do not normally become available until some time after the episodes has been broadcast. So this settings is used to stop the Auto-Download Service from looking for torrents until after the set delay time has expired.   
 Auto-Download adds the delay time to the episode's run time when determining when it should start looking for torrents.       
@@ -74,11 +74,11 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-##Auto-Download advanced setup
+## Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
 You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Preferred* and *Custom Series*.    
 
-###Preferred Torrent Search parameters
+### Preferred Torrent Search parameters
 This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. These defaults also apply to manual torrent searches, when using the Torrent Search Dialogues.    
 You can find these Preferred Search parameters by visiting the *Settings, Torrent Search Engines* side panel, and scrolling to one or more of the following sections:    
 - **Preferred Quality**    
@@ -99,7 +99,7 @@ You can find these Preferred Search parameters by visiting the *Settings, Torren
     You can restrict your torrent search results to those titles which are smaller than this maximum size in MegaBytes.    
 ![](http://i.imgur.com/3HXEz2o.png)
 
-###Custom Series Torrent Search parameters
+### Custom Series Torrent Search parameters
 This set of Torrent Search parameters apply only to a particular Series, and can override or supplement the *Global* parameters.    
 You can define custom torrent search parameters for each series by visiting a series' *Detail* side panel, and clicking on the *Settings for `<series name>`* button.    
 - **Display Specials on the Calendar**    
@@ -110,7 +110,7 @@ You can define custom torrent search parameters for each series by visiting a se
     Use this option to set a custom Delay period for this Series.    
 The template is `Days Hours:Minutes`.    
 - **Search Provider for this Show**    
-    Use this option to select a custom Search Provider for this Series.
+    Use this option to select a custom Search Provider for this Series.   
 - **Custom Search String**    
     Use this option to provide a custom string which will be appended to the `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
 - **Do not use the Preferred Quality for this Show**    
@@ -128,13 +128,13 @@ The template is `Days Hours:Minutes`.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-##Auto-Download Monitor
+## Auto-Download Monitor
 **Available on DuckieTV 1.1.4 and newer**   
 You can keep an eye on the Auto-Download Service activities, by viewing the *Auto-Download Monitor* side panel.   
 The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
 ![](http://i.imgur.com/oNu2UpC.png)
 
-###Auto-Download Monitor messages
+### Auto-Download Monitor messages
 **Available on DuckieTV 1.1.4 and newer**   
 When you first open the monitor you may see a *No Activity* message.   
 - **No Activity, `<host>` offline**   
@@ -153,7 +153,7 @@ When you first open the monitor you may see a *No Activity* message.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-###Auto-Download Monitor details
+### Auto-Download Monitor details
 
 When the Auto-Download Service is processing episodes for downloading, it sends the monitor an update for every episode it is examining.    
 Below is a list of the **Status** text with a brief description:
@@ -175,7 +175,7 @@ Below is a list of the **Status** text with a brief description:
     You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
     ![](http://i.imgur.com/m80Q64Y.png)
 - **downloaded**    
-    This episode has already been downloaded.
+    This episode has already been downloaded.    
 - **filtered out IK**    
     The *Ignore Keywords* list is filtering out this episode's torrents.    
     You can set the *Ignore Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Ignore Keywords* section.    
@@ -184,7 +184,7 @@ Below is a list of the **Status** text with a brief description:
     ![](http://i.imgur.com/DvhDhtA.png)    
 - **filtered out RK**    
     The *Require Keywords* list is filtering out this episode's torrents.   
-    You can set the *Require Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Require Keywords* section.
+    You can set the *Require Keywords* list by vising the *Settings, Torrent Search Engines* side panel, and scrolling down to the *Require Keywords* section.    
     ![](http://i.imgur.com/ac0RCWs.png)   
     You can also set a custom Require (ALL) Keywords for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search String*.   
     ![](http://i.imgur.com/PhnSenp.png)    
@@ -211,7 +211,7 @@ Below is a list of the **Status** text with a brief description:
 - **seeders `x` < `y`**    
     This episode's most suitable torrent has currently less Seeders than the preferred limit that you have previously set.    
 - **watched**    
-    This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.
+    This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
 ***
