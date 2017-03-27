@@ -1,5 +1,7 @@
 ### Pre requisites:
-  - DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)
+  - DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)     
+
+**Note:** Chrome Browsers on Windows XP and Windows Vista are not supported.     
 
 ### Backup
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
