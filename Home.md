@@ -2,7 +2,7 @@
 
 Created by ![](https://avatars2.githubusercontent.com/u/111710?v=3&s=20) [SchizoDuckie](https://github.com/SchizoDuckie) the DuckieTV App takes care of TV-Show addicts by providing a personalized TV-Show calendar. DuckieTV makes sure the information is always up-to-date and gives you an integrated blocking-resistant torrent search to help you get to the right download as easy as possible.
 
-It's available on multiple platforms, being currently supported as a Chrome extension, as well as Stand-Alone binaries for Windows, Linux, OSX and Android.
+It's available on multiple platforms, being currently supported as a *Chrome extension*, as well as Stand-Alone binaries for *Windows* (Windows 7, 8.1, 10), *Linux* (Debian, Ubuntu 15.10 and newer), *Mac OSX* (10.7 and newer) and *Android* (Marshmallow, Nougat and newer).
 
 With the integrated DuckieTorrent client you can connect DuckieTV to your local Torrent Host and be updated on the download progress without switching applications.
 Deluge, Ktorrent, qBitTorrent, rTorrent, Tixati, Transmission, &micro;Torrent/BitTorrent and Vuze clients are supported.
