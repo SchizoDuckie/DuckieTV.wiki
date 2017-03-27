@@ -3,6 +3,8 @@
 **OR**    
   - DuckieTV **Nightly Chrome Browser New-Tab version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc)   
 
+**Note:** Chrome Browsers on Windows XP and Windows Vista are not supported.     
+
 **Footnote:**    
   - You will be able to distinguish the *DEV* nightlies from the *PROD* regular builds because the nightlies have the Duckie logo turned up side down.   
   - You can run a nightly browser action and the regular browser action side by side, but there can only be one active 'new tab' extension in chrome.    
