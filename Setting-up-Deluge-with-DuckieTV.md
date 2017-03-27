@@ -2,7 +2,10 @@ This is a step by step guide on how to set-up **Deluge** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
 ### Pre requisites:   
-Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)
+~~Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)~~    
+Deluge **1.3.x** *up to 1.3.13*. [Get version 1.3.13 at the official download site here](http://dev.deluge-torrent.org/wiki/Download) by clicking on the link for your platform and finding the 1.3.13 package.        
+
+**Note** Versions of Deluge 1.3.14 *or newer* are currently not supported until ticket [#880](https://github.com/SchizoDuckie/DuckieTV/issues/880) is resolved.    
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
