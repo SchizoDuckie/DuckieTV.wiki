@@ -1,9 +1,10 @@
-The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Browser Extension and as Stand-Alone binaries for Windows, Linux, OSX and Android, and you can also try the basic features on the online version. 
+The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Browser Extension and as Stand-Alone binaries for *Windows* (Windows 7, 8.1, 10), *Linux* (Debian, Ubuntu 15.10 and newer), *Mac OSX* (10.7 and newer) and *Android* (Marshmallow, Nougat and newer), and you can also try the basic features on the online version. 
 
 Install DuckieTV Standalone
 -------------------------------------------
 As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser required).     
-**Windows XP and Windows Vista are no longer supported**.
+
+**Note:** Windows XP and Windows Vista are no longer supported.    
 
 * [Get the latest release direct from GitHub here](https://github.com/SchizoDuckie/DuckieTV/releases/)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
