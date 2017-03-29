@@ -6,7 +6,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[Why is Auto-Download disabled?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#why-is-auto-download-disabled]]    
 [[How do I get started using Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-basic-setup]]    
 [[I don't run DuckieTV 24/7, can I still use Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-period]]    
-[[I have made changes to settings, why is the Auto-Download not using them?|https://github.com/SchizoDuckie/DuckieTV/wiki/i-have-made-changes-to-settings-why-is-the-auto-download-not-using-them]]    
+[[I have made changes to settings, why is the Auto-Download not using them?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#i-have-made-changes-to-settings-why-is-the-auto-download-not-using-them]]    
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
