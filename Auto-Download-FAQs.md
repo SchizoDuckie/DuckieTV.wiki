@@ -222,7 +222,7 @@ So you have made some changes to the torrent search parameters, and/or a series 
 Remember that the auto-download service runs once every 15 minutes.    
 Your changes will be picked up on the next scheduled run.     
 
-If you want the changes to be be used now, you can visit the *Settings, Auto-Download Torrents* side panel, and click on the **Disable Auto-Downloading Torrents** button to switch the service off, and then click on the **Enable Auto-Downloading Torrents** button to start the service back up.    
+If you do not want to wait, you can visit the *Settings, Auto-Download Torrents* side panel, and switch the service off by  clicking on the **Disable Auto-Downloading Torrents** button, and then click on the **Enable Auto-Downloading Torrents** button to start the service back up.    
 ![](http://i.imgur.com/bif407W.png)     
 ![](http://i.imgur.com/ibRMeZH.png)     
 
