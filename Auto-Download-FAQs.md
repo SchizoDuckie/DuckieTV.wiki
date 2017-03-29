@@ -6,6 +6,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[Why is Auto-Download disabled?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#why-is-auto-download-disabled]]    
 [[How do I get started using Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-basic-setup]]    
 [[I don't run DuckieTV 24/7, can I still use Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-period]]    
+[[I have made changes to settings, why is the Auto-Download not using them?|https://github.com/SchizoDuckie/DuckieTV/wiki/i-have-made-changes-to-settings-why-is-the-auto-download-not-using-them]]    
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
@@ -212,6 +213,18 @@ Below is a list of the **Status** text with a brief description:
     This episode's most suitable torrent has currently less Seeders than the preferred limit that you have previously set.    
 - **watched**    
     This episode has been previously marked as *Watched*. This implies it was previously *Downloaded*.    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
+***
+### I have made changes to settings, why is the Auto-Download not using them?
+So you have made some changes to the torrent search parameters, and/or a series custom settings, but the auto-download is not using them... why not?     
+
+Remember that the auto-download service runs once every 15 minutes.    
+Your changes will be picked up on the next scheduled run.     
+
+If you want the changes to be be used now, you can visit the *Settings, Auto-Download Torrents* side panel, and click on the **Disable Auto-Downloading Torrents** button to switch the service off, and then click on the **Enable Auto-Downloading Torrents** button to start the service back up.    
+![](http://i.imgur.com/bif407W.png)     
+![](http://i.imgur.com/ibRMeZH.png)     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
 ***
