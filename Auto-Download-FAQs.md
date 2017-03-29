@@ -135,6 +135,19 @@ You can keep an eye on the Auto-Download Service activities, by viewing the *Aut
 The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
 ![](http://i.imgur.com/oNu2UpC.png)
 
+The monitor has four panels of information, as shown below:     
+![](http://i.imgur.com/094pwzc.png)    
+- Panel 1    
+  The panel provides basic information about the status of the Auto Download service, when it is due for the next run, and any current torrent search settings that apply to this run.     
+- Panel 2    
+  This panel shows a list of all the episodes that the Auto Download has processed. Displayed is the search string used for an episode's torrent search.    
+  By clicking on the *Info* icon on the left of an entry ![](http://i.imgur.com/OGLbgx6.png), you can jump to that episode's details side panel    
+  By clicking on the *Download* icon on the right of an entry ![](http://i.imgur.com/Et8Q7XO.png), you can open a manual torrent search dialog. Useful if you want to fine tune your search parameters for that series' episode.    
+- Panel 3    
+  This panel show whether or not any custom series overrides for the episode search are active or not. By using your mouse to hover over each flag you are informed in a tooltip what the override is set to.     
+- Panel 4    
+   This panel shows the messages that the Auto Download service generated when searching for a torrent. A description of the messages is provided below.     
+
 ### Auto-Download Monitor messages
 **Available on DuckieTV 1.1.4 and newer**   
 When you first open the monitor you may see a *No Activity* message.   
