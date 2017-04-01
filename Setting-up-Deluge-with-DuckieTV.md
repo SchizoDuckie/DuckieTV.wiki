@@ -1,11 +1,17 @@
 This is a step by step guide on how to set-up **Deluge** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
+***    
+# ALERT    
+**The current Stable DuckieTV version 1.1.4 can connect only to Deluge up to and including version 1.3.13**    
+**if you want to connect DuckieTV with Deluge 1.3.14 or newer, you will need to upgrade to a DuckieTV Development version.**     
+**Information on installing a Development version of DuckieTV can be found at this wiki:** [How to install development versions of DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV) 
+***    
+
 ### Pre requisites:   
 Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)    
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
-
 
 Once you have installed and started **Deluge**, we need to 
 ### enable the Web UI plugin.    
