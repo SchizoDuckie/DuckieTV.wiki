@@ -77,7 +77,7 @@ You can find the Delay setting on the *Settings, Auto-Download Torrents* side pa
 ***
 ## Auto-Download advanced setup
 **Available on DuckieTV 1.1.4 and newer**    
-You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters,  *Preferred* and *Custom Series*.    
+You can control how the Auto-Download selects episode torrents by using the two sets of torrent search parameters, [[Preferred|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#preferred-torrent-search-parameters]] and [[Custom Series|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#custom-series-torrent-search-parameters]].    
 
 ### Preferred Torrent Search parameters
 This set of Torrent Search parameters provide *Default* criteria that the Auto-Download Service uses when searching for torrents for episodes. These defaults also apply to manual torrent searches, when using the Torrent Search Dialogues.    
