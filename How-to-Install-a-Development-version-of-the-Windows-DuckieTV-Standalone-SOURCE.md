@@ -54,5 +54,22 @@ If you would rather keep the Databases separate then you need to
 
 **(ii)** *DEV* does not Auto-Notify you that a new version is available as *PROD* can, so if you want to continue using the latest *DEV* version, you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#pre-requisites]].    
 
+***
+# ALERT
+Some systems are unable to load the scripts in standalone-background.js fast enough, leading to errors in the DuckieTV startup.    
+Symptoms include the calendar being empty of events.   
+Opening the background log (by right clicking the mouse and selecting the *inspect background page* menu, shows errors such as *Uncaught ReferenceError: CRUD is not defined*, and other assorted errors.     
+The circumvention is as follows:     
+- open the file standalone-background.js with a plain text editor and delete the content.
+- paste and copy the contents of the following files into the standalone-background file, in the following order, separating each file paste with a semicolon
+```javascript
+js/vendor/CRUD.js
+js/vendor/CRUD.SqliteAdapter.js
+js/CRUD.entities.js
+js/CRUD.background.bootstrap.js
+js/background.js
+```
+This will be resolved once https://github.com/nwjs/nw.js/issues/5769 is completed.
+***
 ### Problems?
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
