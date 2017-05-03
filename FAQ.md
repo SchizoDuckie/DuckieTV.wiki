@@ -207,9 +207,10 @@ Just install libappindicator1 package and it will start working again.
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
-The **Stable** releases of the *Standalone DuckieTV* app do not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
+The **Stable** releases of the *Standalone DuckieTV* app does not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
 So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
-All Chrome Browser Extension versions of DuckieTV include access the the DT panels, since this is provided by the Chrome Browser itself.    
+
+All Chrome Browser Extension versions of DuckieTV include access to the DT panels, since this is provided by the Chrome Browser itself.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
