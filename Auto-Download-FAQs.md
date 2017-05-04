@@ -10,6 +10,7 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
 [[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
+[[What about episodes older than 21 days?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#what-about-episodes-older-than-21-days]]    
 ***
 ## What is Auto-Download?
 The Auto-Download service automatically downloads TV series' episodes.    
@@ -241,6 +242,31 @@ Your changes will be picked up on the next scheduled run.
 If you do not want to wait, you can visit the *Settings, Auto-Download Torrents* side panel, and switch the service off by  clicking on the **Disable Auto-Downloading Torrents** button, and then click on the **Enable Auto-Downloading Torrents** button to start the service back up.    
 ![](http://i.imgur.com/bif407W.png)     
 ![](http://i.imgur.com/ibRMeZH.png)     
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
+### What about episodes older than 21 days?
+Generally, the auto-download works best for episodes that are just released and/or popular.    
+The further back in time the release date, the greater the chances are that the episodes you are looking for will have fewer torrents still active, with fewer seeds and slower download speeds.     
+
+If you are looking to download a seasons worth of episodes, then you have two methods you can use:    
+1. look for torrents that contain the complete season (preferred option)
+    - Visit the season you are interested by navigating to the series' season side panel and selecting the relevant season. 
+    ![](http://i.imgur.com/DPEIYNC.png)    
+    - Scroll down to the bottom of the episode list, and click on the *Search for a season* button. This will open a torrent search dialogue where you can select an appropriate torrent    
+    ![](http://i.imgur.com/orvfYpx.png)    
+    ![](http://i.imgur.com/T1p4XBf.png)    
+    Note that if you download a complete season, you will need to manually set the relevant episodes as downloaded, since DuckieTV cannot track the individual episodes' download progress. Use the *Mark All Downloaded* button for this.
+    ![](http://i.imgur.com/tj5MBOy.png)    
+2. look for individual torrents for each episode in a season (if the complete season torrents are not available)
+    - Visit the season you are interested by navigating to the series' season side panel and selecting the relevant season. 
+    ![](http://i.imgur.com/DPEIYNC.png)    
+    - Scroll down to the bottom of the episode list, and click on the *Auto Download All* button. This will submit a request to the auto-download service to look for each individual episodes for torrents.     
+    ![](http://i.imgur.com/TuDX4VG.png)    
+    Note that the search criteria defaults for auto-downloading apply, both the general and series custom search settings.    
+    - Use the Auto Download Monitor to view the results. For any episodes that are not found, select the *Search for torrent* button, and conduct a manual search for that episodes torrent by tweaking the torrent search dialogue parameters.
+    ![](http://i.imgur.com/g209z4U.png)    
+    Note that auto-downloads submitted in this way only run once. When the Auto Download service schedules it's next run, the episodes you submitted via method 2 will not be displayed. 
+
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
 ***
