@@ -43,7 +43,7 @@ To get started using the Auto-Download Service on DuckieTV you should review and
 ### Auto-Download Search provider
 The preferred *Search Provider* that the Auto-Download Service will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
 ![](http://i.imgur.com/MNffxA9.png)
-**Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers like *Nyaa* and some of the other *private* search providers (on DuckieTV 1.1.4 and newer) that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that DuckieTV can mark the relevant episode as downloaded once the torrent download is complete. The unique hash key of .torrents is embedded within the .torrent file which DuckieTV cannot examine.   
+**Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that DuckieTV can mark the relevant episode as downloaded once the torrent download is complete. The unique hash key of .torrents is embedded within the .torrent file which DuckieTV cannot examine.   
 
 ### Min. Seeders Required
 Use this setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well-seeded torrents generally download faster.    
