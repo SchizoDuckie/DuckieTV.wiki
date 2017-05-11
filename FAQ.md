@@ -9,6 +9,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   
 [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-raise-a-bug-report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
+[[How do I stop the Auto-Download from downloading fakes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-stop-the-auto-download-from-downloading-fakes]]   
 [[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
 [[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-transmission-seedbox]]   
@@ -62,6 +63,18 @@ For Torrent Clients that support this (currently Deluge, qBittorrent 3.3.1 (and 
    To remove a previously saved Download Path just clear the box and save.
 ![](http://i.imgur.com/ZVNWFm3.png)
 
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## How do I stop the Auto-Download from downloading fakes?
+Unfortunately DuckieTV cannot examine the content of the torrents to determine what files are within.   
+The only parameters that are fetched by the search engines are the torrent name, seeders and leeches count, file size, and the magnet/torrent and details links. These are the details that are available on most torrent sites from the general search-results page.    
+
+If you are using the auto download to fetch torrents, then there are several ways you can try to minimise the chances of downloading a fake.    
+- Bump your *seeders* threshold higher. Fakes don't usually have a high seeders count.
+- add an hour or more to the *delay time*, so you give the moderators time to remove the fakes.
+- add *include keywords* for the release groups that are reliable, they tag their group to their torrent names.
+- add *ignore keywords* for torrent names whose tags almost always provide fakes.
+- use a *search engine* that posts verified torrents only, such as RARBG for instance.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
