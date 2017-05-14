@@ -19,3 +19,14 @@ You can check what DuckieTV knows about a show by going to that show's detail pa
 In order for the show to be correctly placed in the calendar (adjusted to your local date/time) the show needs to have to correct **Country** loaded for the **Network** that is broadcasting the original show.    
 For example, *The Block* is broadcast by *Nine Network* in *Australia*. So you need to add or edit *The Block* on TMDB so that the **Country** is *Australia*.    
 This in turn allows Trakt.TV to set the *timezone* so that DuckieTV can display the episode date/time correctly for your locale.
+
+What about episode SxxExx mismatching?
+--------------------------------------
+As you may know, for some series, the episode broadcast naming scheme is not the one that the torrent scene use for the most seeded episode torrent names. For example, the broadcast of *American Pickers* episode *S2017E01* has the most popular 
+ torrents under the name *American Pickers S16E14*.     
+DuckieTV uses an Entity Cross Reference site called [theXem.de](http://thexem.de/xem/shows) to resolve these differences. If you find that an episodes is incorrectly referenced, consider joining #xem on irc.freenode.net and see if you can talk to someone about getting that series' table updated.     
+DuckieTV fetches updates daily to keep the cross references up to date.
+
+How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?
+-----------------------------------------------------------------------------------------------
+See https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes
