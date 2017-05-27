@@ -115,7 +115,7 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-develop
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to use Jackett with DuckieTV?
-Answered at https://https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV    
+Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
