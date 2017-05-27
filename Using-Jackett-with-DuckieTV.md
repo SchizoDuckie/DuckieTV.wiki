@@ -28,19 +28,15 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
 - access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
   ![](http://i.imgur.com/XH6asnb.png)
 - (1) access the *Jackett Dashboard* on your Chrome Browser and copy the **API key** to your clipboard    
-  ![](http://i.imgur.com/izRUNDp.png)
 - (2) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
-  ![](http://i.imgur.com/QjUt4NS.png)
 - (3) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
-  ![](http://i.imgur.com/izRUNDp.png)
 - (4) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
-  ![](http://i.imgur.com/QjUt4NS.png)
 - (5) Enter a name for your Jackett search engine for use by DuckieTV in the **Search Engine Name** box    
-  ![](http://i.imgur.com/QjUt4NS.png)
   note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, use the same name.   
 - By default DuckieTV will use the *Jackett Admin API* for its searches. But you may choose to use the *Torznab API* if you need to, by clicking on the **Use the Torznab API** check-box.
 - (6) press the **Save New Engine** button to store your changes.
-![](http://i.imgur.com/QjUt4NS.png)
+  ![](http://i.imgur.com/izRUNDp.png)
+  ![](http://i.imgur.com/QjUt4NS.png)
 ***
 ### Testing a DuckieTV Jackett Engine connection with the Jackett service
 Click on the **Test** button to check your *Jackett SE* is defined correctly.
