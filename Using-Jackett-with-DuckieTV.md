@@ -1,8 +1,6 @@
-![](http://i.imgur.com/0tvePNZ.png)
-
 # Using Jackett with DuckieTV
 
-You can use Jackett to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
+You can use the Jackett proxy to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
 
 ***
 ### Pre requisites:   
@@ -11,51 +9,67 @@ Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official downloa
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 ***
-### Install Jackett
+### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
 - Windows https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows
 - Linux https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux
 - osX https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx
 - Android *sorry, not currently supported*
 ***
-### Configure Jackett
-From your Chrome Browser access the Jackett WEBUI at http://127.0.0.1:9117/Admin/Dashboard, and add which ever indexers you plan to connect to DuckieTV.    
+### Configure your Jackett Indexers
+From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/Admin/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
 An example for adding ThePirateBay is below:     
-![](http://i.imgur.com/yPJDh1Q.png)
+![](http://i.imgur.com/4cHjUiH.png)
 ![](http://i.imgur.com/osp1Lsj.png)
 ![](http://i.imgur.com/1FIrSOv.png)
 ***
-### Adding DuckieTV Search Engines from Jackett
-Below is an example of adding *ThePirateBay* from Jackett to DuckieTV     
-- access the DuckieTV *Settings,Jackett Search Engines* panel
-- click on the *Add new* button to open a Jackett dialogue
-- access the Jackett Dashboard on your Chrome Browser and copy the API key to your clipboard
-- and paste it in the ApiKey box of the DuckieTV Jackett Dialogue
-- from the Jackett Dashboard click on the copy Torznab feed button for ThePirateBay
-- and paste it in the torznab box of the DuckieTV Jackett Dialogue
-- Enter a name for your Jackett search engine for use by DuckieTV
-    note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, use the same name. 
-- By default DuckieTV will use the Jackett Admin API for its searches. But you may choose to use the Torznab API if you need to, by clicking on the UseTorznab check-box.
-- press the Save button to store your changes.
+### Adding DuckieTV Search Engines from the Jackett Dashboard
+Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use by DuckieTV     
+- access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
+  ![](http://i.imgur.com/XH6asnb.png)
+- (1) access the *Jackett Dashboard* on your Chrome Browser and copy the **API key** to your clipboard    
+  ![](http://i.imgur.com/izRUNDp.png)
+- (2) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
+  ![](http://i.imgur.com/QjUt4NS.png)
+- (3) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
+  ![](http://i.imgur.com/izRUNDp.png)
+- (4) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
+  ![](http://i.imgur.com/QjUt4NS.png)
+- (5) Enter a name for your Jackett search engine for use by DuckieTV in the **Search Engine Name** box    
+  ![](http://i.imgur.com/QjUt4NS.png)
+  note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, use the same name.   
+- By default DuckieTV will use the *Jackett Admin API* for its searches. But you may choose to use the *Torznab API* if you need to, by clicking on the **Use the Torznab API** check-box.
+- (6) press the **Save New Engine** button to store your changes.
+![](http://i.imgur.com/QjUt4NS.png)
 ***
-### Testing a DuckieTV Jackett Engines
-Click on the Test button to check your Jackett SE is defined correctly.
-- If the icon shows this, then the test was successfull.
-- If the icon shows this, then there has been a problem.
-   - Use the Jackett Dashboard to test that SE. If it fails then the problem is not with DuckieTV.
-   - If the Jackett Daskboard test is successfull, edit your DuckieTV Jackett entry using the Edit button and correct your details in the Jackett Dialogue and Save.
-![]()
+### Testing a DuckieTV Jackett Engine connection with the Jackett service
+Click on the **Test** button to check your *Jackett SE* is defined correctly.
+![](http://i.imgur.com/73HejGS.png)
+- If the icon shows ![](http://i.imgur.com/Y28INnP.png), then the test was successful.
+- If the icon shows something similar to ![](http://i.imgur.com/RX53Hg6.png), then there has been a problem.
+   - Use the *Jackett Dashboard* to test that SE. If it fails then the problem is not with DuckieTV.
+    ![](http://i.imgur.com/oRcosR7.png)
+   - If the *Jackett Daskboard* test is successful, edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
+![](http://i.imgur.com/uwUfFEa.png)
+![](http://i.imgur.com/H9hMXnM.png)
+    ##### problems?
+    - Check your Jackett service is up and running by accessing the Jackett Dashboard    
+    - If the Jackett Dashboard *TEST* fails, consider raising a problem with the Jackett team    
+    - You could try using the Torznab API instead of the *Admin* API on the DuckieTV Jackett dialogue     
+    - Check your firewall and Security settings    
 ***
 ### Enabling a DuckieTV Jackett Engine   
-Click on the Enable button to make DuckieTV use this Jackett Serch Engine. If there is a default Search Engine with the same name, this default SE will be replaced by your Jackett SE.
-![]()
+Click on the **Enable** button to make DuckieTV use this Jackett Search Engine.    
+If there is a default Search Engine with the same name, this default SE will be replaced by your Jackett SE.    
+![](http://i.imgur.com/UoA49j6.png)
 ***
 ### Disabling a DuckieTVB Jackett Engine
-Click on the Disable button to prevent DuckieTV using this Jackett Search Engine. If the default Search Engine of the same name exists, this will be automatically Enabled.
-![]()
+Click on the **Disable** button to prevent DuckieTV using this Jackett Search Engine.   
+If the default Search Engine of the same name exists, this will be automatically Enabled.    
+![](http://i.imgur.com/khKUKTT.png)
 ***
 ### Removing a DuckieTV Jackett Engine
-Click on the Delete button to remove your Jackett Search Engine from DuckieTV.
-![]()
+Click on the **Delete** button to remove your Jackett Search Engine from DuckieTV.
+![](http://i.imgur.com/aki3vaY.png)
 ***
 - If there are any errors with the answers to these FAQs, or you want a new question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
