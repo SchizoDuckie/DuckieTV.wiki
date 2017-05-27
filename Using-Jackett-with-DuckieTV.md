@@ -49,14 +49,15 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
 - If the icon shows something similar to ![](http://i.imgur.com/RX53Hg6.png), then there has been a problem.
    - Use the *Jackett Dashboard* to test that SE. If it fails then the problem is not with DuckieTV.
     ![](http://i.imgur.com/oRcosR7.png)
-   - If the *Jackett Daskboard* test is successful, edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
+   - If the *Jackett Daskboard* test is successful while the DuckieTV test was not, then edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
 ![](http://i.imgur.com/uwUfFEa.png)
 ![](http://i.imgur.com/H9hMXnM.png)
     ##### problems?
     - Check your Jackett service is up and running by accessing the Jackett Dashboard    
+    - Check your firewall and Security settings    
     - If the Jackett Dashboard *TEST* fails, consider raising a problem with the Jackett team    
     - You could try using the Torznab API instead of the *Admin* API on the DuckieTV Jackett dialogue     
-    - Check your firewall and Security settings    
+    - consider raising a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submitting a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
 ***
 ### Enabling a DuckieTV Jackett Engine   
 Click on the **Enable** button to make DuckieTV use this Jackett Search Engine.    
