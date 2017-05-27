@@ -14,6 +14,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
 [[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-transmission-seedbox]]   
 [[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
+[[How to use Jackett with DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-use-jackett-with-duckietv]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
@@ -110,6 +111,11 @@ Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-
 ***
 ## How to install development versions of DuckieTV?
 Answered at https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## How to use Jackett with DuckieTV?
+Answered at https://https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
