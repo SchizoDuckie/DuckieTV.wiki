@@ -216,7 +216,7 @@ Below is a list of the **Status** text with a brief description:
     The Auto-Download Service has found a suitable torrent for this episode and submitted it to your connected torrent host.    
 - **nothing found**    
     The auto-Download Service was unable to find a suitable torrent for this episode using the default Search provider.    
-    If a manual search using other Search engines yields torrents, then you can make the Auto Download Service use one of the other Search Providers by setting the *Search Provider for this Show* setting on the Series Custom Settings Dialogue. See the https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#custom-series-torrent-search-parameters for details.       
+    If a manual search using other Search engines yields torrents, then you can make the Auto Download Service use one of the other Search Providers by setting the *Search Provider for this Show* setting on the Series Custom Settings Dialogue. See the [[Custom Series Torrent Search parameters|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#custom-series-torrent-search-parameters]] for details.       
 - **onair + `delay (Days, hours:minutes)`**    
     The Auto-Download is currently waiting for the delay that you have set to expire before looking for torrents for this episode.    
     You can find the Delay setting on the *Settings, Auto-Download Torrents* side panel, in the *Auto-Download Delay* section.    
