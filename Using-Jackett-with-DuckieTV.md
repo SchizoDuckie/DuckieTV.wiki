@@ -35,13 +35,14 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
 - (3) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
 - (4) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
 - (5) Enter a name for your Jackett search engine for use by DuckieTV in the **Search Engine Name** box    
-  Note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, use the same name, which is case sensitive. To view that Case Sensitive names of the default Search Engines, use the **Show Default Engines** button, which will display them at the bottom of the Jackett list.   
-  ![](http://i.imgur.com/u7q76ue.png)
-  ![](http://i.imgur.com/e4Xkc0L.png)
 - By default DuckieTV will use the *Jackett Admin API* for its searches. But you may choose to use the *Torznab API* if you need to, by clicking on the **Use the Torznab API** check-box.
 - (6) press the **Save New Engine** button to store your changes.
   ![](http://i.imgur.com/izRUNDp.png)
   ![](http://i.imgur.com/QjUt4NS.png)
+- Note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, then use the same name, which is case sensitive.    
+  To view the case sensitive names of the default Search Engines, use the **Show Default Engines** button, which will display them at the bottom of the Jackett list.   
+  ![](http://i.imgur.com/u7q76ue.png)
+  ![](http://i.imgur.com/e4Xkc0L.png)
 ***
 ### Testing a DuckieTV Jackett Engine connection with the Jackett service
 Click on the **Test** button to check your *Jackett SE* is defined correctly.
