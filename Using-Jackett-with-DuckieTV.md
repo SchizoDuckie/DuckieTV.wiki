@@ -30,15 +30,15 @@ An example for adding ThePirateBay is below:
 Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use by DuckieTV     
 - access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
   ![](http://i.imgur.com/XH6asnb.png)
-- (1) access the *Jackett Dashboard* on your Chrome Browser and copy the **API key** to your clipboard    
-- (2) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
-- (3) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
-- (4) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
-- (5) Enter a name for your Jackett search engine for use by DuckieTV in the **Search Engine Name** box    
-- By default DuckieTV will use the *Jackett Admin API* for its searches. But you may choose to use the *Torznab API* if you need to, by clicking on the **Use the Torznab API** check-box.
-- (6) press the **Save New Engine** button to store your changes.
-  ![](http://i.imgur.com/izRUNDp.png)
-  ![](http://i.imgur.com/QjUt4NS.png)
+- (1) Enter a name for your Jackett search engine for use by DuckieTV in the **Search Engine Name** box    
+- (2) access the *Jackett Dashboard* on your Chrome Browser and copy the **API key** to your clipboard    
+- (3) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
+- (4) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
+- (5) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
+- (6) By default DuckieTV will use the *Jackett Admin API* for its searches. But you may choose to use the *Torznab API* if you need to, by clicking on the **Use the Torznab API** check-box.
+- (7) press the **Save New Engine** button to store your changes.
+  ![](http://i.imgur.com/2JLfPi5.png)
+  ![](http://i.imgur.com/34hpx2x.png)
 - Note: If you want to replace any of the default Search Engines on DuckieTV with ones from Jackett, then use the same name, which is case sensitive.    
   To view the case sensitive names of the default Search Engines, use the **Show Default Engines** button, which will display them at the bottom of the Jackett list.   
   ![](http://i.imgur.com/u7q76ue.png)
