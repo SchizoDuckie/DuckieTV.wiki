@@ -75,4 +75,4 @@ If the default Search Engine of the same name exists, this will be automatically
 Click on the **Delete** button to remove your Jackett Search Engine from DuckieTV.
 ![](http://i.imgur.com/aki3vaY.png)
 ***
-- If there are any errors with the answers to these FAQs, or you want a new question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+- If there are any errors with this presentation, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
