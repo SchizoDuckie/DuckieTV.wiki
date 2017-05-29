@@ -1,5 +1,3 @@
-# Using Jackett with DuckieTV
-
 You can use the Jackett proxy to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
 
 ***
