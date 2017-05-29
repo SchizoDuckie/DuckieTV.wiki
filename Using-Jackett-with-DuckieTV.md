@@ -51,7 +51,7 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
 - If the icon shows something similar to ![](http://i.imgur.com/RX53Hg6.png), then there has been a problem.
    - Use the *Jackett Dashboard* to test that SE. If it fails then the problem is not with DuckieTV.
     ![](http://i.imgur.com/oRcosR7.png)
-   - If the *Jackett Daskboard* test is successful while the DuckieTV test was not, then edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
+   - If the *Jackett Dashboard* test is successful while the DuckieTV test was not, then edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
 ![](http://i.imgur.com/uwUfFEa.png)
 ![](http://i.imgur.com/H9hMXnM.png)
     ##### problems?
