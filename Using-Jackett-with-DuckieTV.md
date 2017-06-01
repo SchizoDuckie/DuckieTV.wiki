@@ -63,10 +63,10 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
 ***
 ### Enabling a DuckieTV Jackett Engine   
 Click on the **Enable** button to make DuckieTV use this Jackett Search Engine.    
-If there is a default Search Engine with the same name, this default SE will be replaced by your Jackett SE.    
+If there is a default Search Engine with the same name, then that default SE will be replaced by your Jackett SE.    
 ![](http://i.imgur.com/UoA49j6.png)
 ***
-### Disabling a DuckieTVB Jackett Engine
+### Disabling a DuckieTV Jackett Engine
 Click on the **Disable** button to prevent DuckieTV using this Jackett Search Engine.   
 If the default Search Engine of the same name exists, this will be automatically Enabled.    
 ![](http://i.imgur.com/khKUKTT.png)
