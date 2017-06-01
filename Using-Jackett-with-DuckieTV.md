@@ -1,5 +1,5 @@
 You can use the Jackett proxy to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
-
+For a list of supported trackers visit [supported trackers](https://github.com/Jackett/Jackett/blob/master/README.md#supported-public-trackers)
 ***
 ### Pre requisites:   
 Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)    
@@ -14,10 +14,10 @@ DuckieTV Nightly **31-05-2017 01:55:49** *or newer*. [Get the latest version at 
 ***
 ### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
-- Windows https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows
-- Linux https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux
-- osX https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx
-- Android *sorry, not currently supported*
+- **Windows** Visit [installation on windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
+- **Linux** Visit [installation on linux](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux)
+- **osX** Visit [installation on osx](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx)
+- **Android** *sorry, not currently supported*
 ***
 ### Configure your Jackett Indexers
 From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/Admin/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
