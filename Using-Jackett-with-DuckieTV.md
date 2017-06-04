@@ -1,6 +1,18 @@
 You can use the Jackett proxy to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
 For a list of supported trackers visit [supported trackers](https://github.com/Jackett/Jackett/blob/master/README.md#supported-public-trackers)
 ***
+# Index    
+
+[[Pre requisites:|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#pre-requisites]]   
+[[Install the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#install-the-jackett-service]]   
+[[Configure your Jackett Indexers|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#configure-your-jackett-indexers]]   
+[[Adding DuckieTV Search Engines from the Jackett Dashboard|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#adding-duckietv-search-engines-from-the-jackett-dashboard]]   
+[[Testing a DuckieTV Jackett Engine connection with the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#testing-a-duckietv-jackett-engine-connection-with-the-jackett-service]]   
+[[Enabling a DuckieTV Jackett Engine|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#enabling-a-duckietv-jackett-engine]]   
+[[Disabling a DuckieTV Jackett Engine|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#disabling-a-duckietv-jackett-engine]]   
+[[Removing a DuckieTV Jackett Engine|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#removing-a-duckietv-jackett-engine]]   
+[[Jackett Tips and Tricks|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#jackett-tips-and-tricks]]   
+***
 ### Pre requisites:   
 Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)    
 
@@ -10,7 +22,7 @@ DuckieTV **1.1.5** is not out yet, so until then, if you want to try out Jackett
 
 DuckieTV Nightly **31-05-2017 01:55:49** *or newer*. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
-
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
@@ -18,6 +30,8 @@ Follow the installation notes at the official Jackett GitHub:
 - **Linux** Visit [installation on linux](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux)
 - **osX** Visit [installation on osx](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx)
 - **Android** *sorry, not currently supported*
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Configure your Jackett Indexers
 From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/Admin/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
@@ -25,6 +39,8 @@ An example for adding ThePirateBay is below:
 ![](http://i.imgur.com/EyXmynP.png)
 ![](http://i.imgur.com/osp1Lsj.png)
 ![](http://i.imgur.com/1FIrSOv.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Adding DuckieTV Search Engines from the Jackett Dashboard
 Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use by DuckieTV     
@@ -43,6 +59,8 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
   To view the case sensitive names of the default Search Engines, use the **Show Default Engines** button, which will display them at the bottom of the Jackett list.   
   ![](http://i.imgur.com/u7q76ue.png)
   ![](http://i.imgur.com/e4Xkc0L.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Testing a DuckieTV Jackett Engine connection with the Jackett service
 Click on the **Test** button to check your *Jackett SE* is defined correctly.
@@ -59,21 +77,29 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
     - Check your firewall and Security settings    
     - If the Jackett Dashboard *TEST* fails, consider raising a problem with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new)     
     - You could try using the Torznab API instead of the *Admin* API on the DuckieTV Jackett dialogue     
-    - consider raising a DuckieTV ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submitting a post on the DuckieTV **Sub-Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+    - consider raising a DuckieTV ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submitting a post on the DuckieTV **Sub-Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)   
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Enabling a DuckieTV Jackett Engine   
 Click on the **Enable** button to make DuckieTV use this Jackett Search Engine.    
 If there is a default Search Engine matching the same case sensitive name, then that default SE will be replaced by your Jackett SE.    
 ![](http://i.imgur.com/UoA49j6.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Disabling a DuckieTV Jackett Engine
 Click on the **Disable** button to prevent DuckieTV using this Jackett Search Engine.   
 If the default Search Engine of the same name exists, this will be automatically Enabled.    
 ![](http://i.imgur.com/khKUKTT.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Removing a DuckieTV Jackett Engine
 Click on the **Delete** button to remove your Jackett Search Engine from DuckieTV.
 ![](http://i.imgur.com/aki3vaY.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Jackett Tips and Tricks
 Jackett has an **aggregate search** feature. It allows a user to do a general search using **all** the *Indexers* that the user has defined on their *Jackett Dashboard*.    
@@ -98,5 +124,7 @@ Here is an example of how to create an *aggregate* DuckieTV SE:
 - (9) and set it as the default search engine using the DuckieTV *Settings, Torrent Search Engines* panel.
   ![](http://i.imgur.com/q9uD6DN.png)
 - (10) That's it. Enjoy!
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 - If there are any errors with this presentation, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
