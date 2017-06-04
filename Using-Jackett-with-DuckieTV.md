@@ -75,4 +75,28 @@ If the default Search Engine of the same name exists, this will be automatically
 Click on the **Delete** button to remove your Jackett Search Engine from DuckieTV.
 ![](http://i.imgur.com/aki3vaY.png)
 ***
+### Jackett Tips and Tricks
+Jackett has an **aggregate search** feature. It allows a user to do a general search using **all** the *Indexers* that the user has defined on their *Jackett Dashboard*.    
+You can create a DuckieTV Search Engine that makes use of this feature. And once you have made it the *Default Search Engine*, you can use it with the *Auto-Download* as well.     
+**However** note that a majority of the Jackett *Indexers* currently only return **.torrent** files, which the DuckieTV Auto-Download will ignore. But as Jackett matures, I am sure that the *Indexers* will have their profiles amended to provide **magnets**.     
+Here is an example of how to create an *aggregate* DuckieTV SE:     
+- access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
+  ![](http://i.imgur.com/XH6asnb.png)
+- (1) Enter a name for your Jackett *aggregate* search engine for use by DuckieTV in the **Search Engine Name** box.    
+    For example `AllJackett`    
+- (2) access the *Jackett Dashboard* on your Chrome Browser and copy the **API key** to your clipboard    
+- (3) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
+- (4) from the *Jackett Dashboard* click on the **copy Torznab feed** button from **any one** of your active Jackett *Indexers*    
+- (5) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
+- (6) Edit the Torznab entry, replacing the *Indexer* name at the end with **all**.    
+    For example `http://127.0.0.1:9117/torznab/all`
+- (7) press the **Save New Engine** button to store your change.
+  ![](http://i.imgur.com/Y241bBV.png)
+  ![](http://i.imgur.com/34hpx2x.png)
+- (8) *Enable* your new SE by clicking on the *Enable* button     
+  ![](http://i.imgur.com/Dol38YW.png)
+- (9) and set it as the default search engine using the DuckieTV *Settings, Torrent Search Engines* panel.
+  ![](http://i.imgur.com/q9uD6DN.png)
+- (10) That's it. Enjoy!
+***
 - If there are any errors with this presentation, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
