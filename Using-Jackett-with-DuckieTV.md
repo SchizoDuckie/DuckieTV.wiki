@@ -22,7 +22,7 @@ Follow the installation notes at the official Jackett GitHub:
 ### Configure your Jackett Indexers
 From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/Admin/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
 An example for adding ThePirateBay is below:     
-![](http://i.imgur.com/4cHjUiH.png)
+![](http://i.imgur.com/EyXmynP.png)
 ![](http://i.imgur.com/osp1Lsj.png)
 ![](http://i.imgur.com/1FIrSOv.png)
 ***
