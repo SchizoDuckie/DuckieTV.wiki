@@ -1,10 +1,10 @@
 This is a step by step guide on how to set up **DuckieTV** to connect with the **API** of **&micro;Torrent**.
 
-**Note:** DuckieTV can only connect with the API of the **Windows** version of &micro;Torrent. Tests performed on other platform's &micro;Torrent (OSX, Linux, Android) have been unsuccessful so far. Sorry.
+**Note:** DuckieTV can only connect with the API of the ![](http://i.imgur.com/G5EOTeN.png)**Windows** version of &micro;Torrent. Tests performed on other platform's &micro;Torrent (![](http://i.imgur.com/mntPFcL.png)OSX, ![](http://i.imgur.com/Tm3GZN1.png)Linux, ![](http://i.imgur.com/5UwmRVR.png)Android) have been unsuccessful so far. Sorry.
 
 **Note 2:** The API only works if &micro;Torrent is running on the same computer as DuckieTV. 
 
-But don't despair. If you are using OSX, Linux, Android, or have &micro;Torrent running on another computer, then you can still connect your DuckieTV with &micro;Torrent by using the WEB UI. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
+But don't despair. If you are using ![](http://i.imgur.com/mntPFcL.png)OSX, ![](http://i.imgur.com/Tm3GZN1.png)Linux, ![](http://i.imgur.com/5UwmRVR.png)Android, or have &micro;Torrent running on another computer, then you can still connect your DuckieTV with &micro;Torrent by using the WEB UI. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
  
 This guide is based on my **Windows 7** platform, but it should hold true across the other Windows platforms (more or less).
 
