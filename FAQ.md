@@ -153,7 +153,7 @@ In the paths below, `<profile>` can be one of the following:
 - Profile 1 (or Profile 2, etc)
 - <username> (the current OS login name)
 
-#### Android
+#### ![](http://i.imgur.com/5UwmRVR.png)Android
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `to be confirmed (tbc)`    
@@ -169,7 +169,7 @@ In the paths below, `<profile>` can be one of the following:
   - Chrome Browser Extension *NewTab*    
     `The Android Chrome Browser does not support extensions`     
 
-#### Linux
+#### ![](http://i.imgur.com/Tm3GZN1.png)Linux
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -185,7 +185,7 @@ In the paths below, `<profile>` can be one of the following:
   - Chrome Browser Extension *NewTab*    
     `~/.config/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
-#### OSX
+#### ![](http://i.imgur.com/mntPFcL.png)OSX
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -201,7 +201,7 @@ In the paths below, `<profile>` can be one of the following:
   - Chrome Browser Extension *NewTab*    
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
-#### Windows
+#### ![](http://i.imgur.com/G5EOTeN.png)Windows
 - Stable    
   - Standalone (nwjs 0.13.x and newer)   
     `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
