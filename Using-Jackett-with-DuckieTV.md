@@ -26,10 +26,10 @@ DuckieTV Nightly **31-05-2017 01:55:49** *or newer*. [Get the latest version at 
 ***
 ### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
-- **Windows** Visit [installation on windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
-- **Linux** Visit [installation on linux](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux)
-- **osX** Visit [installation on osx](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx)
-- **Android** *sorry, not currently supported*
+- ![](http://i.imgur.com/G5EOTeN.png)**Windows** Visit [installation on windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
+- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on linux](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux)
+- ![](http://i.imgur.com/mntPFcL.png)**osX** Visit [installation on osx](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-osx)
+- ![](http://i.imgur.com/5UwmRVR.png)**Android** *sorry, not currently supported*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
