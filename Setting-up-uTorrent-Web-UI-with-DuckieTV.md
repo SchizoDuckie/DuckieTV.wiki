@@ -57,7 +57,8 @@ Start up **DuckieTV** and
 
 - you are connected!    
 ![](http://i.imgur.com/O6HAJ1d.png)
-If all went well, you should see a green dot next to the **&micro;Torrent Web UI Icon** on the left hand side.
+If all went well, you should see a green dot next to the **&micro;Torrent Web UI Icon** on the left hand side and a **Status: Connected to &micro;Torrent WebUI API** on the right hand side.    
+Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV &micro;Torrent Web UI Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you previously changed) again.
