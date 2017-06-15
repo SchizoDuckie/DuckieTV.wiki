@@ -52,7 +52,8 @@ Start up **DuckieTV** and
 
 - you are connected!    
 ![](http://i.imgur.com/1sLuqsD.png)
-If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side.    
+If all went well, you should see a green dot next to the **Ktorrent Icon** on the left hand side and a **Status: Connected to Ktorrent API** on the right hand side.    
+Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV Ktorrent Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (as well as any other field you may have changed previously) again.
