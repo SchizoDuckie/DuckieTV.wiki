@@ -29,7 +29,8 @@ Once you have installed, configured and started **rTorrent**, we need to start u
 - You are connected!    
 ![](http://i.imgur.com/pzZj7DT.png)
 
-If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side.
+If all went well, you should see a green dot next to the **DuckieTV rTorrent Icon** on the left hand side and a **Status: Connected to rTorrent API** on the right hand side.    
+Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
 
 ### Problems?
 - When you press the *Test and Save* button, and the test **fails**, DuckieTV does **not save** any of the *fields* you changed, so when you try again, you will need to enter and correct all the *fields* again. 
