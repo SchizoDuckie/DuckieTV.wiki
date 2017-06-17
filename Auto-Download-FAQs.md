@@ -188,6 +188,7 @@ Below is a list of the **Status** text with a brief description:
     You may need to change the preferred Search Provider if you want the Auto-Download Service to manage this series' downloads.    
     You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
     ![](http://i.imgur.com/m80Q64Y.png)
+    If you are using a Jackett Search engine this is not returning a magnet, then consider raising a ticket with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new) and ask if it is possible for them to add the magnet to their definition profile for that Indexer.
 - **downloaded**    
     This episode has already been downloaded.    
 - **filtered out IK**    
