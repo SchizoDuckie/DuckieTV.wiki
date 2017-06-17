@@ -187,8 +187,9 @@ Below is a list of the **Status** text with a brief description:
     This means that the Preferred Search Provider does not have any **Magnet** torrents for this episode.   
     You may need to change the preferred Search Provider if you want the Auto-Download Service to manage this series' downloads.    
     You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
-    ![](http://i.imgur.com/m80Q64Y.png)
-    If you are using a Jackett Search engine this is not returning a magnet, then consider raising a ticket with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new) and ask if it is possible for them to add the magnet to their definition profile for that Indexer.
+    ![](http://i.imgur.com/m80Q64Y.png)    
+
+    If you are using a Jackett Search engine that is currently not returning a magnet, then first check with the site directly to see if magnets are presented in a general search page, and if this is the case, then consider raising a ticket with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new) and ask if it is possible for them to add the magnet to their definition profile for that Indexer.
 - **downloaded**    
     This episode has already been downloaded.    
 - **filtered out IK**    
