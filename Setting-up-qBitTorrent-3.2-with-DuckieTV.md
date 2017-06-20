@@ -4,7 +4,7 @@ This guide is based on my installation on a **Windows 7** platform, but this gui
 
 # ALERT
 qBitTorrent 3.3.13 introduced Cross-Site Request Forgery protection for their WEBUI API. However, they set the rules too tight, and ended up denying any WEBUI API user except their own internal one.
-Issue qbittorrent/qBittorrent#6882 was raised, and it appears that the next release 3.3.14 will loosen the rules enough to allow other clients access.
+Issue [qbittorrent/qBittorrent#6882](https://github.com/qbittorrent/qBittorrent/issues/6882) was raised, and it appears that the next release 3.3.14 will loosen the rules enough to allow other clients access.
 Until then, if you want to use qBitTorrent with DuckieTV you will need to use version 3.3.12 .
 ***
 
