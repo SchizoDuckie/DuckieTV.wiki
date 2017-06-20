@@ -2,6 +2,12 @@ This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV
 If you are using a version of qBitTorrent prior to 3.2, then see the [Setting up qBitTorrent (pre 3.2) with DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV) guide.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
+# ALERT
+qBitTorrent 3.3.13 introduced Cross-Site Request Forgery protection for their WEBUI API. However, they set the rules too tight, and ended up denying any WEBUI API user except their own internal one.
+Issue qbittorrent/qBittorrent#6882 was raised, and it appears that the next release 3.3.14 will loosen the rules enough to allow other clients access.
+Until then, if you want to use qBitTorrent with DuckieTV you will need to use version 3.3.12 .
+***
+
 ### Pre requisites:
 qBitTorrent **3.2.1** *or newer*. [Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)
 
