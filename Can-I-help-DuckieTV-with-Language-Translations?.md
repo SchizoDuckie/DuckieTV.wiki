@@ -8,7 +8,7 @@ We would especially love to have our Japanese, Korean and Swedish files translat
 **Languages that have been translated so far:**
 * Chinese (simplified) by wck963
 * Dutch                by Schizoduckie
-* French               by Tra-Vis
+* French               by Tra-Vis, kevincaradant
 * German               by rahxam, Stormfighter
 * Italian              by lamaresh, Gabri3l
 * Norwegian            by hexjelly
