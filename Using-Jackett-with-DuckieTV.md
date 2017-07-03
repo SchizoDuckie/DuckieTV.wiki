@@ -104,7 +104,7 @@ Click on the **Delete** button to remove your Jackett Search Engine from DuckieT
 ### Jackett Tips and Tricks
 Jackett has an **aggregate search** feature. It allows a user to do a general search using **all** the *Indexers* that the user has defined on their *Jackett Dashboard*.    
 You can create a DuckieTV Search Engine that makes use of this feature. And once you have made it the *Default Search Engine*, you can use it with the *Auto-Download* as well.     
-**However** note that a majority of the Jackett *Indexers* currently only return **.torrent** files, which the DuckieTV Auto-Download will ignore. But as Jackett matures, I am sure that the *Indexers* will have their profiles amended to provide **magnets**.     
+
 Here is an example of how to create an *aggregate* DuckieTV SE:     
 - access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
   ![](http://i.imgur.com/XH6asnb.png)
