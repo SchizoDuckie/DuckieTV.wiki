@@ -16,8 +16,10 @@ This wiki contains Frequently Asked Questions about DuckieTV's Auto-Download fea
 The Auto-Download service automatically downloads TV series' episodes.    
 When the DuckieTV app is active, it launches the Auto-Download service every 15 minutes.    
 During an Auto-Download cycle, the service first builds a list of all the episodes in your favourites collection that have yet to be downloaded, and whose broadcast date and time falls within the period that you have specified in your DuckieTV settings.    
-Then the service uses the preferred search engine to look for torrents that conform to the search criteria you have previously specified, and if a match is found, the service then submits that torrent magnet to your connected torrent Host for downloading.    
-DuckieTV then monitors the progress of the download, and once complete, the corresponding episode is marked as downloaded in DuckieTV's database.
+Then the service uses the preferred search engine to look for torrents that conform to the search criteria you have previously specified, and if a match is found, the service then submits that torrent to your connected torrent Host for downloading.    
+DuckieTV then monitors the progress of the download, and once complete, the corresponding episode is marked as downloaded in DuckieTV's database.    
+
+**Note:** (DuckieTV up to 1.1.4 can only auto-download magnets, DuckieTV 1.1.5 and newer can auto-download both magnets and .torrent files).
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
@@ -43,7 +45,8 @@ To get started using the Auto-Download Service on DuckieTV you should review and
 ### Auto-Download Search provider
 The preferred *Search Provider* that the Auto-Download Service will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
 ![](http://i.imgur.com/MNffxA9.png)
-**Note:** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that DuckieTV can mark the relevant episode as downloaded once the torrent download is complete. The unique hash key of .torrents is embedded within the .torrent file which DuckieTV cannot examine.   
+**Note: For DuckieTV up to 1.1.4** Make sure you select a Search Provider that provides **Magnet** torrents. Search Providers that only provide **.torrent** files are not suitable. This is because the Auto-Download service uses the unique hash key of magnets to track the progress of the torrent download on your connected torrent Host, so that DuckieTV can mark the relevant episode as downloaded once the torrent download is complete. The unique hash key of .torrents is embedded within the .torrent file which DuckieTV prior to version 1.1.5 cannot examine.   
+If you are using DuckieTV 1.1.5 or newer then this restriction does not apply, you can auto-download both magnet and .torrent files.     
 
 ### Min. Seeders Required
 Use this setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well-seeded torrents generally download faster.    
@@ -184,12 +187,14 @@ Below is a list of the **Status** text with a brief description:
     This means that this series' *Special Episodes* are not being auto-downloaded because you have previously chosen to **Hide** *Special Episodes* from the calendar by visiting the *Settings, Calendar* side panel and clicking on the *Hide Specials on Calendar* button.    
     ![](http://i.imgur.com/Wdd9mIf.png) 
 - **autoDL disabled NM**    
+    **Note: This applies only to DuckieTV up to 1.1.4**    
     This means that the Preferred Search Provider does not have any **Magnet** torrents for this episode.   
     You may need to change the preferred Search Provider if you want the Auto-Download Service to manage this series' downloads.    
     You can set a custom Search Provider for this series by visiting the series' *Details* side panel, and clicking on that series' *Settings* button, and selecting a *Search Provider for this show* from the pull down menu.   
     ![](http://i.imgur.com/m80Q64Y.png)    
 
-    If you are using a Jackett Search engine that is currently not returning a magnet, then first check with the site directly to see if magnets are presented in a general search page, and if this is the case, then consider raising a ticket with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new) and ask if it is possible for them to add the magnet to their definition profile for that Indexer.
+    If you are using a Jackett Search engine that is currently not returning a magnet, then first check with the site directly to see if magnets are presented in a general search page, and if this is the case, then consider raising a ticket with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new) and ask if it is possible for them to add the magnet to their definition profile for that Indexer.    
+    **If you are on DuckieTV 1.1.5 or newer then this restriction does not apply to you and you will not ever get a** *autoDL disabled NM* **status.**
 - **downloaded**    
     This episode has already been downloaded.    
 - **filtered out IK**    
@@ -213,8 +218,16 @@ Below is a list of the **Status** text with a brief description:
     You can also set a custom Min/Max size for this series, by going to this series' *Detail* side panel, and clicking on that series' *Settings* button, and setting the *Custom Search Minimum/Maximum Size* values.   
     ![](http://i.imgur.com/SzZbXHx.png)    
 - **has magnet**    
+    **For DuckieTV up to 1.1.4**
+    This episode's magnet torrent is currently loaded on your connected torrent host.    
+- **has torrent**    
+    **For DuckieTV 1.1.5 and newer**
     This episode's torrent is currently loaded on your connected torrent host.    
 - **magnet launched**    
+    **For DuckieTV up to 1.1.4**
+    The Auto-Download Service has found a suitable magnet torrent for this episode and submitted it to your connected torrent host.    
+- **torrent launched**    
+    **For DuckieTV 1.1.5 and newer**
     The Auto-Download Service has found a suitable torrent for this episode and submitted it to your connected torrent host.    
 - **nothing found**    
     The auto-Download Service was unable to find a suitable torrent for this episode using the default Search provider.    
