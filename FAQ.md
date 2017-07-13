@@ -19,6 +19,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
+[[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/_edit#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 ***
@@ -219,12 +220,28 @@ In the paths below, `<profile>` can be one of the following:
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## Why can't DuckieTV automatically put shows in correct folders once downloaded?
+
+First a little background information:   
+DuckieTV is a **Chrome Browser Extension** app, written in *JavaScript* using the *AngularJS* framework.   
+The **standalone** version of DuckieTV is exactly the same code encapsulated by the *nwjs* run time environment.   
+So, Chrome Browser security only allows extension apps limited access to a sand-boxed file area within the browser data space. This is not suitable for storing your downloads.     
+Chrome extensions do not have access to your computer's file system, as this would be an obvious security risk.      
+
+So what alternatives are there?      
+Well there are two:      
+1. You can use the download path option, that is available via some of the torrent clients that DuckieTV can connect to.     
+For more information on this subject, read this wiki: https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series
+2. You can use a file manager to automatically move your downloads to whereever you want. I can recommend FileBot.      
+For an example of using FileBot with DuckieTV, read this wiki: https://github.com/SchizoDuckie/DuckieTV/wiki/Pairing-DuckieTV-with-FileBot-for-a-fully-automated-media-center
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## Why does the Tray not work on Ubuntu?
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
 ## Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
 The **Stable** releases of the *Standalone DuckieTV* app does not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
 So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
