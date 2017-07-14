@@ -223,8 +223,8 @@ In the paths below, `<profile>` can be one of the following:
 ## Why can't DuckieTV automatically put shows in correct folders once downloaded?
 
 First a little background information:   
-DuckieTV is a **Chrome Browser Extension** app, written in *JavaScript* using the *AngularJS* framework.   
-The **standalone** version of DuckieTV is exactly the same code encapsulated by the *nwjs* run time environment.   
+DuckieTV is a [Chrome Browser Extension](https://chrome.google.com/webstore/category/extensions?hl=en-GB) app, written in *JavaScript* using the [AngularJS](https://angularjs.org/) framework.   
+The **standalone** version of DuckieTV is exactly the same code encapsulated by the [nwjs](https://nwjs.io/) run time environment.   
 So, Chrome Browser security only allows extension apps limited access to a sand-boxed file area within the browser data space. This is not suitable for storing your downloads.     
 Chrome extensions do not have access to your computer's file system, as this would be an obvious security risk.      
 
@@ -232,7 +232,7 @@ So what alternatives are there?
 Well there are two:      
 1. You can use the download path option, that is available via some of the torrent clients that DuckieTV can connect to.     
 For more information on this subject, read this wiki: https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series
-2. You can use a file manager to automatically move your downloads to whereever you want. I can recommend FileBot.      
+2. You can use a file manager to automatically move your downloads to whereever you want. I can recommend [FileBot](https://www.filebot.net/).      
 For an example of using FileBot with DuckieTV, read this wiki: https://github.com/SchizoDuckie/DuckieTV/wiki/Pairing-DuckieTV-with-FileBot-for-a-fully-automated-media-center
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
