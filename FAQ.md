@@ -241,7 +241,8 @@ For an example of using FileBot with DuckieTV, read this wiki: https://github.co
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
 The **Stable** releases of the *Standalone DuckieTV* app does not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels.    
 So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
