@@ -14,7 +14,7 @@ Until then, if you want to use qBitTorrent with DuckieTV you will need to use ve
 ***
 
 ### Pre requisites:
-qBitTorrent **3.2.1** *or newer*. [Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)
+qBitTorrent **3.2.1** *or newer*. ~~[Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)~~
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
