@@ -3,9 +3,9 @@ If you are using a version of qBitTorrent prior to 3.2, then see the [Setting up
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 # ALERT
-qBitTorrent 3.3.13 introduced Cross-Site Request Forgery protection for their WEBUI API. However, they set the rules too tight, and ended up denying any WEBUI API user except their own internal one.
-Issue [qbittorrent/qBittorrent#6882](https://github.com/qbittorrent/qBittorrent/issues/6882) was raised, and it appears that the next release 3.3.14 will loosen the rules enough to allow other clients access.
-Until then, if you want to use qBitTorrent with DuckieTV you will need to use version 3.3.12 .     
+**qBitTorrent** *3.3.13* **introduced Cross-Site Request Forgery protection for their WEBUI API. However, they set the rules too tight, and ended up denying any WEBUI API user except their own internal one.**    
+**Issue [qbittorrent/qBittorrent#6882](https://github.com/qbittorrent/qBittorrent/issues/6882) was raised, and it appears that the next release** *3.3.14* **will loosen the rules enough to allow other clients access.**    
+**Until then, if you want to use qBitTorrent with DuckieTV you will need to use version** *3.3.12* **.**     
 ![](http://i.imgur.com/G5EOTeN.png)*Windows* **x32** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-3.3.12/qbittorrent_3.3.12_setup.exe/download     
 ![](http://i.imgur.com/G5EOTeN.png)*Windows* **x64** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-3.3.12/qbittorrent_3.3.12_x64_setup.exe/download     
 ![](http://i.imgur.com/mntPFcL.png)*Mac* **OSX** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-mac/qbittorrent-3.3.12/qbittorrent-3.3.12.dmg/download    
