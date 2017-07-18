@@ -18,7 +18,7 @@ Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official downloa
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~
 ## Alert
-DuckieTV **1.1.5** is not out yet, so until then, if you want to try out Jackett with DuckieTV, you will need to download the latest DuckieTV *Nightly*, which is the *Canary* Development release.
+**DuckieTV** *1.1.5* **is not out yet, so until then, if you want to try out Jackett with DuckieTV, you will need to download the latest DuckieTV** *Nightly* **, which is the** *Canary* **Development release.**    
 
 DuckieTV Nightly **31-05-2017 01:55:49** *or newer*. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
 
