@@ -3,7 +3,7 @@ This guide is based on my installation on the **Windows 7** platform, but this g
 
 ***    
 # ALERT    
-**Deluge 1.3.14 introduced CSRF protection for its WEBUI, which breaks the DuckieTV 1.1.4 Deluge Client Interface.**    
+**Deluge 1.3.14 introduced Cross-Site Request Forgery protection for its WEBUI, which breaks the DuckieTV 1.1.4 Deluge Client Interface.**    
 **If you want to connect DuckieTV with Deluge 1.3.14 or newer, you will need to upgrade to DuckieTV 1.1.5 or the latest DuckieTV Development version.**     
 **Or downgrade to Deluge 1.3.13 to continue connecting with DuckieTV 1.1.4**     
 **Information on installing a Development version of DuckieTV can be found at this wiki:** [How to install development versions of DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV) 
