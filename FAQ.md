@@ -56,11 +56,11 @@ We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV
 ***
 ## How do I set the download path for a series?
 For Torrent Clients that support this (currently Deluge, qBittorrent 3.3.1 (and newer), rTorrent, Transmission, Vuze), you can set the series *Download Path* by visiting that series' details side panel, clicking on its *settings* button, which will bring up a popup.    
-- For DuckieTV Standalone with *local* torrent hosts:    
+- For DuckieTV **Standalone** with **local** torrent hosts:    
    At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
    To remove a previously saved Download Path use the *Clear* button then *Save*.
 ![](http://i.imgur.com/59cCwLO.png)    
-- For DuckieTV Standalone with *remote* torrent hosts, and for DuckieTV on Chrome Browser:    
+- For DuckieTV **Standalone** with **remote** torrent hosts, and for DuckieTV on **Chrome Browser**:    
    At the bottom you will find the *Torrent Download Path* section. Enter the full download path in the box provided. There is no validation, so make sure the path is valid for the platform you are targeting.    
    To remove a previously saved Download Path just clear the box and save.
 ![](http://i.imgur.com/ZVNWFm3.png)
