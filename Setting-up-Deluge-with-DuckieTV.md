@@ -1,18 +1,10 @@
 This is a step by step guide on how to set-up **Deluge** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
-***    
-# ALERT    
-**Deluge 1.3.14 introduced Cross-Site Request Forgery protection for its WEBUI, which breaks the DuckieTV 1.1.4 Deluge Client Interface.**    
-**If you want to connect DuckieTV with Deluge 1.3.14 or newer, you will need to upgrade to DuckieTV 1.1.5 or the latest DuckieTV Development version.**     
-**Or downgrade to Deluge 1.3.13 to continue connecting with DuckieTV 1.1.4**     
-**Information on installing a Development version of DuckieTV can be found at this wiki:** [How to install development versions of DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV) 
-***    
-
 ### Pre requisites:   
-Deluge **1.3.x** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)    
+Deluge **1.3.14** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)    
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 Once you have installed and started **Deluge**, we need to 
 ### enable the Web UI plugin.    
@@ -44,10 +36,6 @@ Start up **DuckieTV** and
 
 - Now click on the **Deluge** button    
 ![](http://i.imgur.com/B3ruppg.png)
-
-- And then click on the **Reload DuckieTV to use Deluge** button    
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/jNnfWdU.png)
 
 - Next, click on the **Deluge Integration** button    
 ![](http://i.imgur.com/W6vzbS1.png)
