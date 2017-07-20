@@ -2,21 +2,10 @@ This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV
 If you are using a version of qBitTorrent prior to 3.2, then see the [Setting up qBitTorrent (pre 3.2) with DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV) guide.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
-# ALERT
-**qBitTorrent** *3.3.13* **introduced Cross-Site Request Forgery protection for their WEBUI API. However, they set the rules too tight, and ended up denying any WEBUI API user except their own internal one.**    
-**Issue [qbittorrent/qBittorrent#6882](https://github.com/qbittorrent/qBittorrent/issues/6882) was raised, and it appears that the next release** *3.3.14* **will loosen the rules enough to allow other clients access.**    
-**Until then, if you want to use qBitTorrent with DuckieTV you will need to use version** *3.3.12* **.**     
-![](http://i.imgur.com/G5EOTeN.png)*Windows* **x32** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-3.3.12/qbittorrent_3.3.12_setup.exe/download     
-![](http://i.imgur.com/G5EOTeN.png)*Windows* **x64** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-3.3.12/qbittorrent_3.3.12_x64_setup.exe/download     
-![](http://i.imgur.com/mntPFcL.png)*Mac* **OSX** https://sourceforge.net/projects/qbittorrent/files/qbittorrent-mac/qbittorrent-3.3.12/qbittorrent-3.3.12.dmg/download    
-![](http://i.imgur.com/Tm3GZN1.png)*Linux* **Source TarBall** https://sourceforge.net/projects/qbittorrent/files/qbittorrent/qbittorrent-3.3.12/qbittorrent-3.3.12.tar.xz/download    
-![](http://i.imgur.com/Tm3GZN1.png)*Linux* **Source TarBall** https://sourceforge.net/projects/qbittorrent/files/qbittorrent/qbittorrent-3.3.12/qbittorrent-3.3.12.tar.gz/download        
-***
-
 ### Pre requisites:
-qBitTorrent **3.2.1** *or newer*. ~~[Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)~~
+qBitTorrent **3.3.14** *or newer*. ~~[Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)~~
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed and started **qBitTorrent**, we can   
@@ -43,10 +32,6 @@ Start up **DuckieTV** and
 
 - Click on the **qBitTorrent 3.2+** button    
 ![](http://i.imgur.com/EckJHuQ.png)
-
-- Click the **Reload DuckieTV to use qBitTorrent 3.2+** button    
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/e44eRHu.png)
 
 - Click on the **qBitTorrent 3.2+ integration** button    
 ![](http://i.imgur.com/ADclTtD.png)
