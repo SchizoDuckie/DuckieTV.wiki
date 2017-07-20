@@ -4,7 +4,7 @@ This guide is based on my installation on a **Windows 7** platform of **&micro;T
 ### Pre requisites:
 &micro;Torrent **3.4.2** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed and started **&micro;Torrent**, we can    
@@ -38,10 +38,6 @@ Start up **DuckieTV** and
 
 - Now click on the **&micro;Torrent Web UI** button    
 ![](http://i.imgur.com/fEQ76G3.png)
-
-- And then click on the **Reload DuckieTV to use &micro;Torrent Web UI** button    
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/ecDDKcl.png)
 
 - Next, click on the **&micro;Torrent Web UI Integration** button    
 ![](http://i.imgur.com/KF5hOyk.png)
