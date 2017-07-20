@@ -4,7 +4,7 @@ This guide is based on my installation on the **Windows 7** platform, but this g
 ### Pre requisites:
 Tixati **2.xx** *or newer*. [Get the latest version at the official download site here](http://www.tixati.com/download/)
 
-DuckieTV **1.2.0** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 Once you have installed and started **Tixati**, we can    
 ### access the Web Interface settings page.
@@ -35,10 +35,6 @@ Start up **DuckieTV** and
 
 - Now click on the **Tixati** button    
 ![](http://i.imgur.com/NVFCYSx.png)
-
-- Click on the **Reload DuckieTV to use Tixati** button   
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/OLOeiMB.png)
 
 - And then click on the **Tixati Integration** button    
 ![](http://i.imgur.com/kIs0Amm.png)
