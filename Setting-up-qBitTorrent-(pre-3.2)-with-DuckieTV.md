@@ -5,7 +5,7 @@ This guide is based on my installation on a **Windows 7** platform, but this gui
 ### Pre requisites:
 qBitTorrent **prior to version 3.2**.
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
 Once you have installed and started **qBitTorrent** we can 
@@ -32,10 +32,6 @@ Start up **DuckieTV** and
 
 - Click on the **qBitTorrent (pre 3.2)** button    
 ![](http://i.imgur.com/vxdulQm.png)
-
-- Click the **Reload DuckieTV to use qBitTorrent (pre 3.2)** button    
-**_Note: as of DuckieTV version 1.1.4 this is no longer neccessary_**    
-![](http://i.imgur.com/BGH8q0V.png)
 
 - Click on the **qBitTorrent (pre 3.2) integration** button    
 ![](http://i.imgur.com/kh65Gb1.png)
