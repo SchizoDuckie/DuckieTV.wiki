@@ -24,22 +24,22 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 ***
 ## Can I help DuckieTV with Language Translations?
-Answered at this wiki page: [Can I help DuckieTV with Language Translations?](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F)     
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F).     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How can I get the DuckieTV app?
-Answered at this wiki page: [How can I get the DuckieTV app?](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F)     
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F).     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How can I make corrections to shows on DuckieTV?
-Answered at this wiki page: [How to make corrections to shows on DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How can I make the fonts larger or smaller?
-Answered at this wiki page: [How can I make the fonts Larger or smaller?](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
@@ -81,7 +81,7 @@ If you are using the auto download to fetch torrents, then there are several way
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How do I raise a Bug Report?
-Answered at this wiki page: [How to raise a Bug Report](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
@@ -106,27 +106,27 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to connect with a Transmission Seedbox?
-Answered at this wiki page: [DuckieTV Transmission Client Advanced Settings example](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example).    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to install development versions of DuckieTV?
-Answered at this wiki page: [How to install development versions of DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to use Jackett with DuckieTV?
-Answered at this iwki page: [Using Jackett with DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to set up Auto-Download?
-Answered at this wiki page: [Auto Download FAQs](https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs)   
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs).   
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to set up Torrent Clients?
-Answered at this wiki page: [Setting up Torrent Clients for DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV)    
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
@@ -231,9 +231,9 @@ Chrome extensions do not have access to your computer's file system, as this wou
 So what alternatives are there?      
 Well there are two:      
 1. You can use the download path option, that is available via some of the torrent clients that DuckieTV can connect to.     
-For more information on this subject, read this wiki: [how do i set the download path for a series](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series)
+For more information on this subject, read [this wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series).
 2. You can use a file manager to automatically move your downloads to where ever you want. I can recommend [FileBot](https://www.filebot.net/).      
-For an example of using FileBot with DuckieTV, read this wiki: [Pairing DuckieTV with FileBot for a fully automated media center](https://github.com/SchizoDuckie/DuckieTV/wiki/Pairing-DuckieTV-with-FileBot-for-a-fully-automated-media-center)
+For an example of using FileBot with DuckieTV, read [this wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/Pairing-DuckieTV-with-FileBot-for-a-fully-automated-media-center).
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
