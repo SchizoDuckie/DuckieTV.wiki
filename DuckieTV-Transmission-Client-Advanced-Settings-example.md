@@ -19,9 +19,6 @@ Start up **DuckieTV** and
 - Now click on the **Transmission** button    
 ![](http://i.imgur.com/U1ZSiFB.png)
 
-- And then click on the **Reload DuckieTV to use Transmission** button    
-![](http://i.imgur.com/JMG6tPD.png)
-
 - Next, click on the **Transmission Integration** button    
 ![](http://i.imgur.com/IfkYlOA.png)
 
