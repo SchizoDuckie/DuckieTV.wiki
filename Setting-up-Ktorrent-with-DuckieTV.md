@@ -4,15 +4,8 @@ This guide is based on my installation on a **Ubuntu 16.10** platform, but this 
 ### Pre requisites:
 Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
 
-DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
-***
-# Alert
-**Problem ticket https://github.com/SchizoDuckie/DuckieTV/issues/918 reports an issue found after installing the** *Linux* **version of DuckieTV** *1.1.4*      
-**The solution is to open a Terminal shell and pasting the following command:**    
-`sudo mv /opt/DuckieTV/templates/settings/Ktorrent.html /opt/DuckieTV/templates/settings/ktorrent.html`      
-**Or you could upgrade to DuckieTV 1.1.5 to resolve the issue.**    
-***
 Once you have installed and started **Ktorrent**, we can   
 
 ### enable the Web and Magnet plugins.
