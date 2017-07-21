@@ -68,7 +68,7 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
    - If the *Jackett Dashboard* test is successful while the DuckieTV test was not, then edit your DuckieTV Jackett entry using the **Edit** button and correct your details in the Jackett Dialogue and click on the **Update Search Engine** button.
 ![](http://i.imgur.com/uwUfFEa.png)
 ![](http://i.imgur.com/jVcKIhX.png)
-    ##### problems?
+    ### Problems?
     - Check your Jackett service is up and running by accessing the Jackett Dashboard    
     - Check your firewall and Security settings    
     - If the Jackett Dashboard *TEST* fails, consider raising a problem with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new)     
