@@ -30,7 +30,7 @@ Start up **DuckieTV** and
 
 - you are connected!    
 ![](http://i.imgur.com/yzrzLby.png)
-If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side.    
-
+If all went well, you should see a green dot next to the **Transmission Icon** on the left hand side and a **Status: Connected to Transmission API** on the right hand side.    
+Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
 ### Problems?
 Feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
