@@ -29,4 +29,4 @@ DuckieTV fetches updates daily to keep the cross references up to date.
 
 How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?
 -----------------------------------------------------------------------------------------------
-See https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes
+Read [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes).
