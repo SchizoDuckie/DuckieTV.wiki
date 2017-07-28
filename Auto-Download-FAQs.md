@@ -8,8 +8,8 @@ This wiki contains Frequently Asked Questions about DuckieTV's **1.1.5** *(and n
 [[I don't run DuckieTV 24/7, can I still use Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-period]]    
 [[I have made changes to settings, why is the Auto-Download not using them?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#i-have-made-changes-to-settings-why-is-the-auto-download-not-using-them]]    
 [[How do I stop Auto-Download picking the wrong torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-advanced-setup]]    
-[[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor]]    
-[[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-monitor-messages]]    
+[[How do I monitor What Auto-Download is doing?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor]]    
+[[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 [[What about episodes older than 21 days?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#what-about-episodes-older-than-21-days]]    
 ***
 ## What is Auto-Download?
@@ -121,9 +121,9 @@ The template is `Days Hours:Minutes`.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-## Auto-Download Monitor
-You can keep an eye on the Auto-Download Service activities, by viewing the *Auto-Download Monitor* side panel.   
-The monitor is accessed by clicking on the *Auto-Download Monitor Icon* near the bottom left of the main DuckieTV page.     
+## Auto-Download Service Monitor
+You can keep an eye on the Auto-Download Service activities, by viewing the *Auto-Download Service Monitor* side panel.   
+The monitor is accessed by clicking on the *Auto-Download Service Monitor Icon* near the bottom left of the main DuckieTV page.     
 ![](http://i.imgur.com/oNu2UpC.png)
 
 The monitor has four panels of information, as shown below:     
@@ -139,7 +139,7 @@ The monitor has four panels of information, as shown below:
 - Panel 4    
    This panel shows the messages that the Auto Download service generated when searching for a torrent. A description of the messages is provided below.     
 
-### Auto-Download Monitor messages
+### Auto-Download Service Monitor messages
 When you first open the monitor you may see a *No Activity* message.   
 - **No Activity, `<host>` offline**   
     This means that DuckieTV does not have a connection to your preferred torrent Host.    
@@ -157,7 +157,7 @@ When you first open the monitor you may see a *No Activity* message.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
-### Auto-Download Monitor details
+### Auto-Download Service Monitor details
 
 When the Auto-Download Service sends the monitor an update for every episode it is processing.    
 Below is a list of the **Status** text with a brief description:
@@ -242,7 +242,7 @@ If you are looking to download a seasons worth of episodes, then you have two me
     - Scroll down to the bottom of the episode list, and click on the *Auto Download All* button. This will submit a request to the auto-download service to look for each individual episodes for torrents.     
     ![](http://i.imgur.com/TuDX4VG.png)    
     Note that the search criteria defaults for auto-downloading apply, both the general and series custom search settings.    
-    - Use the Auto Download Monitor to view the results. For any episodes that are not found, select the *Search for torrent* button, and conduct a manual search for that episodes torrent by tweaking the torrent search dialogue parameters.
+    - Use the Auto Download Service Monitor to view the results. For any episodes that are not found, select the *Search for torrent* button, and conduct a manual search for that episodes torrent by tweaking the torrent search dialogue parameters.
     ![](http://i.imgur.com/g209z4U.png)    
     Note that auto-downloads submitted in this way only run once. When the Auto Download service schedules it's next run, the episodes you submitted via method 2 will not be displayed. 
 
