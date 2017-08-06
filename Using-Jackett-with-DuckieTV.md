@@ -59,6 +59,7 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Testing a DuckieTV Jackett Engine connection with the Jackett service
+Note: This function will not work if you have set a password on the Jackett Server Admin console. DuckieTV does not support logging into the Jackett Server with a password.     
 Click on the **Test** button to check your *Jackett SE* is defined correctly.
 ![](http://i.imgur.com/73HejGS.png)
 - If the icon shows ![](http://i.imgur.com/Y28INnP.png), then the test was successful.
