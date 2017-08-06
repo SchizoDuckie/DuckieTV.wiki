@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/0tvePNZ.png)
-#Alert
+# Alert
 Since **BiglyBT** is based on a fork of **Vuze**, the setup is, at this early stage of BiglyBT's life, pretty much identical to that of Vuze.    
 So as you follow this guide, just mentally swap out mention of *Vuze* and replace it with *BiglyBT* and you should not have any problems. I will get around to replacing all the images with BiglyBT specific ones in the near future. 
 ***
