@@ -47,7 +47,7 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
 - (3) and paste it in the **Jackett ApiKey** box of the DuckieTV *Jackett Search Engine* dialogue    
 - (4) from the *Jackett Dashboard* click on the **copy Torznab feed** button for ThePirateBay    
 - (5) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
-- (6) By default DuckieTV will use the *Jackett Admin API* for its searches. However, if you have set a *Jackett Admin password*, then you must to use the *Torznab API*, by clicking on the **Use the Torznab API** check-box.
+- (6) By default DuckieTV will use the *Jackett Admin API* for its searches. However, if you have set a *Jackett Admin password*, then you must use the *Torznab API*, by clicking on the **Use the Torznab API** check-box.
 - (7) press the **Save New Engine** button to store your changes.
   ![](http://i.imgur.com/2JLfPi5.png)
   ![](http://i.imgur.com/34hpx2x.png)
