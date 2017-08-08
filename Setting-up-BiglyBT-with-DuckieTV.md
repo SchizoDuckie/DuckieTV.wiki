@@ -1,10 +1,5 @@
-![](http://i.imgur.com/0tvePNZ.png)
-# Alert
-Since **BiglyBT** is based on a fork of **Vuze**, the setup is, at this early stage of BiglyBT's life, pretty much identical to that of Vuze.    
-So as you follow this guide, just mentally swap out mention of *Vuze* and replace it with *BiglyBT* and you should not have any problems. I will get around to replacing all the images with BiglyBT specific ones in the near future. 
-***
-This is a step by step guide on how to set-up **BiglyBT Bittorrent** with DuckieTV.
-This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
+This is a step by step guide on how to set-up **BiglyBT** with DuckieTV.     
+This guide is based on my installation on the **Windows 7** platform, but it should hold true across other platforms (more or less).
 
 ### Pre requisites:
 BiglyBT **1.0.x.x** *or newer*. [Get the latest version at the official download site here](https://www.biglybt.com/)
@@ -16,48 +11,48 @@ Once you have installed **BiglyBT**, you next need to
 
 ### access the BiglyBT Web Remote settings page.
 - Click on the **Tools** menu and select the **Options** entry    
-![](http://i.imgur.com/4wNbZeQ.png)
+![](http://i.imgur.com/2N7DQph.png)
 
 - Click on the **Arrow** next to the **Plugins** option to expand the list    
-![](http://i.imgur.com/3UWJgAD.png)
+![](http://i.imgur.com/mJjRDOU.png)
 
 - And scroll down to the **BiglyBT Web Remote** and click on that entry    
-![](http://i.imgur.com/pEoCNcj.png)
+![](http://i.imgur.com/vDqrK3A.png)
 
 - Click the **Enable** check box to activate the plugin    
-![](http://i.imgur.com/7yVleI0.png)
+![](http://i.imgur.com/2JiH8pZ.png)
 
 - then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**    
-![](http://i.imgur.com/onbqZ7b.png)
+![](http://i.imgur.com/R64GULB.png)
 
 - Click on the **Save** button    
-![](http://i.imgur.com/YeGNLHj.png)
+![](http://i.imgur.com/DTlMjYK.png)
 
 Start up **DuckieTV** and
 ### configure the DuckieTV BiglyBT Integration.
 - Start up DuckieTV and click on the **Settings** Icon    
-![](http://i.imgur.com/5B2fHdg.png)
+![](http://i.imgur.com/LN4Rsif.png)
 
 - And then click on the **Torrent** button    
-![](http://i.imgur.com/LIkKVmr.png)
+![](http://i.imgur.com/HM2Exms.png)
 
 - Now click on the **BiglyBT** button    
-![](http://i.imgur.com/IOhYrOW.png)
+![](http://i.imgur.com/ZR0PcZB.png)
 
 - Next, click on the **BiglyBT Integration** button    
-![](http://i.imgur.com/ms68ifc.png)
+![](http://i.imgur.com/OA5cI7E.png)
 
 - Enter the same **Username** and **Password** that you used on the **BiglyBT Web Remote** settings page    
-![](http://i.imgur.com/aZGLmKZ.png)
+![](http://i.imgur.com/hh4dyzP.png)
 
-- if you are running BiglyBT on a different computer than DuckieTV then enter its ip address in the **Address** box    
-![](http://i.imgur.com/ahxh4kG.png)
+- if you are running BiglyBT on a different computer than DuckieTV then enter its IP address in the **Address** box    
+![](http://i.imgur.com/9MmwKRa.png)
 
 - Now click on the **Test and Save** button    
-![](http://i.imgur.com/WoedMyS.png)
+![](http://i.imgur.com/ZEcCwqG.png)
 
 - You are connected!    
-![](http://i.imgur.com/ynnZB5D.png)
+![](http://i.imgur.com/lQQaWSy.png)
 
 If all went well, you should see a green dot next the the **DuckieTV BiglyBT Icon** on the left hand side and a **Status: Connected to BiglyBT API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
