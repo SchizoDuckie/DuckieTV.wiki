@@ -14,13 +14,8 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 [[Jackett Tips and Tricks|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#jackett-tips-and-tricks]]   
 ***
 ### Pre requisites:   
-Jackett ~~**0.7.xxxx** *or newer*~~. **0.7.1662** ~~[Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)~~ [Get version 0.7.1662 at the official download site here](https://github.com/Jackett/Jackett/releases/tag/v0.7.1662)        
+Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)   
 
-# Alert
-**Jackett version 0.7.1720 introduced a new API v2.0     
-DuckieTV cannot use this interface at the moment. to the latest Jackett version you can connect to DuckieTV is 0.7.1662    
-We will be updating DuckieTV to the new API as soon as possible.** 
-***
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
@@ -35,7 +30,7 @@ Follow the installation notes at the official Jackett GitHub:
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Configure your Jackett Indexers
-From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/Admin/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
+From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117/UI/Dashboard, and add which ever *Indexers* you plan to connect to DuckieTV.    
 An example for adding ThePirateBay is below:     
 ![](http://i.imgur.com/EyXmynP.png)
 ![](http://i.imgur.com/osp1Lsj.png)
@@ -64,7 +59,7 @@ Below is an example of adding *ThePirateBay* from the Jackett Dashboard for use 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Testing a DuckieTV Jackett Engine connection with the Jackett service
-**Note:** The *Test* button is available only if you are using the *Admin API*. If you have set a password on the Jackett Server Admin Dashboard and are therefore using the *Torznab API*, then DuckieTV cannot access the *Admin Test* service.     
+**Note:** The *Test* button is available only if you are using the *Admin API*. If you have set a password on the Jackett Server Dashboard and are therefore using the *Torznab API*, then DuckieTV cannot access the *Admin Test* service.     
 
 Click on the **Test** button to check your *Jackett SE* is defined correctly.
 ![](http://i.imgur.com/73HejGS.png)
