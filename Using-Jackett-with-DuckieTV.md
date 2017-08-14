@@ -14,7 +14,7 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 [[Jackett Tips and Tricks|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#jackett-tips-and-tricks]]   
 ***
 ### Pre requisites:   
-Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)   
+Jackett **0.7.xxxx** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases/latest)   
 
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
