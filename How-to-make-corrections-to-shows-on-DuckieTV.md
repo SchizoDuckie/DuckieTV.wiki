@@ -1,6 +1,6 @@
 So you added a show to your DuckieTV  favourites, but you discover that some details are incorrect. How do you go about fixing this?
 
-If the show is Anime, read this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-download-anime) instead.     
+If the show is Anime, read this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-search-for-anime) instead.     
 
 First, a little background
 --------------------------
