@@ -32,11 +32,12 @@ Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I
 ## How can I auto-download Anime?
 
 First a little background. As you may know, DuckieTV gets all its data from the [Trakt.TV](https://trakt.tv/) service, which in turn aggregates data from [TVDB](http://thetvdb.com/) and [TMDB](https://www.themoviedb.org/). See this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV) for a more detailed description.     
+DuckieTV then can use this data to help you search for episode torrents, using the standard *series-Name SxxExx* naming scheme.      
 
 But unlike the *regular TV torrent scene*, where the major scene groups got together and agreed on a common naming scheme for distributing episodes, the *Anime scene* is, to put it bluntly, a dog's breakfast of different naming methods.    
 So there is no fool proof way to automatically download any and all Anime episodes, and DuckieTV is not a specialised Anime TV show calendar app.     
   
-However, DuckieTV should be able to download most of the *latest* Anime seasons automatically.     
+However, DuckieTV should be able to search for the *latest* Anime torrents automatically.     
 
 For those Anime that are problematic, the hiccup is usually resolved by switching to an *alias* that the Anime torrent scene might be using, instead of the *title* of the broadcast as listed in the TVDB.      
 DuckieTV makes use of [theXem.de](http://thexem.de/), which provides an alias mapping service for series that have torrent aliases. If your Anime series has an alias that DuckieTV is aware of, you can select it from the DuckieTV *Series Settings Dialogue*, which you can access from a multitude of places, where ever DuckieTV presents details for a series or episode. Look for the cog icon.     
