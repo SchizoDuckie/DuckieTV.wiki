@@ -1,5 +1,7 @@
 So you added a show to your DuckieTV  favourites, but you discover that some details are incorrect. How do you go about fixing this?
 
+If the show is Anime, read this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-download-anime) instead.     
+
 First, a little background
 --------------------------
 As you may know, DuckieTV fetches show information from [Trakt.TV](https://trakt.tv/), which in turn uses data from [TMDB](https://www.themoviedb.org/) and [TVDB](http://thetvdb.com/).    
