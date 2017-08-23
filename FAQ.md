@@ -2,8 +2,8 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 
 # Index    
 
+[[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-duckietv-search-for-anime-torrents]]    
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-i-help-duckietv-with-language-translations]]    
-[[How can I auto-search for Anime?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-search-for-anime]]    
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-get-the-duckietv-app]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-corrections-to-shows-on-duckietv]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-the-fonts-larger-or-smaller]]   
@@ -24,22 +24,17 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 ***
-## Can I help DuckieTV with Language Translations?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F).     
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How can I auto-search for Anime?
+## Can DuckieTV search for Anime torrents?
 
 First a little background. As you may know, DuckieTV gets all its data from the [Trakt.TV](https://trakt.tv/) service, which in turn aggregates data from [TVDB](http://thetvdb.com/) and [TMDB](https://www.themoviedb.org/). See this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV) for a more detailed description.     
-DuckieTV then can use this data to help you search for episode torrents, using the standard *seriesName SxxExx* naming scheme.      
+DuckieTV then can use this data to help you search for episode torrents, using the standard *SeriesName SxxExx* naming scheme.      
 
-But unlike the *regular TV torrent scene*, where the major scene groups got together and agreed on a common naming scheme for distributing episodes, the *Anime scene* is, to put it bluntly, a dog's breakfast of different naming methods.    
-So there is no fool proof way to automatically find any and all Anime torrent episodes, and DuckieTV is not a specialised Anime TV show calendar app.     
+But unlike the *regular TV torrent scene*, where the major scene groups got together and agreed on a common naming scheme for episode torrents, the *Anime scene* is, to put it bluntly, a dog's breakfast of different naming methods.    
+So there is no fool proof way to automatically find any and all Anime torrent episodes, and DuckieTV is not a TV show calendar app that *specialises* on tracking Anime.     
   
-However, DuckieTV should be able to search for the *latest* Anime torrents automatically.     
+However, DuckieTV should be able to search and find the *latest* Anime episode torrents.     
 
-For those Anime that are problematic, the hiccup is usually resolved by switching to an *alias* that the Anime torrent scene might be using, instead of the *title* of the broadcast as listed in the TVDB.      
+For other Anime that are problematic, the hiccup is usually resolved by switching to an *alias* that the *Anime torrent scene* might be using, instead of the *title* of the broadcast as listed in the TVDB.      
 DuckieTV makes use of [theXem.de](http://thexem.de/), which provides an alias mapping service for series that have torrent aliases. If your Anime series has an alias that DuckieTV is aware of, you can select it from the DuckieTV *Series Settings Dialogue*, which you can access from a multitude of places, where ever DuckieTV presents details for a series or episode. Look for the cog icon.     
 ![](http://i.imgur.com/5zsHjGV.png)
 ![](http://i.imgur.com/PKbDOQV.png)
@@ -47,10 +42,15 @@ DuckieTV makes use of [theXem.de](http://thexem.de/), which provides an alias ma
 
 If you know of an Alias in use on the Anime torrent scene that is not showing up on the DuckieTV alias list, consider joining  #xem on irc.freenode.net and asking the team to add it for you. DuckieTV keeps up to date by refreshing it's Alias list daily from theXem.de.
 
-The most commonly used episode *numbering* scheme in the Anime world is the use of an *absolute* number. This counts episodes sequentially, regardless of season releases.     
+The most commonly used episode *numbering* scheme in the Anime torrent world is the use of an *absolute* number. This counts episodes sequentially, regardless of season releases.     
 So for any series that Trakt.TV has flagged as *Anime*, DuckieTV will use the absolute episode number in its torrent searches. However if an absolute number is not available for an episode, DuckieTV will default to the regular *SxxExx* season/episode scheme as provided by Trakt.TV.     
 
-If the Anime series *does not fit* this criteria then you can still fetch your episode, but you will need to manually search for torrents using the DuckieTV torrent search dialogue.      
+If the Anime series *does not fit* this criteria then you will have to search for your episode torrents using the DuckieTV torrent search dialogue.      
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## Can I help DuckieTV with Language Translations?
+Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F).     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
