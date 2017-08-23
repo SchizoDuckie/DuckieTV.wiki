@@ -3,7 +3,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 # Index    
 
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-i-help-duckietv-with-language-translations]]    
-[[How can I auto-download Anime?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-download-anime]]    
+[[How can I auto-search for Anime?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-auto-search-for-anime]]    
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-get-the-duckietv-app]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-corrections-to-shows-on-duckietv]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-the-fonts-larger-or-smaller]]   
@@ -29,7 +29,7 @@ Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-## How can I auto-download Anime?
+## How can I auto-search for Anime?
 
 First a little background. As you may know, DuckieTV gets all its data from the [Trakt.TV](https://trakt.tv/) service, which in turn aggregates data from [TVDB](http://thetvdb.com/) and [TMDB](https://www.themoviedb.org/). See this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV) for a more detailed description.     
 DuckieTV then can use this data to help you search for episode torrents, using the standard *seriesName SxxExx* naming scheme.      
