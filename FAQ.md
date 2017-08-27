@@ -178,7 +178,7 @@ After a first time installation of DuckieTV the name of the database will be `1`
 In the paths below, `<profile>` can be one of the following:
 - Default
 - Profile 1 (or Profile 2, etc)
-- <username> (the current OS login name)
+- `<username>` (the current OS login name)
 
 #### ![](http://i.imgur.com/5UwmRVR.png)Android
 - Stable    
