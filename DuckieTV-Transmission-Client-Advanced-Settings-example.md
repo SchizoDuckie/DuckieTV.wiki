@@ -1,11 +1,11 @@
-This is a guide to help you set up DuckieTV 1.1.4+ with a **Transmission Web Server**.    
+This is a guide to help you set up DuckieTV 1.1.5+ with a **Transmission Service Provider**.    
 
-This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission Web Server.    
+This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission Service Provider.    
 
 ### Pre requisites:
-DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)    
+DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)    
 
-### Web Server Set up
+### Server Provider Set up
 This will obviously depend on the service provider. As an example, the justseed.it service requires you to visit your account options page and check the "Use API?" flag and apply the change. A new API Key will be generated (40-characters in length) and presented to you on the same page.    
 
 Start up **DuckieTV** and
@@ -24,6 +24,9 @@ Start up **DuckieTV** and
 
 - Fill in the fields that are required by your Web Server provider. For example, for justseed.it, you need to enter the server *address*, *port* number, the *base path* including the **API key**, and uncheck the *use authorization* checkbox, because the *username* and *password* are not used.    
 ![](http://i.imgur.com/kyfx4eW.png)
+
+- if you are using the *justseed.it* service, or you find that the progress bar during downloads is not displaying between 0 and 100%, then un-check the *%x100* check box.     
+![](http://i.imgur.com/AKDmLpm.png)
 
 - And press the **Test and Save** button    
 ![](http://i.imgur.com/QLTy9gp.png)
