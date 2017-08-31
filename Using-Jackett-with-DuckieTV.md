@@ -74,7 +74,8 @@ Click on the **Test** button to check your *Jackett SE* is defined correctly.
     - Check your Jackett service is up and running by accessing the Jackett Dashboard    
     - Check your firewall and Security settings    
     - If the Jackett Dashboard *TEST* fails, consider raising a problem with the Jackett team [here](https://github.com/Jackett/Jackett/issues/new)     
-    - You could try using the Torznab API instead of the *Admin* API on the DuckieTV Jackett dialogue     
+    - You could try using the *Torznab* API instead of the *Admin* API on the DuckieTV Jackett settings dialogue.     
+        The Jackett proxy is currently undergoing lots of development, and while the *Admin* API is the preferred method, the *Torznab* API is the more established method, and less likely to break between Jackett releases.    
     - consider raising a DuckieTV ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submitting a post on the DuckieTV **Sub-Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)   
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
