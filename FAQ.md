@@ -3,26 +3,27 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 # Index    
 
 [[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-duckietv-search-for-anime-torrents]]    
-[[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-i-help-duckietv-with-language-translations]]    
-[[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-get-the-duckietv-app]]    
-[[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-corrections-to-shows-on-duckietv]]   
-[[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-can-i-make-the-fonts-larger-or-smaller]]   
+[[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F]]    
+[[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
+[[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
+[[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   
-[[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-raise-a-bug-report]]   
+[[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How do I stop the Auto-Download from downloading fakes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-stop-the-auto-download-from-downloading-fakes]]   
 [[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
-[[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-transmission-seedbox]]   
-[[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-install-development-versions-of-duckietv]]    
-[[How to use Jackett with DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-use-jackett-with-duckietv]]    
-[[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-auto-download]]   
-[[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-set-up-torrent-clients]]    
+[[How to connect with a Transmission Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example]]   
+[[How to install development versions of DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV]]    
+[[How to use Jackett with DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV]]    
+[[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs]]   
+[[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
+[[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 ***
 ## Can DuckieTV search for Anime torrents?
 
@@ -46,26 +47,6 @@ The most commonly used episode *numbering* scheme in the Anime torrent world is 
 So for any series that Trakt.TV has flagged as *Anime*, DuckieTV will use the absolute episode number in its torrent searches. However if an absolute number is not available for an episode, DuckieTV will default to the regular *SxxExx* season/episode scheme as provided by Trakt.TV.     
 
 If the Anime series *does not fit* this criteria then you will have to search for your episode torrents using the DuckieTV torrent search dialogue.      
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## Can I help DuckieTV with Language Translations?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F).     
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How can I get the DuckieTV app?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F).     
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How can I make corrections to shows on DuckieTV?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV).    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How can I make the fonts larger or smaller?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
@@ -106,11 +87,6 @@ If you are using the auto download to fetch torrents, then there are several way
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-## How do I raise a Bug Report?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report).    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
 ## How to connect with a Deluge Seedbox?
 Read [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV) to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Username** and **Password**.    
 
@@ -128,31 +104,6 @@ This picture should help give you the general idea
 ![](http://i.imgur.com/tbwFd3c.png)    
 So if for example, you are using a Seedbox from *online.net*, you might see something like: `http://sd-xxxxx.dedibox.fr/rutorrent/RPC2/`    
 So in your DuckieTV *rTorrent Integration* panel, you would enter the **address** as `http://sd-xxxxx.dedibox.fr`, and the **Base Path** as `/rutorrent/RPC2/`.
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How to connect with a Transmission Seedbox?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/DuckieTV-Transmission-Client-Advanced-Settings-example).    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How to install development versions of DuckieTV?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-install-development-versions-of-DuckieTV).    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How to use Jackett with DuckieTV?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV).    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How to set up Auto-Download?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs).   
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How to set up Torrent Clients?
-Answered at [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV).    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
