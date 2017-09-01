@@ -151,6 +151,7 @@ When you first open the monitor you may see a *No Activity* message.
 - **No Activity, `<host>` connected**    
     This will display briefly while the monitor is waiting for the Auto-Download Service to post its progress updates.    
 ![](http://i.imgur.com/Rzu5tTU.png)
+    If the ADS monitor is stuck in this mode, then it is likely that there is a problem someplace. The most common cause is that while DuckieTV may be *connected* with your torrent client, it may not be *authorised*. Check the console log for errors.     
 - **Search Criteria table**    
     This is the normal view when the monitor is receiving updates from the Auto-Download Service.    
 ![](http://i.imgur.com/RnsztMp.png)
