@@ -1,4 +1,5 @@
 Guides for setting up various torrent clients to work with DuckieTV.
+* [Aria2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Aria2-with-DuckieTV)
 * [BiglyBT](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-BiglyBT-with-DuckieTV)
 * [Deluge](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV)
 * [Ktorrent](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Ktorrent-with-DuckieTV)
