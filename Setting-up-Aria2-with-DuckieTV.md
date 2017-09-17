@@ -1,39 +1,30 @@
-![](https://i.imgur.com/0tvePNZ.png)
-***
-# ALERT
-this page is cloned from the BiglyBT wiki page, and links and images have yet to be converted
-***
 This is a step by step guide on how to set-up **Aria2** with DuckieTV.     
 This guide is based on my installation on the **Windows 7** platform, but it should hold true across other platforms (more or less).
 
 ### Pre requisites:
-Aria2 **1.0.x.x** *or newer*. [Get the latest version at the official download site here](https://www.biglybt.com/)
+Aria2 **1.32.0** *or newer*. [Get the latest version at the official download site here](https://github.com/aria2/aria2/releases)
 
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 
-Once you have installed **Aria2**, you next need to    
+Once you have installed **Aria2**, you will need to    
 
-### access the Aria2 Web Remote settings page.
-- Click on the **Tools** menu and select the **Options** entry    
-![](http://i.imgur.com/2N7DQph.png)
-
-- Click on the **Arrow** next to the **Plugins** option to expand the list    
-![](http://i.imgur.com/mJjRDOU.png)
-
-- And scroll down to the **Aria2 Web Remote** and click on that entry    
-![](http://i.imgur.com/vDqrK3A.png)
-
-- Click the **Enable** check box to activate the plugin    
-![](http://i.imgur.com/2JiH8pZ.png)
-
-- then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**    
-![](http://i.imgur.com/R64GULB.png)
-
-- Click on the **Save** button    
-![](http://i.imgur.com/DTlMjYK.png)
-
-Start up **DuckieTV** and
+### set up the *.aria2.conf* configuration file
+- at the very minimum, you will need to enable the *JSON-RPC* service, and define the *rpc-secret* token so that DuckieTV can communicate with Aria2 and be authorised to issue commands.     
+  Probably a good idea to set up the default *download directory* too.     
+  For all the required settings for your platform, read https://aria2.github.io/manual/en/html/aria2c.html     
+- an example of my test config on my Windows7:
+```
+# simple example of aria2 win7 configuration
+# Enable the JSON-RPC server
+enable-rpc=true
+# Set the RPC secret authorization token, to authorise usage of rpc commands
+rpc-secret=Your-RPC-secret-Token
+# The default directory to store downloaded files
+dir=c:/temp
+```
+  
+Once the program is running, you need to start up **DuckieTV** and
 ### configure the DuckieTV Aria2 Integration.
 - Start up DuckieTV and click on the **Settings** Icon    
 ![](http://i.imgur.com/LN4Rsif.png)
@@ -42,28 +33,28 @@ Start up **DuckieTV** and
 ![](http://i.imgur.com/HM2Exms.png)
 
 - Now click on the **Aria2** button    
-![](http://i.imgur.com/ZR0PcZB.png)
+![](https://i.imgur.com/QpTaTef.png)
 
 - Next, click on the **Aria2 Integration** button    
-![](http://i.imgur.com/OA5cI7E.png)
+![](https://i.imgur.com/x3o6u0n.png)
 
-- Enter the same **Username** and **Password** that you used on the **Aria2 Web Remote** settings page    
-![](http://i.imgur.com/hh4dyzP.png)
+- Enter into the **Token** field the **rpc-secret** that you defined in the **Aria2 config** file    
+![](https://i.imgur.com/UNY5Nw2.png)
 
-- if you are running Aria2 on a different computer than DuckieTV then enter its IP address in the **Address** box    
-![](http://i.imgur.com/9MmwKRa.png)
+- and if you are running Aria2 on a different computer than DuckieTV then enter its IP address in the **Address** box    
+![](https://i.imgur.com/MOwj8xd.png)
 
 - Now click on the **Test and Save** button    
-![](http://i.imgur.com/ZEcCwqG.png)
+![](https://i.imgur.com/EMcgJjI.png)
 
 - You are connected!    
-![](http://i.imgur.com/lQQaWSy.png)
+![](https://i.imgur.com/ykocl5I.png)
 
 If all went well, you should see a green dot next the the **DuckieTV Aria2 Icon** on the left hand side and a **Status: Connected to Aria2 API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
 
 ### Problems?
-- Did you get the *username* or *password* on the DuckieTV Aria2 Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you previously changed) again.
+- Did you get the *Token* on the DuckieTV Aria2 Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *Token* (or any other fields), so when you try again, you will need to enter both the new *Token* (and any other fields you previously changed) again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Aria2 icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Aria2** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Aria2 icon** to try establishing a connection.
 - Still not connected? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
