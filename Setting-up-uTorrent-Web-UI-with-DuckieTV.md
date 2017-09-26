@@ -8,8 +8,7 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 Support for uTorrent can be found at http://help.utorrent.com/     
-
-
+***
 Once you have installed and started **&micro;Torrent**, we can    
 
 ### access the Web UI configuration page.
