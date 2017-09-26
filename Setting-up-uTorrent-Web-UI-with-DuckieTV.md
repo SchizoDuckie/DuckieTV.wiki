@@ -6,6 +6,9 @@ This guide is based on my installation on a **Windows 7** platform of **&micro;T
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+Support for uTorrent can be found at http://help.utorrent.com/     
+
 
 Once you have installed and started **&micro;Torrent**, we can    
 
