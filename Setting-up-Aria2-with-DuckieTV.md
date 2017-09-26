@@ -8,7 +8,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 The Aria2 manual can be found at https://aria2.github.io/manual/en/html/aria2c.html#     
-
+***
 Once you have installed **Aria2**, you will need to    
 
 ### set up the *.aria2.conf* configuration file
