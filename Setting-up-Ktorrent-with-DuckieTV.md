@@ -8,7 +8,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 The Ktorrent handbook can be found at https://en.wikibooks.org/wiki/Ktorrent     
-
+***
 Once you have installed and started **Ktorrent**, we can   
 
 ### enable the Web and Magnet plugins.
