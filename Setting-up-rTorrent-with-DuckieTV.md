@@ -5,6 +5,9 @@ rTorrent **0.9.x** *or newer*. [Get the latest version at the official download 
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+The rTorrent wiki can be found at https://github.com/rakshasa/rtorrent/wiki     
+
 
 Once you have installed, configured and started **rTorrent**, we need to start up **DuckieTV** and
 ### configure the DuckieTV rTorrent Integration.
