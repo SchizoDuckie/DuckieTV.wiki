@@ -6,6 +6,9 @@ Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorr
 
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+The Ktorrent handbook can be found at https://en.wikibooks.org/wiki/Ktorrent     
+
 Once you have installed and started **Ktorrent**, we can   
 
 ### enable the Web and Magnet plugins.
