@@ -8,7 +8,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 The Deluge user guide can be found at http://dev.deluge-torrent.org/wiki/UserGuide     
-
+***
 Once you have installed and started **Deluge**, we need to 
 ### enable the Web UI plugin.    
 - Click on the **Edit** menu and select **Preferences**    
