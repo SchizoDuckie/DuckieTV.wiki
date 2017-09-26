@@ -10,9 +10,7 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 The Vuze user guide can be found at http://wiki.vuze.com/w/User_Guide     
-
-
-
+***
 Once you have installed **Vuze Bittorrent** (I recommend using the *customize* option so you can choose to *decline* any of the additional *giftware*), you next need to install the **Vuze Web Remote** Plugin. So Start **Vuze**, and
 
 ### access the Vuze Plugin Manager.
