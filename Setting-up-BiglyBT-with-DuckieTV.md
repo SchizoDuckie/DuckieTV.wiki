@@ -6,6 +6,8 @@ BiglyBT **1.0.x.x** *or newer*. [Get the latest version at the official download
 
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+At this early stage in BiglyBT's development, it is very much a clone of Vuze until it branches away. So the Vuze user guide at http://wiki.vuze.com/w/User_Guide is a good place for information.
 
 Once you have installed **BiglyBT**, you next need to    
 
