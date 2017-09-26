@@ -1,6 +1,7 @@
 This is a step by step guide on how to set up **DuckieTV** to connect with the **API** of **&micro;Torrent**.
 
-**Note:** DuckieTV can only connect with the API of the ![](http://i.imgur.com/G5EOTeN.png)**Windows** version of &micro;Torrent. Tests performed on other platform's &micro;Torrent (![](http://i.imgur.com/mntPFcL.png)OSX, ![](http://i.imgur.com/Tm3GZN1.png)Linux, ![](http://i.imgur.com/5UwmRVR.png)Android) have been unsuccessful so far. Sorry.
+**Note:** DuckieTV can only connect with the API of the ![](http://i.imgur.com/G5EOTeN.png)**Windows** version of &micro;Torrent.    
+Tests performed on other platform's &micro;Torrent (![](http://i.imgur.com/mntPFcL.png)OSX, ![](http://i.imgur.com/Tm3GZN1.png)Linux, ![](http://i.imgur.com/5UwmRVR.png)Android) have been unsuccessful so far. Sorry.
 
 **Note 2:** The API only works if &micro;Torrent is running on the same computer as DuckieTV. 
 
