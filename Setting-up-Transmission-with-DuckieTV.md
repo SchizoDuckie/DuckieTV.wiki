@@ -11,8 +11,7 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 The Transmission wiki can be found at https://github.com/transmission/transmission/wiki    
-
-
+***
 Once you have installed and started **Transmission**, we can   
 
 ### access the Remote Control configuration page.
