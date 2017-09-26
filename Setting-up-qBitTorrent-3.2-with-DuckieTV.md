@@ -7,6 +7,8 @@ qBitTorrent **3.3.14** *or newer*. [Get the latest version at the official downl
 
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+The wiki for qBt can be found at https://github.com/qbittorrent/qBittorrent/wiki      
 
 Once you have installed and started **qBitTorrent**, we can   
 ### access the Web Ui configuration page.
