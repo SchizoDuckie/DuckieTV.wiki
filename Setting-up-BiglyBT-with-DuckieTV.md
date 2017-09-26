@@ -8,7 +8,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 
 ### Documents
 At this early stage in BiglyBT's development, it is very much a clone of Vuze until it branches away. So the Vuze user guide at http://wiki.vuze.com/w/User_Guide is a good place for information.
-
+***
 Once you have installed **BiglyBT**, you next need to    
 
 ### access the BiglyBT Web Remote settings page.
