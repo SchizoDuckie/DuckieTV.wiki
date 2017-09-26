@@ -9,6 +9,9 @@ Transmission **2.84** *or newer*. [Get the latest version at the official downlo
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+The Transmission wiki can be found at https://github.com/transmission/transmission/wiki    
+
 
 Once you have installed and started **Transmission**, we can   
 
