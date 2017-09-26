@@ -6,6 +6,10 @@ Tixati **2.xx** *or newer*. [Get the latest version at the official download sit
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
+### Documents
+Support for Tixati can be found at https://support.tixati.com/     
+
+
 Once you have installed and started **Tixati**, we can    
 ### access the Web Interface settings page.
 
