@@ -7,7 +7,7 @@ Aria2 **1.32.0** *or newer*. [Get the latest version at the official download si
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 ### Documents
-A good place for information on Aria2 is https://aria2.github.io/manual/en/html/aria2c.html#     
+The Aria2 manual can be found at https://aria2.github.io/manual/en/html/aria2c.html#     
 
 Once you have installed **Aria2**, you will need to    
 
