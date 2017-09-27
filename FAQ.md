@@ -121,7 +121,8 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 ## Where does DuckieTV keep its local database?
 The path to the local DuckieTV database may be different depending on a number of factors:     
 - the platform **OS**
-- using DuckieTV **Standalone** or **Chrome Browser Extension**
+- using Google Web Store DuckieTV **Standalone** or **Chrome Browser Extension**
+- Extensions in Developer Mode, loaded from Unpacked Extension 
 - using DuckieTV **Stable** or **Nightly**    
 
 After a first time installation of DuckieTV the name of the database will be `1`, and if the database has been reinitialised, then that number may be incremented by 1 each time, to `2`, `3`, etc.     
@@ -194,6 +195,10 @@ In the paths below, `<profile>` can be one of the following:
     `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
   - Chrome Browser Extension *NewTab*    
     `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
+
+#### ![](https://i.imgur.com/ZIvamJw.png)Developer Mode Unpacked Extension
+  - the id will differ depending on the folder name used to load the extension.    
+    the path and id will be specified on the chrome://extensions/ page.     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
