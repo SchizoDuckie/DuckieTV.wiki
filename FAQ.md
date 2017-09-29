@@ -50,6 +50,17 @@ If the Anime series *does not fit* this criteria then you will have to search fo
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## How do I change the program target for a Magnet-Link?
+So you found an episode magnet using DuckieTV's Torrent Search dialogue,    
+![](https://i.imgur.com/wmP1rTh.png)    
+and now you want to send it directly to a streaming capable player instead of downloading it with your default bitTorrent client. How is it done?     
+Well, instead of using the ![](https://i.imgur.com/cWjlA5U.png)*download Magnet* or the ![](https://i.imgur.com/LJ107Mz.png)*Download Torrent* buttons, you use the ![](https://i.imgur.com/o8iRRo3.png)*Magnet Link* button.
+But what if the magnet is not going to the correct program?     
+Then you have to change the magnet program association, which is controlled by your OS.     
+TBD
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?
 Sometimes the series' title is not identical to the one that the *torrent scene* use for that series' episodes.   
 For example, the most popular torrents for the 2017 British TV series *Taboo* are currently labelled *Taboo UK* by the *torrent scene*, to distinguish them from torrents of the unrelated USA 2002 Taboo TV series.   
@@ -58,13 +69,6 @@ Another point of difference is when a series' episode numbering is different fro
 DuckieTV uses a SceneNameExceptions table that selects the torrent naming scheme used during its torrent searches.   
 So if you find that DuckieTV is not using the most popular torrent names for a series, or it's using the s00e00 episode numbering scheme when its torrents are using a dated scheme, then simply post a request on [Reddit](https://www.reddit.com/r/duckietv/).    
 We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV app will fetch the updated table and begin using the new scheme.
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How do I change the program target for a Magnet-Link?
-[tbc]
-![]()    
-
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
