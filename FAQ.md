@@ -7,7 +7,6 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
-[[How do I change the program target for a magnet-link?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-change-the-program-target-for-a-magnet-link]]   
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How do I stop the Auto-Download from downloading fakes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-stop-the-auto-download-from-downloading-fakes]]   
@@ -47,17 +46,6 @@ The most commonly used episode *numbering* scheme in the Anime torrent world is 
 So for any series that Trakt.TV has flagged as *Anime*, DuckieTV will use the absolute episode number in its torrent searches. However if an absolute number is not available for an episode, DuckieTV will default to the regular *SxxExx* season/episode scheme as provided by Trakt.TV.     
 
 If the Anime series *does not fit* this criteria then you will have to search for your episode torrents using the DuckieTV torrent search dialogue.      
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How do I change the program target for a Magnet-Link?
-So you found an episode magnet using DuckieTV's Torrent Search dialogue,    
-![](https://i.imgur.com/wmP1rTh.png)    
-and now you want to send it directly to a streaming capable player instead of downloading it with your default bitTorrent client. How is it done?     
-Well, instead of using the ![](https://i.imgur.com/cWjlA5U.png)*download Magnet* or the ![](https://i.imgur.com/LJ107Mz.png)*Download Torrent* buttons, you use the ![](https://i.imgur.com/o8iRRo3.png)*Magnet Link* button.
-But what if the magnet is not going to the correct program?     
-Then you have to change the magnet program association, which is controlled by your OS.     
-TBD
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
