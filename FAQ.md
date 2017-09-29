@@ -7,8 +7,8 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
-[[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   
-[[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
+[[How do I change the program target for a magnet-link?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-change-the-program-target-for-a-magnet-link]]   
+[[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How do I stop the Auto-Download from downloading fakes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-stop-the-auto-download-from-downloading-fakes]]   
 [[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
@@ -58,6 +58,13 @@ Another point of difference is when a series' episode numbering is different fro
 DuckieTV uses a SceneNameExceptions table that selects the torrent naming scheme used during its torrent searches.   
 So if you find that DuckieTV is not using the most popular torrent names for a series, or it's using the s00e00 episode numbering scheme when its torrents are using a dated scheme, then simply post a request on [Reddit](https://www.reddit.com/r/duckietv/).    
 We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV app will fetch the updated table and begin using the new scheme.
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## How do I change the program target for a Magnet-Link?
+[tbc]
+![]()    
+
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
