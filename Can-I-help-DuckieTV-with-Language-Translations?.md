@@ -19,9 +19,10 @@ We would especially love to have our Japanese, Korean and Swedish files translat
 * Spanish              by Turingoo, iachopolo
 
 Things to keep in mind when doing the translations:
-- Do not change the order in which words appear in any of the lists, such as the AUTOBACKUP, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
-- Do not replace the delimeters in lists, such as commas, upright-bars etc, for example: `AUTOBACKUP": "Never,Daily,Weekly,Monthly"`
-- Maintain any leading or trailing spaces,semi-colons or special symbols within the translations, for example `"No results found for "`     
+- Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUP, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
+- Do not replace the delimeters in lists, such as commas, upright-bars etc, for example, the commas in the autobackup list: `AUTOBACKUP": "Never,Daily,Weekly,Monthly"`
+- Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "`     
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
+- Do not translate any HTML codes, such as `&micro;` and `&nbsp;`
 - Do not translate the HTML tags, for example: `<small>text</small>`
 - and finally, do not translate the language keys, for example: `"SETTINGS/DISPLAY/locale/es_es": "Español (España)",`. They need to be readable in the language that the user is looking for.    
