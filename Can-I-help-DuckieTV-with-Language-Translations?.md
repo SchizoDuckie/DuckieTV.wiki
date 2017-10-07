@@ -10,9 +10,18 @@ We would especially love to have our Japanese, Korean and Swedish files translat
 * Dutch                by Schizoduckie
 * French               by Tra-Vis, kevincaradant
 * German               by rahxam, Stormfighter
+* Greek                by dzogas
 * Italian              by lamaresh, Gabri3l
 * Norwegian            by hexjelly
 * Romanian             by honeybunny from Addic7ed
 * Russian              by galeksandrp
 * Slovenian            by CosmoKramer
 * Spanish              by Turingoo, iachopolo
+
+Things to keep in mind when doing the translations:
+- Do not change the order in which words appear in any of the lists, such as the AUTOBACKUP, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
+- Do not replace the delimeters in lists, such as commas, upright-bars etc, for example: `AUTOBACKUP": "Never,Daily,Weekly,Monthly"`
+- Maintain any leading or trailing spaces,semi-colons or special symbols within the translations, for example `"No results found for "`     
+- Do not translate keywords in braces, for example: `{{itemslength}}`    
+- Do not translate the HTML tags, for example: `<small>text</small>`
+- and finally, do not translate the language keys, for example: `"SETTINGS/DISPLAY/locale/es_es": "Español (España)",`. They need to be readable in the language that the user is looking for.    
