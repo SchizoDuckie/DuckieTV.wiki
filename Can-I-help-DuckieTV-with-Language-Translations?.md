@@ -7,20 +7,20 @@ We would especially love to have our Japanese, Korean and Swedish files translat
 
 ### Languages that have been translated so far:
 * Chinese (simplified) by wck963
-* Dutch                by Schizoduckie
-* French               by Tra-Vis, kevincaradant
-* German               by rahxam, Stormfighter
-* Greek                by dzogas
-* Italian              by lamaresh, Gabri3l
-* Norwegian            by hexjelly
-* Romanian             by honeybunny from Addic7ed
-* Russian              by galeksandrp
-* Slovenian            by CosmoKramer
-* Spanish              by Turingoo, iachopolo
+* Dutch     (0.60)  by Schizoduckie
+* French    (1.1.3) by Tra-Vis, kevincaradant
+* German    (1.1.0) by rahxam, Stormfighter
+* Greek     (1.1.6) by dzogas
+* Italian   (0.90)  by lamaresh, Gabri3l
+* Norwegian (1.1.3) by hexjelly
+* Romanian  (1.1.3) by honeybunny from Addic7ed
+* Russian   (1.1.4) by galeksandrp
+* Slovenian (1.1.0) by CosmoKramer
+* Spanish   (1.1.3) by Turingoo, iachopolo
 
 ### Things to keep in mind when doing the translations:
-- Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUP, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
-- Do not replace the upright-bar `|` delimiter in lists, for example, in the autobackup list: `AUTOBACKUP": "Never|Daily|Weekly|Monthly"`
+- Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUPLIST, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
+- Do not replace the upright-bar `|` delimiter in lists, for example, in the autobackup list: `AUTOBACKUPLIST": "Never|Daily|Weekly|Monthly"`
 - Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "`     
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
 - Do not translate any HTML codes, such as `&micro;` and `&nbsp;`
