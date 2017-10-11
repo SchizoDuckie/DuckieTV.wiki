@@ -3,10 +3,12 @@
 Just click [here](https://github.com/SchizoDuckie/DuckieTV/edit/angular/_locales/en_us.json) to fork DuckieTV's en-us locale to your personal github repository and after editing, save the file as *yourlanguage*_*yourcountry*.json in the same folder.
 Then send a Pull request and we will take care of the rest.
 
-We would especially love to have our Japanese, Korean and Swedish files translated, but translations for any other language will be gratefully accepted.
+We would especially love to have our Japanese, Korean and Swedish files translated, but translations for any other language will be gratefully accepted.     
+
+Even existing translated files need refreshing, because any new keys that are added come with Google Translations so need a human corrections.     
 
 ### Languages that have been translated so far:
-* Chinese (simplified) by wck963
+* Chinese   (1.1.5) by wck963
 * Dutch     (0.60)  by Schizoduckie
 * French    (1.1.3) by Tra-Vis, kevincaradant
 * German    (1.1.0) by rahxam, Stormfighter
