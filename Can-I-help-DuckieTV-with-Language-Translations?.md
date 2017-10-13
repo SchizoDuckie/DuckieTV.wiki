@@ -5,7 +5,7 @@ Then send a Pull request and we will take care of the rest.
 
 We would especially love to have our Japanese, Korean and Swedish files translated, but translations for any other language will be gratefully accepted.     
 
-Even existing translated files need refreshing, because any new keys that are added come with Google Translations so need a human corrections.     
+Even existing translated files need refreshing occasionally, because when adding new keys we use *Google Translate*, so they are likely to need human corrections.     
 
 ### Languages that have been translated so far:
 * Chinese   (1.1.5) by wck963
@@ -27,4 +27,4 @@ Even existing translated files need refreshing, because any new keys that are ad
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
 - Do not translate any HTML codes, such as `&micro;` and `&nbsp;`
 - Do not translate the HTML tags, for example: `<small>text</small>`
-- and finally, do not translate the language keys, for example: `"SETTINGS/DISPLAY/locale/es_es": "Español (España)",`. They need to be readable in the language that the user is looking for.    
+- and finally, do not translate the language keys, for example: `"SETTINGS/DISPLAY/locale/es_es": "Español (España)",`. They need to be readable in the language that the user is looking for.
