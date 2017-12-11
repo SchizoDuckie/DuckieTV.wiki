@@ -60,6 +60,7 @@ Please note that being connected is not a guarantee that everything is operation
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV &micro;Torrent Web UI Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you previously changed) again.
+- If you are running &micro;Torrent on the same computer as DuckieTV and you are using `localhost` as the IP address, then try switching to `127.0.0.1` instead. Some systems cannot resolve localhost, and 127.0.0.1 is the same end address.     
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV &micro;Torrent Web UI icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV**. To shut down &micro;Torrent properly, **do not use the Window Close X** button, (circled in yellow in the image below), but use the **File** menu and select **Exit**. 
 ![](http://i.imgur.com/3aMVS5f.png)
