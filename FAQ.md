@@ -18,6 +18,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
+[[What does DuckieTV's Trakt.TV sync update?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#what-does-the-duckietv-trakttv-sync-update]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
@@ -114,6 +115,15 @@ If it looks like this: `#127.0.0.1   localhost` then remove the `#`
 If there is an entry like: `::  localhost` then comment it out to look like this `#::  localhost`      
 - If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
 ![](http://i.imgur.com/bEt1ktn.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## What does the DuckieTV Trakt.TV sync update?
+The DuckieTV's Trakt.TV sync option so far does the following:
+
+When a DuckieTV episode is marked as watched/not-watched, an episode *history record* is sent to your Trakt.TV account.    
+When a DuckieTV episode is marked as downloaded/not-downloaded, the episode is *added to*/*delete from* your Trakt.TV episode collection.     
+The sync is a push only to Trakt.TV, any changes you make to your Trakt.TV account online are not automatically sent back to DuckieTV. 
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
