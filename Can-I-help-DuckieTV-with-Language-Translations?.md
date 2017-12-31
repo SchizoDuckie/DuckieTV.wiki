@@ -19,6 +19,7 @@ Even existing translated files need refreshing occasionally, because when adding
 * Russian   (1.1.4) by galeksandrp
 * Slovenian (1.1.0) by CosmoKramer
 * Spanish   (1.1.3) by Turingoo, iachopolo
+* Turkish   (1.1.6) by ismailkarsli
 
 ### Things to keep in mind when doing the translations:
 - Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUPLIST, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
