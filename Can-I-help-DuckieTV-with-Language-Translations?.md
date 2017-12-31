@@ -23,7 +23,7 @@ Even existing translated files need refreshing occasionally, because when adding
 ### Things to keep in mind when doing the translations:
 - Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUPLIST, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
 - Do not replace the upright-bar `|` delimiter in lists, for example, in the autobackup list: `AUTOBACKUPLIST": "Never|Daily|Weekly|Monthly"`
-- Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "`     
+- Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "` or *New Line* in `"filest line \n second line"`     
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
 - Do not translate any HTML codes, such as `&micro;` and `&nbsp;`
 - Do not translate the HTML tags, for example: `<small>text</small>`
