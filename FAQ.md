@@ -71,7 +71,9 @@ For Torrent Clients that support this (currently BiglyBT, Deluge, qBittorrent 3.
    At the bottom you will find the *Torrent Download Path* section. Enter the full download path in the box provided. There is no validation, so make sure the path is valid for the platform you are targeting.    
    To remove a previously saved Download Path just clear the box and save.
 ![](http://i.imgur.com/ZVNWFm3.png)
-**NOTE** if using qBitTorrent, set the *Default Torrent Management Mode* to **manual** or it will ignore the download path set by DuckieTV and use its default download path.
+
+
+**NOTE** if using qBitTorrent, set the *Default Torrent Management Mode* to **manual** otherwise it will continue to use its default download path.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
