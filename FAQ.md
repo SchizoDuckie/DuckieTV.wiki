@@ -73,7 +73,11 @@ For Torrent Clients that support this (currently BiglyBT, Deluge, qBittorrent 3.
 ![](http://i.imgur.com/ZVNWFm3.png)
 
 
-**NOTE** if using qBitTorrent, set the *Default Torrent Management Mode* to **manual** otherwise it will continue to use its default download path.
+### NOTES
+
+- if using qBitTorrent, set the *Default Torrent Management Mode* to **manual** otherwise it will continue to use its default download path.
+- Make sure that the *Torrent Parameters* setting is **disabled**. Otherwise your download paths will not be used.
+![](https://i.imgur.com/o8WeoM0.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
