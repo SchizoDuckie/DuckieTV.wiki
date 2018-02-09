@@ -65,6 +65,12 @@ Please note that being connected is not a guarantee that everything is operation
 - If the connection is still not established, try closing both **&micro;Torrent** and **DuckieTV**. To shut down &micro;Torrent properly, **do not use the Window Close X** button, (circled in yellow in the image below), but use the **File** menu and select **Exit**. 
 ![](http://i.imgur.com/3aMVS5f.png)
   After starting them up again, click on the **DuckieTV &micro;Torrent Web UI icon** to try establishing a connection.
-- Still not connected? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not connected? See if you can connect and login to the &micro;Torrent WEBUI directly via your Browser. for example, 
+at the address box paste `http://localhost:8080\gui` and press enter.
+![](https://i.imgur.com/eglFe4L.png)
+  You should get the Login challenge followed by the &micro;Torrent torrent page if successful.
+![](https://i.imgur.com/puNQ3mb.png)
+  If this does not work then you know the problem is with your &micro;Torrent setup or with some system setup, such as firewall or antivirus or network or something.
+- If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
