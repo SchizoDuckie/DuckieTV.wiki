@@ -62,6 +62,12 @@ Please note that being connected is not a guarantee that everything is operation
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Transmission icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **Transmission** and **DuckieTV** and starting them up again. Then click on the **DuckieTV Transmission icon** to try establishing a connection.
 - Connected but not working? Did you wipe the *Base Path* (known as *Key* on 1.1.3) from **/transmission/rpc** or change it to something else? Note that this field is not a folder (directory), so unless you are using a seedbox whose documentation requires a change, leave it as **/transmission/rpc**.
-- Still not working? If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Still not connected? See if you can connect and login to the Transmission WEBUI directly via your Browser. for example, 
+at the address box paste `http://localhost:9091` and press enter.
+![](https://i.imgur.com/tj6z76a.png)
+  You should get the Login challenge followed by the Transmission torrent page if successful.
+![](https://i.imgur.com/DT8um4w.png)
+  If this does not work then you know the problem is with your Transmission setup or with some system setup, such as firewall or antivirus or network or something.
+- If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
