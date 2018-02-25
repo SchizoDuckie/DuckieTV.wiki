@@ -1,5 +1,12 @@
 This is a step by step guide on how to set up **DuckieTV** to connect with the **API** of **&micro;Torrent**.
 
+***
+## ALERT
+DuckieTV can only connect to &micro;Torrent up to version **3.5.1** via this API interface. Versions newer than this will no longer connect due to security changes the utorrent team have made.     
+To connect to **3.5.3 and newer**, use the DuckietV WEBUI integration. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
+
+***
+
 **Note:** DuckieTV can only connect with the API of the ![](http://i.imgur.com/G5EOTeN.png)**Windows** version of &micro;Torrent.    
 Tests performed on other platform's &micro;Torrent (![](http://i.imgur.com/mntPFcL.png)OSX, ![](http://i.imgur.com/Tm3GZN1.png)Linux, ![](http://i.imgur.com/5UwmRVR.png)Android) have been unsuccessful so far. Sorry.
 
@@ -10,7 +17,7 @@ But don't despair. If you are using ![](http://i.imgur.com/mntPFcL.png)OSX, ![](
 This guide is based on my **Windows 7** platform, but it should hold true across the other Windows platforms (more or less).
 
 ### Pre requisites:
-&micro;Torrent **3.3.0** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
+&micro;Torrent **3.3.0 to 3.5.1**. ~~[Get the latest version at the official download site here](https://www.utorrent.com/)~~
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
