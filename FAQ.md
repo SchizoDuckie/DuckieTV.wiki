@@ -67,11 +67,12 @@ For Torrent Clients that support this (currently **BiglyBT, Deluge, qBittorrent 
 **Note**: DuckieTV will not display the download path setting if it is not actively connected to the torrent client.     
 - For DuckieTV **Standalone** with **local** torrent hosts:    
    At the bottom you will find the *Torrent Download Path* section. Click on the *Choose File* button and select a folder path. Click *OK* then *Save*.    
-   To remove a previously saved Download Path use the *Clear* button then *Save*.
+   To remove a previously saved Download Path setting use the *Clear* button then *Save*.
 ![](http://i.imgur.com/59cCwLO.png)    
 - For DuckieTV **Standalone** with **remote** torrent hosts, and for DuckieTV on **Chrome Browser**:    
    At the bottom you will find the *Torrent Download Path* section. Enter the full download path in the box provided. There is no validation, so make sure the path is valid for the platform you are targeting.    
-   To remove a previously saved Download Path just clear the box and save.
+   To remove a previously saved Download Path setting just clear the box and save.     
+**Note** You must ensure that the folders in the path have been created or it is likely that the torrent client will not use that path and select its default path instead.      
 ![](http://i.imgur.com/ZVNWFm3.png)
 
 
