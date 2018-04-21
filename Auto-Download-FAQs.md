@@ -42,6 +42,8 @@ To get started using the Auto-Download Service on DuckieTV you should review and
 The preferred *Search Provider* that the Auto-Download Service will use to search for torrents is found on the *Settings, Torrent Search Engines* side panel.    
 ![](http://i.imgur.com/MNffxA9.png)
 
+**Note:** The ADS can currently only use the *Default Search Provider* as its torrent search engine. And you can optionally [[specify an alternate SE for each series individually|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#custom-series-torrent-search-parameters]]. But the ADS is currently not able to sequentially use multiple SE until it finds a torrent.  The option in *Settings > Torrent Search Engines > Torrent Dialogue Multiple SE* applies only to the manual *Torrent Search* **dialogue**, for now.
+
 ### Min. Seeders Required
 Use this setting to stop the Auto-Download service from fetching torrents which have less Seeders available than preferred. Well-seeded torrents generally download faster.    
 The Default is 50 seeders.    
