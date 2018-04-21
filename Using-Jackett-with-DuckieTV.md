@@ -126,6 +126,18 @@ Here is an example of how to create an *aggregate* DuckieTV SE:
   ![](http://i.imgur.com/q9uD6DN.png)
 - (10) That's it. Enjoy!
 
+If you are connecting the Jackett Indexer **1337x** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
+- (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
+- (2) change the *Download Link* from *magnet* to *iTorrents.org*
+- (3) click the *Okay* button to save your change.
+  ![](https://i.imgur.com/AYqTZaT.png)
+
+If you are connecting the Jackett Indexer **ETTV** to DuckieTV, then you will need to set the *Download Link* to *eTorrent.click*.
+- (1) access your Jackett Dashboard and click the *wrench* icon to edit your ETTV indexer
+- (2) change the *Download Link* from *magnet* to *eTorrent.click*
+- (3) click the *Okay* button to save your change.
+  ![](https://i.imgur.com/m9LmKrE.png)
+
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 - If there are any errors with this presentation, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
