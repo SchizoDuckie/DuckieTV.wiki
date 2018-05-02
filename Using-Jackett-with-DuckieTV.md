@@ -142,7 +142,13 @@ If you are connecting the Jackett Indexer **LimeTorrents** to DuckieTV, then you
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your LimeTorrents indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
-  ![](https://i.imgur.com/i1yliyG.png)
+  ![](https://i.imgur.com/tPMe86m.png)
+
+If you are connecting the Jackett Indexer **TorrentDownloads** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
+- (1) access your Jackett Dashboard and click the *wrench* icon to edit your TorrentDownloads indexer
+- (2) change the *Download Link* from *magnet* to *iTorrents.org*
+- (3) click the *Okay* button to save your change.
+  ![](https://i.imgur.com/IXA3yHd.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
