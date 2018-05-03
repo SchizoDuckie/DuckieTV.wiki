@@ -9,6 +9,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
+[[How do I set the quality for an individual series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-quality-for-just-an-individual-series]]   
 [[How do I stop the Auto-Download from downloading fakes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-stop-the-auto-download-from-downloading-fakes]]   
 [[How to connect with a Deluge Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-deluge-seedbox]]   
 [[How to connect with a ruTorrent Seedbox?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-to-connect-with-a-rutorrent-seedbox]]   
@@ -84,6 +85,18 @@ For Torrent Clients that support this (currently **BiglyBT, Deluge, qBittorrent 
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## How do I set the quality for an individual series?
+If you want to set a particular series to some other quality than the default preferred quality, say 1080p instead of 720p for example, you can do this using the series settings panel.  
+- navigate to the series in question and click on the *settings* button    
+![](https://i.imgur.com/ax97kwx.png)    
+- or   
+![](https://i.imgur.com/lmxzzMF.png)
+- and load your preferred series quality for this show in the *custom search string* box,    
+- turn **on** the check box for *do not use the preferred quality for this show*,    
+- and then click *save*.   
+![](https://i.imgur.com/yGlwoHq.png)    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
 ## How do I stop the Auto-Download from downloading fakes?
 Unfortunately DuckieTV cannot examine the content of the torrents to determine what files are within.   
 The only parameters that are fetched by the search engines are the torrent name, seeders and leeches count, file size, and the magnet/torrent and details links. These are the details that are available on most torrent sites from the general search-results page.    
