@@ -96,7 +96,8 @@ If you want to set a particular series to some other quality than the default pr
 - and then click *save*.   
 ![](https://i.imgur.com/yGlwoHq.png)    
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## How do I stop the Auto-Download from downloading fakes?
 Unfortunately DuckieTV cannot examine the content of the torrents to determine what files are within.   
 The only parameters that are fetched by the search engines are the torrent name, seeders and leeches count, file size, and the magnet/torrent and details links. These are the details that are available on most torrent sites from the general search-results page.    
