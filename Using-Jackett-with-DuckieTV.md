@@ -12,6 +12,7 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 [[Disabling a DuckieTV Jackett Engine|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#disabling-a-duckietv-jackett-engine]]   
 [[Removing a DuckieTV Jackett Engine|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#removing-a-duckietv-jackett-engine]]   
 [[Jackett Tips and Tricks|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#jackett-tips-and-tricks]]   
+[[DuckieTV Jackett problems and solutions|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#duckietv-jackett-problems-and-solutions]]   
 ***
 ### Pre requisites:   
 Jackett **0.8.136.0** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)   
@@ -126,24 +127,41 @@ Here is an example of how to create an *aggregate* DuckieTV SE:
   ![](http://i.imgur.com/q9uD6DN.png)
 - (10) That's it. Enjoy!
 
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
+***
+### DuckieTV Jackett problems and solutions
+There are some Jackett indexers that can cause DuckieTV problems.     
+As you may know, Jackett essentially scrapes the HTML from the indexers' site's search results page, and returns to DuckieTV a list of torrents, their download links, and other details.     
+Those indexers' sites that present the torrent download links on their main search results page usually work 100% reliably with DuckieTV so far.     
+But indexers that require Jackett has to navigate to a secondary torrents-details page to provide a download link can sometimes cause DuckieTV issues, such as the download link not being resolved when DuckieTV tries to pass it to the connected torrent client for processing.      
+Fortunately, most indexers of this type can be amended to provide a working download link, and below are a list of such indexers:      
+[[1337x|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#1337x]]   
+[[ETTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#ETTV]]   
+[[LimeTorrents|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#LimeTorrents]]   
+[[TorrentDownloads|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#TorrentDownloads]]   
+
+### 1337x
 If you are connecting the Jackett Indexer **1337x** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/AYqTZaT.png)
 
+### ETTV
 If you are connecting the Jackett Indexer **ETTV** to DuckieTV, then you will need to set the *Download Link* to *eTorrent.click*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your ETTV indexer
 - (2) change the *Download Link* from *magnet* to *eTorrent.click*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/m9LmKrE.png)
 
+### LimeTorrents
 If you are connecting the Jackett Indexer **LimeTorrents** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your LimeTorrents indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/tPMe86m.png)
 
+### TorrentDownloads
 If you are connecting the Jackett Indexer **TorrentDownloads** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your TorrentDownloads indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
