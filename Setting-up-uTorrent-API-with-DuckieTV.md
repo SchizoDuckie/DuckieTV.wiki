@@ -2,8 +2,8 @@ This is a step by step guide on how to set up **DuckieTV** to connect with the *
 
 ***
 ## ALERT
-As of &micro;Torrent version **3.5.3** DuckieTV can no longer connect via this API interface because of security changes that the BitTorrent team have made.      
-To connect to **3.5.3 and newer**, use the DuckieTV WEBUI integration. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
+As of &micro;Torrent version **3.5.3** DuckieTV can no longer connect via this API interface by default. You will first have to enable port 10000 on the WEBUI settings page, because of security changes that the BitTorrent team have made.      
+Or you could switch to using the DuckieTV WEBUI integration. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
 
 ***
 
@@ -17,15 +17,34 @@ But don't despair. If you are using ![](http://i.imgur.com/mntPFcL.png)OSX, ![](
 This guide is based on my **Windows 7** platform, but it should hold true across the other Windows platforms (more or less).
 
 ### Pre requisites:
-Windows &micro;Torrent **3.3.0 to 3.5.1**. ~~[Get the latest version at the official download site here](https://www.utorrent.com/)~~
+Windows &micro;Torrent **3.3.0** or newer. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
 DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 ### Documents
 Support for uTorrent can be found at http://help.utorrent.com/    
 ***
-### configure &micro;Torrent
+### configure &micro;Torrent 3.3.0 to 3.5.2
 - there is no special configuration required. Once you have installed **&micro;Torrent**, start it up.
+
+### configure &micro;Torrent 3.5.3 and newer
+- Click on the **Options** menu entry and select **Preferences**    
+![](http://i.imgur.com/nwYP02z.png)
+
+- Now click on **Advanced** to expand the list    
+![](http://i.imgur.com/Rn9nUqG.png)
+
+- And then click on **Web UI** to bring up its configuration panel    
+![](http://i.imgur.com/BZfxEfw.png)
+
+- Click on the **Enable Web UI** check box   
+![](https://i.imgur.com/LyQDmvG.png)
+
+- Next, enable the **Alternative Listening Port** by clicking on the check box, and set the port to **10000**.    
+![](https://i.imgur.com/gVueEKQ.png)
+
+- Now click on the **Apply** and **OK** buttons to save your settings.    
+![](https://i.imgur.com/JTFfo2U.png)
 
 Start up **DuckieTV** and
 ### connect DuckieTV with &micro;Torrent.
