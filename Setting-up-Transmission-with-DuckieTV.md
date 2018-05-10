@@ -58,7 +58,7 @@ If all went well, you should see a green dot next to the **Transmission Icon** o
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
 
 ### Problems?
-- if you find that the progress bar during downloads is not displaying between 0 and 100%, then un-check the *%x100* check box.     
+- If you find that the progress bar during downloads is not displaying between 0 and 100%, then un-check the *%x100* check box and press the *Test and Save* button.     
 ![](http://i.imgur.com/AKDmLpm.png)
 - Did you get the *username* or *password* on the DuckieTV Transmission Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you previously changed) again.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Transmission icon** on the left. This will retry the connection attempt.
