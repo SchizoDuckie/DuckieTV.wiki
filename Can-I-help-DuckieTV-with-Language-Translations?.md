@@ -27,5 +27,5 @@ Even existing translated files need refreshing occasionally, because when adding
 - Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "` or the *New Line* `\n` in the following example `"first line \n second line"`     
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
 - Do not translate any HTML codes, such as `&micro;` and `&nbsp;`
-- Do not translate the HTML tags, for example: `<small>text</small>`
+- Do not translate the HTML tags, for example the tag *small* in the following: `<small>text</small>`
 - and finally, do not translate the language keys, for example: `"SETTINGS/DISPLAY/locale/es_es": "Español (España)",`. They need to be readable in the language that the user is looking for.
