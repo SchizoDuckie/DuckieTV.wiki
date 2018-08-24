@@ -2,7 +2,7 @@ This is a step by step guide on how to set up **DuckieTV** to connect with the *
 
 ***
 ## ALERT
-As of &micro;Torrent version **3.5.3** DuckieTV can no longer connect via this API by default. You will first have to enable port 10000 on the WEBUI settings page, because of security changes that the BitTorrent team have made.      
+As of &micro;Torrent version **3.5.3** DuckieTV can no longer connect via this API by default. You will first have to enable port 10000 on your &micro;Torrent app's WEBUI settings page, because of security changes that the BitTorrent team have made.      
 Or you could switch to using the DuckieTV WEBUI integration. [Read this guide](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV).
 
 ***
