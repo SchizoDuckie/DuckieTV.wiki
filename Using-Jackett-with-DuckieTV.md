@@ -135,7 +135,9 @@ There are some Jackett indexers that can cause DuckieTV problems.
 As you may know, Jackett essentially scrapes the HTML from the indexers' site's search results page, and returns to DuckieTV a list of torrents, their download links, and other details.     
 Those indexers' sites that present the torrent download links on their main search results page usually work 100% reliably with DuckieTV so far.     
 But indexers that require Jackett to navigate to a secondary torrents-details page to provide a magnet download link can sometimes cause DuckieTV issues, such as the download link not being resolved when DuckieTV tries to pass it to its  connected torrent client for processing.      
-
+****
+**Note: the following may become obsolete at any time as Jackett regalarly improve their code.**
+****
 Fortunately, most indexers of this type can be amended to provide a working download link, and below are a list of indexers that have already been adjusted to work with DuckieTV, once you change the Jackett Indexers' config:      
 [[1337x|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#1337x]]   
 [[ETTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#ettv]]   
@@ -145,28 +147,28 @@ Fortunately, most indexers of this type can be amended to provide a working down
 Should you find any Jackett Indexers that do not appear to be able to pass a torrent to DuckieTV, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new) and we may be able to amend the indexer on Jackett to provide a working torrent download link for DuckieTV.
 
 ### 1337x
-If you are connecting the Jackett Indexer **1337x** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
+If you are connecting the Jackett Indexer **1337x** to DuckieTV, then you may need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/AYqTZaT.png)
 
 ### ETTV
-If you are connecting the Jackett Indexer **ETTV** to DuckieTV, then you will need to set the *Download Link* to *eTorrent.click*.
+If you are connecting the Jackett Indexer **ETTV** to DuckieTV, then you may need to set the *Download Link* to *eTorrent.click*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your ETTV indexer
 - (2) change the *Download Link* from *magnet* to *eTorrent.click*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/m9LmKrE.png)
 
 ### LimeTorrents
-If you are connecting the Jackett Indexer **LimeTorrents** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
+If you are connecting the Jackett Indexer **LimeTorrents** to DuckieTV, then you may need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your LimeTorrents indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/tPMe86m.png)
 
 ### TorrentDownloads
-If you are connecting the Jackett Indexer **TorrentDownloads** to DuckieTV, then you will need to set the *Download Link* to *iTorrents.org*.
+If you are connecting the Jackett Indexer **TorrentDownloads** to DuckieTV, then you may need to set the *Download Link* to *iTorrents.org*.
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your TorrentDownloads indexer
 - (2) change the *Download Link* from *magnet* to *iTorrents.org*
 - (3) click the *Okay* button to save your change.
