@@ -4,6 +4,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 
 [[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-duckietv-search-for-anime-torrents]]    
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F]]    
+[[How do I authorise DuckieTV to sync to TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-authorise-duckietv-to-sync-to-trakttv]]   
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
@@ -25,6 +26,24 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
+***
+## How do I authorise DuckieTV to sync to TraktTV?
+To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to use your Trakt.TV account.    
+
+- navigate to the TraktTV settings panel and **click** on the *Authorise* button    
+![](https://i.imgur.com/fn3i74v.jpg)    
+- which should start a Browser page to login to Trakt.TV (using your system default browser)    
+    so enter your Trakt.TV account *username* and *password* and **click** on the *Signin* button    
+![](https://i.imgur.com/JAzbQ62.jpg)    
+- once you complete the Trakt.TV login, the Trakt.TV web site should present you with a PIN popup.    
+    **select** the *PIN* and **copy** it to your *clipboard*    
+![](https://i.imgur.com/qAnFO1d.jpg)    
+- **paste** you *PIN* in the Trakt.TV PIN box and **click** on the *login to Trakt.TV* button.    
+![](https://i.imgur.com/wLGe4AG.jpg)    
+- you are now authorised.    
+![](https://i.imgur.com/lwkBqoQ.jpg)    
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## Can DuckieTV search for Anime torrents?
 
@@ -95,19 +114,6 @@ If you want to set a particular series to some other quality than the default pr
 - turn **on** the check box for *do not use the preferred quality for this show*,    
 - and then click *save*.   
 ![](https://i.imgur.com/yGlwoHq.png)    
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## How do I stop the Auto-Download from downloading fakes?
-Unfortunately DuckieTV cannot examine the content of the torrents to determine what files are within.   
-The only parameters that are fetched by the search engines are the torrent name, seeders and leeches count, file size, and the magnet/torrent and details links. These are the details that are available on most torrent sites from the general search-results page.    
-
-If you are using the auto download to fetch torrents, then there are several ways you can try to minimise the chances of downloading a fake.    
-- Bump your *seeders* threshold higher. Fakes don't usually have a high seeders count.
-- add an hour or more to the *delay time*, so you give the moderators time to remove the fakes.
-- add *include keywords* for the release groups that are reliable, they tag their group to their torrent names.
-- add *ignore keywords* for torrent names whose tags almost always provide fakes.
-- use a *search engine* that posts verified torrents only, such as RARBG for instance.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
