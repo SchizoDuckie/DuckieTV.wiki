@@ -31,7 +31,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to use your Trakt.TV account.    
 
 - navigate to the TraktTV settings panel and **click** on the *Authorise* button    
-![](https://i.imgur.com/fn3i74v.jpg)    
+![](https://i.imgur.com/zuG0EUE.png)    
 - which should start a Browser page to login to Trakt.TV (using your system default browser)    
     so enter your Trakt.TV account *username* and *password* and **click** on the *Signin* button    
 ![](https://i.imgur.com/JAzbQ62.jpg)    
@@ -43,7 +43,7 @@ To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to us
 - you are now authorised.    
 ![](https://i.imgur.com/lwkBqoQ.jpg)    
 ### Problems?
-If for some reason you are not redirected to your browser for login to Trakt.TV, or if after login you are not presented with a PIN popup, then try using https://trakt.tv/pin/948 on your browser directly instead.       
+If for some reason you are not redirected to your browser for login to Trakt.TV, or if after login you are not presented with a PIN popup, then try using https://trakt.tv/pin/948 on your browser directly instead. If it does not present the PIN popup then check your browser *content settings* for *popup and redirect* blocking settings that prevent popups, or if you are using an AD Blocker extensions then set an exception for Trakt.tv.      
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## Can DuckieTV search for Anime torrents?
