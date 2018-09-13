@@ -32,7 +32,7 @@ To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to us
 
 - navigate to the TraktTV settings panel and **click** on the *Authorise* button    
 ![](https://i.imgur.com/zuG0EUE.png)    
-- which should start a Browser page to login to Trakt.TV (using your system default browser)    
+- which should start a Trakt.TV login page on your system's default web Browser)    
     so enter your Trakt.TV account *username* and *password* and **click** on the *Signin* button    
 ![](https://i.imgur.com/JAzbQ62.jpg)    
 - once you complete the Trakt.TV login, the Trakt.TV web site should present you with a PIN popup.    
