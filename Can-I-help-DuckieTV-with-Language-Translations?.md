@@ -17,6 +17,7 @@ Even existing translated files need refreshing occasionally, because when adding
 * Norwegian (1.1.3) by hexjelly
 * Romanian  (1.1.3) by honeybunny from Addic7ed
 * Russian   (1.1.4) by galeksandrp
+* Slovak    (1.1.6) by vetr0lam
 * Slovenian (1.1.0) by CosmoKramer
 * Spanish   (1.1.3) by Turingoo, iachopolo
 * Turkish   (1.1.6) by ismailkarsli
