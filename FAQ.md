@@ -119,7 +119,7 @@ If you want to set a particular series to some other quality than the default pr
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## How to connect with a Deluge Seedbox?
-Read [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV) to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Username** and **Password**.    
+Read [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV) to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Password**.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
