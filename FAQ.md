@@ -133,8 +133,8 @@ You should see activity as the ruTorrent WEB UI polls the rTorrent server for up
 Click on one of the entries and take a look at the header. you should see the full path used to access the rTorrent command.    
 This picture should help give you the general idea    
 ![](http://i.imgur.com/tbwFd3c.png)    
-So if for example, you are using a Seedbox from *online.net*, you might see something like: `http://sd-xxxxx.dedibox.fr/rutorrent/RPC2/`    
-So in your DuckieTV *rTorrent Integration* panel, you would enter the **address** as `http://sd-xxxxx.dedibox.fr`, and the **Base Path** as `/rutorrent/RPC2/`.
+So if for example, you are using a Seedbox from *online.net*, you might see something like: `http://sd-xxxxx.dedibox.fr/rutorrent/RPC2`    
+So in your DuckieTV *rTorrent Integration* panel, you would enter the **address** as `http://sd-xxxxx.dedibox.fr`, and the **Base Path** as `/rutorrent/RPC2`.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
