@@ -21,6 +21,9 @@ Once you have installed and started **qBitTorrent**, we can
 - Enable the Web UI Interface by clicking the **check-box** and enter a **Username** and **Password**    
 ![](http://i.imgur.com/c6YkD5J.png)
 
+- if you are using qBt **4.1+** then you need to un-check the **Enable Cross-Site Request Forgery (CSRF) protection** checkbox   
+![](https://i.imgur.com/GVA5igo.png)
+
 - Click the **Apply** and **OK** buttons    
 ![](http://i.imgur.com/yX22iRc.png)
 
