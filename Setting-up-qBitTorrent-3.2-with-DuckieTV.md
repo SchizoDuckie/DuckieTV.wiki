@@ -11,7 +11,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 The wiki for qBt can be found at https://github.com/qbittorrent/qBittorrent/wiki      
 ***
 Once you have installed and started **qBitTorrent**, we can   
-### access the Web Ui configuration page.
+### access the Web UI configuration page.
 - Click on the **Tools** menu, and select the **Options** entry    
 ![](http://i.imgur.com/bXbWH7l.png)
 
@@ -21,7 +21,7 @@ Once you have installed and started **qBitTorrent**, we can
 - Enable the Web UI Interface by clicking the **check-box** and enter a **Username** and **Password**    
 ![](http://i.imgur.com/c6YkD5J.png)
 
-- if you are using qBt **4.1+** then you need to un-check the **Enable Cross-Site Request Forgery (CSRF) protection** checkbox   
+- if you are using qBt **4.1 or newer** then you need to un-check the **Enable Cross-Site Request Forgery (CSRF) protection** checkbox   
 ![](https://i.imgur.com/GVA5igo.png)
 
 - Click the **Apply** and **OK** buttons    
@@ -58,6 +58,8 @@ Please note that being connected is not a guarantee that everything is operation
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV qBitTorrent 3.2+ Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
+- If you are using qBt 4.1 or newer, did you remember to un-check the **enable Cross-Site Request Forgery Protection** check-box on the qBt app, Options, WEB UI configuration panel?
+![](https://i.imgur.com/GVA5igo.png)
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 3.2+ icon** on the left. This will retry the connection attempt.
 - If the connection is still not established, try closing both **qBitTorrent 3.2+** and **DuckieTV** and starting them up again. Then click on the **DuckieTV qBitTorrent 3.2+ icon** to try establishing a connection.
 - Still not connected? See if you can connect and login to the qBitTorrent 3.2+ WEBUI directly via your Browser. for example, 
