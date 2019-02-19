@@ -4,6 +4,11 @@ This guide is based on my installation on a **Ubuntu 16.10** platform, but this 
 ### Pre requisites:
 Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
 
+******
+# ALERT
+Ktorrent **5** does not include a webui plugin. So Ktorrent 4.3.1 is currently the only version to connect with DuckieTV.
+******
+
 DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 ### Documents
