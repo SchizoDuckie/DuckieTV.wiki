@@ -8,6 +8,22 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 ### Documents
 The rTorrent wiki can be found at https://github.com/rakshasa/rtorrent/wiki     
 ***
+As an example, using scgi for apache2, you will want to add the following two lines at the bottom of the `~/.rtorrent.rc` file
+```
+scgi_port = 127.0.0.1:5000
+xmlrpc_dialect=i8
+```
+and install and enable the sgci module
+```
+sudo apt-get install libapache2-mod-scgi
+sudo a2enmod scgi
+```
+and add the following line at the near-end of the document, just **before** the line that says `</VirtualHost>` in the config file found in the `/etc/apache2/sites-available` folder
+```
+SCGIMount /RPC2 127.0.0.1:5000
+```
+and reboot.
+
 Once you have installed, configured and started **rTorrent**, we need to start up **DuckieTV** and
 ### configure the DuckieTV rTorrent Integration.
 - Start up DuckieTV and click on the **Settings** Icon    
