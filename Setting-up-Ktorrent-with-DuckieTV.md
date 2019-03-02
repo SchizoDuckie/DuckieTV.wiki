@@ -2,7 +2,7 @@ This is a step by step guide on how to set up **Ktorrent** with DuckieTV.
 This guide is based on my installation on a **Ubuntu 16.10** platform, but this guide should hold true across the other platforms (more or less).
 
 ### Pre requisites:
-Ktorrent **4.3.1** *or newer*. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
+Ktorrent **4.3.1** ~~*or newer*~~. Install Ktorrent by using `sudo apt install ktorrent` from a linux terminal.
 
 ******
 # ALERT
