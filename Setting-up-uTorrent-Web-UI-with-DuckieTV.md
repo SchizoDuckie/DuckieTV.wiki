@@ -2,7 +2,7 @@ This is a step by step guide on how to set up **&micro;Torrent Web UI** with **D
 This guide is based on my installation on a **Windows 7** platform of **&micro;Torrent**, but this guide should hold true across the other platforms (more or less).
 
 ### Pre requisites:
-&micro;Torrent **3.4.2** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
+&micro;Torrent **2.2.1** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
