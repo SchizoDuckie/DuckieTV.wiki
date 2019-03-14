@@ -164,7 +164,7 @@ To switch the Jackett Indexer **ArenaBG** to the alternate *Download Link* do th
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your ArenaBG indexer
 - (2) change the *Download Link* from *magnet* to *.torrent*
 - (3) click the *Okay* button to save your change.
-  ![](https://i.imgur.com/m9LmKrE.png)
+  ![](https://i.imgur.com/5yUQcMK.png)
 
 ### LimeTorrents
 To switch the Jackett Indexer **LimeTorrents** to the alternate *Download Link* do the following:      
