@@ -24,7 +24,7 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 ### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
 - ![](http://i.imgur.com/G5EOTeN.png)**Windows** Visit [installation on windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
-- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on linux](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-linux)
+- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on linux amdx64](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-amdx64) or [linux armv7+](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-armv7-or-above)
 - ![](http://i.imgur.com/mntPFcL.png)**osX** Visit [installation on osX](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-macos)
 - ![](http://i.imgur.com/5UwmRVR.png)**Android** *sorry, not currently supported*
 
