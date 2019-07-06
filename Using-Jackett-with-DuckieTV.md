@@ -148,7 +148,7 @@ If you need other Jackett Indexers modified to provide an alternate download lin
 ### 1337x
 To switch the Jackett Indexer **1337x** to the alternate *Download Link* do the following:     
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
-- (2) change the *Download Link* from *magnet* to *iTorrents.org*
+- (2) change the *Download Link* from *magnet* to any one of *iTorrents.org*, *Torrage.info* or *BTcache.me*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/AYqTZaT.png)
 
