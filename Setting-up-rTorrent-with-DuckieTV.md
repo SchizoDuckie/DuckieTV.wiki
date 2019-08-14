@@ -8,10 +8,11 @@ DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download 
 ### Documents
 The rTorrent wiki can be found at https://github.com/rakshasa/rtorrent/wiki     
 ***
-As an example, using scgi for apache2, you will want to add the following two lines at the bottom of the `~/.rtorrent.rc` file
+As an example, using scgi for apache2, you will want to add the following lines at the bottom of the `~/.rtorrent.rc` file
 ```
-scgi_port = 127.0.0.1:5000
-xmlrpc_dialect=i8
+# scgi for /rpc2
+network.scgi.open_port = 127.0.0.1:5000
+network.xmlrpc.dialect.set = i8
 ```
 and install and enable the sgci module
 ```
