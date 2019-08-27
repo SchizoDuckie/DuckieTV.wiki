@@ -14,3 +14,4 @@ Guides for setting up various torrent clients to work with DuckieTV.
   * [API](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-API-with-DuckieTV)
   * [Web UI](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-uTorrent-Web-UI-with-DuckieTV)
 * [Vuze](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-with-DuckieTV)
+* [None](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-an-unknown-Local-BitTorrent-Client-with-DuckieTV)
