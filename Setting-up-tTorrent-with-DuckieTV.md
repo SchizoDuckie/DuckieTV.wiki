@@ -22,7 +22,10 @@ Once you have installed **tTorrentLite** or **tTorrent Pro**, you will need to
 
 - Next, toggle the *Web Interface* switch **on**, and do the same to the *Authentication* switch    
 ![](https://i.imgur.com/dVJKavL.png)
-
+***
+### Note:
+- SSL is currently not supported.
+***
 - Now enter the *Username* and *Password* for your *web Interface* security login.    
 ![](https://i.imgur.com/cvGkg47.png)
 
