@@ -23,7 +23,10 @@ Once you have installed **BiglyBT**, you next need to
 
 - Click the **Enable** check box to activate the plugin    
 ![](http://i.imgur.com/2JiH8pZ.png)
-
+***
+### Note:
+- HTTPS is currently not supported.
+***
 - then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**    
 ![](http://i.imgur.com/R64GULB.png)
 
