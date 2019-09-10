@@ -45,7 +45,10 @@ Now we can
 
 - Click the **Enable** check box to activate the plugin    
 ![](http://i.imgur.com/7yVleI0.png)
-
+***
+### Note:
+- HTTPS is currently not supported.
+***
 - then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**    
 ![](http://i.imgur.com/onbqZ7b.png)
 
