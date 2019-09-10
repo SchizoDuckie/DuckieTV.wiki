@@ -20,7 +20,10 @@ Once you have installed and started **Tixati**, we can
 
 - Select **On** from the pull down list on the **Activate Web Interface** option    
 ![](http://i.imgur.com/YbLDa3X.png)
-
+***
+### Note:
+- HTTPS is currently not supported.
+***
 - Enter a **Username** and **Password** in the **Users input box**    
 ![Enter a Username and Password in the Users input box](http://i.imgur.com/yaQRacW.png)
 Note the **/** separating the username and password, a requirement for this panel.    
