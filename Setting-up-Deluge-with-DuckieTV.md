@@ -28,7 +28,10 @@ Now we can
 
 - Enable the **Web Interface** by clicking on its **check box**, then click on the **Apply** and **OK** buttons.   
 ![](http://i.imgur.com/9jbgVSx.png)
-
+***
+### Note:
+- SSL is currently not supported
+***
 Start up **DuckieTV** and
 ### configure the DuckieTV Deluge Integration.   
 - Start up DuckieTV and click on the **Settings** Icon    
