@@ -23,9 +23,9 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 ***
 ### Install the Jackett service
 Follow the installation notes at the official Jackett GitHub:
-- ![](http://i.imgur.com/G5EOTeN.png)**Windows** Visit [installation on windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
-- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on linux amdx64](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-amdx64) or [linux armv7+](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-armv7-or-above)
-- ![](http://i.imgur.com/mntPFcL.png)**osX** Visit [installation on osX](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-macos)
+- ![](http://i.imgur.com/G5EOTeN.png)**Windows** Visit [installation on Windows](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-windows)
+- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on Linux amdx64](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-amdx64) or [Linux armv7+](https://github.com/Jackett/Jackett/blob/master/README.md#install-on-linux-armv7-or-above)
+- ![](http://i.imgur.com/mntPFcL.png)**MacOS** Visit [installation on MacOS](https://github.com/Jackett/Jackett/blob/master/README.md#installation-on-macos)
 - ![](http://i.imgur.com/5UwmRVR.png)**Android** *sorry, not currently supported*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
@@ -102,9 +102,12 @@ Click on the **Delete** button to remove your Jackett Search Engine from DuckieT
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Jackett Tips and Tricks
-Jackett has an **aggregate search** feature. It allows a user to do a general search using **all** the *Indexers* that the user has defined on their *Jackett Dashboard*.    
+Jackett has an **aggregate search** feature. It allows you to do a general search using **all** the *Indexers* that you have defined on your *Jackett Dashboard*.    
+**Note:** If any one of the Jackett individual indexers is broken or takes longer than 30 seconds to respond, then this will severely impact the aggregate indexer performance, and may even cause DuckieTV to timeout while waiting for results.    
+For this reason, if you want to use the aggregate indexer then you will need to prune your Jackett active indexers down to just the ones that respond in a timely manner.    
+    
 You can create a DuckieTV Search Engine that makes use of this feature. And once you have made it the *Default Search Engine*, you can use it with the *Auto-Download* as well.     
-
+    
 Here is an example of how to create an *aggregate* DuckieTV SE:     
 - access the DuckieTV *Settings,Jackett Search Engines* panel and click on the **Add New** button to open a *Jackett Search Engines* dialogue    
   ![](http://i.imgur.com/XH6asnb.png)
