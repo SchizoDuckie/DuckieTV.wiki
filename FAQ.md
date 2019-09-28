@@ -164,6 +164,15 @@ Navigate to the *Settings > Display* side panel, and disable the *Notifications*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## What does the DuckieTV Trakt.TV sync update?
+The DuckieTV's Trakt.TV sync option so far does the following:
+
+When a DuckieTV episode is marked as watched/not-watched, an episode *history record* is sent to your Trakt.TV account.    
+When a DuckieTV episode is marked as downloaded/not-downloaded, the episode is *added to*/*delete from* your Trakt.TV episode collection.     
+The sync is a push only to Trakt.TV, any changes you make to your Trakt.TV account online are not automatically sent back to DuckieTV.     
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## Where does DuckieTV keep its local database?
 The path to the local DuckieTV database may be different depending on a number of factors:     
 - the platform **OS**
