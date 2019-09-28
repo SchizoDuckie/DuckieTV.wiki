@@ -20,7 +20,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
-[[I run Dtv 24/7. How do I stop Dtv from maximising its window?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-run-dtv-247-how-do-i-stop-dtv-from-maximising-its-window]]    
+[[I run Dtv 24/7. How do I stop Dtv from maximising its window?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-run-dtv-247-how-do-i-stop-dtv-maximising-its-window]]    
 [[What does DuckieTV's Trakt.TV sync update?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#what-does-the-duckietv-trakttv-sync-update]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
