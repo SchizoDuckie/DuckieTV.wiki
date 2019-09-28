@@ -153,12 +153,12 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 ## I run Dtv 24/7. How do I stop Dtv maximising its window?
 There is an Internal Daily Reset that DuckieTV performs a couple seconds after midnight so that all the schedules and calendar events are set for the new day.       
      
-If you want to avoid DuckieTV grabbing focus during this event, then try the following:      
+If you want to avoid DuckieTV grabbing focus during this event, then do the following:      
 Navigate to the *Settings > Window* side panel, and set the *Window on Start-up* to **Minimised** by clicking that button.     
 You may also want to tick the *System Tray* check-boxes for *Always show Tray Icon* and *Minimise Button Minimises DuckieTV to Tray*.      
 ![image](https://user-images.githubusercontent.com/6933240/33219294-5824e230-d1a6-11e7-8de9-1fc775f1decf.png)
 
-if you still get this issue after these setting changes, then you may also need to set the notifications off.     
+if you still get this issue after these setting changes, then you may also need to turn the notifications off.     
 Navigate to the *Settings > Display* side panel, and disable the *Notifications* option.     
 ![image](https://user-images.githubusercontent.com/6933240/65813194-d2cf9e80-e225-11e9-884c-2c5285eb573c.png)
 
