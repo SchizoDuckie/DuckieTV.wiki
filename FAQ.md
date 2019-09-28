@@ -20,6 +20,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
+[[I run Dtv 24/7. How do I stop Dtv from maximising its window?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-run-dtv-247-how-do-i-stop-dtv-from-maximising-its-window]]    
 [[What does DuckieTV's Trakt.TV sync update?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#what-does-the-duckietv-trakttv-sync-update]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
@@ -149,12 +150,17 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-## What does the DuckieTV Trakt.TV sync update?
-The DuckieTV's Trakt.TV sync option so far does the following:
+## I run Dtv 24/7. How do I stop Dtv maximising its window?
+There is an Internal Daily Reset that DuckieTV performs a couple seconds after midnight so that all the schedules and calendar events are set for the new day.       
+     
+If you want to avoid DuckieTV grabbing focus during this event, then try the following:      
+Navigate to the *Settings > Window* side panel, and set the *Window on Start-up* to **Minimised** by clicking that button.     
+You may also want to tick the *System Tray* check-boxes for *Always show Tray Icon* and *Minimise Button Minimises DuckieTV to Tray*.      
+![image](https://user-images.githubusercontent.com/6933240/33219294-5824e230-d1a6-11e7-8de9-1fc775f1decf.png)
 
-When a DuckieTV episode is marked as watched/not-watched, an episode *history record* is sent to your Trakt.TV account.    
-When a DuckieTV episode is marked as downloaded/not-downloaded, the episode is *added to*/*delete from* your Trakt.TV episode collection.     
-The sync is a push only to Trakt.TV, any changes you make to your Trakt.TV account online are not automatically sent back to DuckieTV. 
+if you still get this issue after these setting changes, then you may also need to set the notifications off.     
+Navigate to the *Settings > Display* side panel, and disable the *Notifications* option.     
+![image](https://user-images.githubusercontent.com/6933240/65813194-d2cf9e80-e225-11e9-884c-2c5285eb573c.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
