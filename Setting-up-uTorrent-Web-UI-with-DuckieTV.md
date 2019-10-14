@@ -1,15 +1,16 @@
-This is a step by step guide on how to set up **&micro;Torrent Web UI** with **DuckieTV**.
-This guide is based on my installation on a **Windows 7** platform of **&micro;Torrent**, but this guide should hold true across the other platforms (more or less).
+This is a step by step guide on how to set up **&micro;Torrent Classic via its WebUI** with **DuckieTV**.
+This guide is based on my installation on a **Windows 7** platform of **&micro;Torrent Classic**, but this guide should hold true across the other platforms (more or less).
 
 ### Pre requisites:
-&micro;Torrent **2.2.1** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)
+&micro;Torrent Classic **2.2.1** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)     
+Note: this is **not** WEB &micro;Torrent, which is a different product.      
 
 DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
 
 ### Documents
-Support for uTorrent can be found at http://help.utorrent.com/     
+Support for uTorrent Classic can be found at http://help.utorrent.com/     
 ***
-Once you have installed and started **&micro;Torrent**, we can    
+Once you have installed and started **&micro;Torrent Classic**, we can    
 
 ### access the Web UI configuration page.
 - Click on the **Options** menu entry and select **Preferences**    
