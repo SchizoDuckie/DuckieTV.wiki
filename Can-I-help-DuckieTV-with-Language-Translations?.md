@@ -23,7 +23,7 @@ Even existing translated files need refreshing occasionally, because when adding
 * Turkish   (1.1.6) by ismailkarsli
 
 ### Things to keep in mind when doing the translations:
-- Words within a list are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUPLIST, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
+- Words within a **list** are in a particular order, so do not sort the words alphabetically or change where they appear on the list. Example of lists are AUTOBACKUPLIST, GENRELIST, ORDERBYLIST, STATUSCODES, STATUSLIST, TIMEPLURALS.
 - Do not replace the upright-bar `|` delimiter in lists, for example, in the autobackup list: `AUTOBACKUPLIST": "Never|Daily|Weekly|Monthly"`
 - Maintain any leading or trailing spaces, semi-colons or special symbols within the translations, for example the trailing space in `"No results found for "` or the *New Line* `\n` in the following example `"first line \n second line"`     
 - Do not translate keywords in braces, for example: `{{itemslength}}`    
