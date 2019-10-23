@@ -9,7 +9,7 @@ Even existing translated files need refreshing occasionally, because when adding
 
 ### Languages that have been translated so far:
 * Chinese   (1.1.5) by wck963
-* Dutch     (0.60)  by Schizoduckie
+* Dutch     (0.60)  by Schizoduckie, Zythean
 * French    (1.1.3) by Tra-Vis, kevincaradant
 * German    (1.1.0) by rahxam, Stormfighter
 * Greek     (1.1.6) by dzogas
