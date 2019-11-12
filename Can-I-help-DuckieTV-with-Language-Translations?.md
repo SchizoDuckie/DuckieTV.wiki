@@ -8,7 +8,7 @@ We would especially love to have our Japanese, Korean and Swedish files translat
 Even existing translated files need refreshing occasionally, because when adding new keys we use *Google Translate*, so they are likely to need human corrections.     
 
 ### Languages that have been translated so far:
-* Chinese   (1.1.5) by wck963
+* Chinese   (1.1.5) by wck963, CanaanLv
 * Dutch     (0.60)  by Schizoduckie, Zythean
 * French    (1.1.3) by Tra-Vis, kevincaradant
 * German    (1.1.0) by rahxam, Stormfighter
