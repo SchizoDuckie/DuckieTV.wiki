@@ -4,11 +4,11 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 
 [[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-duckietv-search-for-anime-torrents]]    
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F]]    
-[[How does DuckieTV interact with TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/_edit#how-does-duckietv-interact-with-trakttv]]   
-[[How do I authorise DuckieTV to sync to TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-authorise-duckietv-to-sync-to-trakttv]]   
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
+[[How does DuckieTV interact with TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#how-does-duckietv-interact-with-trakttv]]   
+[[How do I authorise DuckieTV to sync to TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-authorise-duckietv-to-sync-to-trakttv]]   
 [[How do I get DuckieTV to use the torrent scene's naming or dated scheme for a series' episodes?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-get-duckietv-to-use-the-torrent-scenes-naming-or-dated-scheme-for-a-series-episodes]]   [[How do I raise a Bug Report?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-raise-a-Bug-Report]]   
 [[How do I set the download path for a series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-download-path-for-a-series]]   
 [[How do I set the quality for an individual series?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-set-the-quality-for-an-individual-series]]   
