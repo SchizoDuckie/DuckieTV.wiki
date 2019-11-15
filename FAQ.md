@@ -4,6 +4,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 
 [[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-duckietv-search-for-anime-torrents]]    
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F]]    
+[[How does DuckieTV interact with TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/_edit#how-does-duckietv-interact-with-trakttv]]   
 [[How do I authorise DuckieTV to sync to TraktTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#how-do-i-authorise-duckietv-to-sync-to-trakttv]]   
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
@@ -81,6 +82,20 @@ DuckieTV uses a SceneNameExceptions table that selects the torrent naming scheme
 So if you find that DuckieTV is not using the most popular torrent names for a series, or it's using the s00e00 episode numbering scheme when its torrents are using a dated scheme, then simply post a request on [Reddit](https://www.reddit.com/r/duckietv/).    
 In your request, specify the full name of the series, and the alternate title you want DuckieTV to use in it's torrent searches.     
 We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV app will fetch the updated table and begin using the new scheme.
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## How does DuckieTV interact with Trakt.tv?
+Dtv was not designed to be a trakt.tv app (like some of the other iphone/android phone apps out there).     
+Dtv came first, and the trakt.tv interface was added later, for use in setting up Dtv during installation.      
+So the Dtv - trakt.tv interaction is not a true two-way sync.      
+     
+The trakt.tv a/c is used by Dtv in the following ways:     
+1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from trakt.tv instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your tratkt.tv a/c.
+
+2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your trakt.tv a/c. The point of the update is to facilitate subsequent imports as first described in (1)
+
+3. If you add a new series via the Dtv add-a-show, it also gets sent to you trakt.tv a/c.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
