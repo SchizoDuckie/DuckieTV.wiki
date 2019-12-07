@@ -63,7 +63,7 @@ Start up **DuckieTV** and
 
 If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side and a **Status: Connected to qBitTorrent 3.2+ API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
-**Note:(( connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it should clear within the time window. 
+**Note:** connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it should clear within the time window. 
 
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV qBitTorrent 3.2+ Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
