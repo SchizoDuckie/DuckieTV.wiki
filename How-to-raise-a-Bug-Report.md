@@ -23,7 +23,7 @@ Additional data that can be particularly useful to us in most cases are:
 ### Opt-In error Tracking
 _Available with v1.1.3+_    
 ***
-#ALERT
+# ALERT
 The Loggr.net site has let their certificate expire on ‎Sunday, ‎20 ‎October ‎2019 12:11:00 so unfortunately this service will 
  not available until they renew their certificate.     
 You may ask why not use http, and the answer is because the sites own API insist on using https, but browser security, having flagged the site as untrustworthy, prevents access.
