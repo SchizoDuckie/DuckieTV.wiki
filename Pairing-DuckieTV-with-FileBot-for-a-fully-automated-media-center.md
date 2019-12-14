@@ -106,3 +106,7 @@ To quote Bart Simpson,
 
 
 - If there is an error with this presentation then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
+
+Since Filebot is now a paid app I'd suggest using Rename My TV Series. 
+
+https://www.tweaking4all.com/home-theatre/rename-my-tv-series-v2/
