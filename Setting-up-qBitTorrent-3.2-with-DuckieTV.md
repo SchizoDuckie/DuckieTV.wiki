@@ -10,7 +10,8 @@ DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download 
 # ALERT
 5th December 2019     
 qBt 4.2+ has a new WEBUI API that is not compatible with the Dtv 1.1.5 client interface.     
-To connect to qBt 4.2+ you will need a Dtv Nightly from [here](https://github.com/DuckieTV/Nightlies/releases)    
+To connect to qBt 4.2+ you will need a Dtv Nightly from [here](https://github.com/DuckieTV/Nightlies/releases)     
+You also need to refresh your password on the qBt app WEB UI settings page. They have changed the way qBt encrypts the stored password and you need to save it again. Restart both qBt and Dtv afterwards.    
 ***
 ### Documents
 The wiki for qBt can be found at https://github.com/qbittorrent/qBittorrent/wiki      
