@@ -90,11 +90,11 @@ Dtv came first, and the trakt.tv interface was added later, for use in setting u
 So the Dtv - trakt.tv interaction is not a true two-way sync.      
      
 The trakt.tv a/c is used by Dtv in the following ways:     
-1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from trakt.tv instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your tratkt.tv a/c.
+1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from your trakt.tv a/c instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your trakt.tv a/c.
 
 2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your trakt.tv a/c. The point of the update is to facilitate subsequent imports as first described in (1)
 
-3. If you add a new series via the Dtv add-a-show, it also gets sent to you trakt.tv a/c.
+3. If you add a new series via the Dtv add-a-show, it also gets sent to your trakt.tv a/c.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
