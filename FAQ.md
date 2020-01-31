@@ -68,7 +68,7 @@ If you know of an Alias in use on the Anime torrent scene that is not showing up
 The most commonly used episode *numbering* scheme in the Anime torrent world is the use of an *absolute* number. This counts episodes sequentially, regardless of season releases.     
 So for any series that Trakt.TV has flagged as *Anime*, DuckieTV will use the absolute episode number in its torrent searches. However if an absolute number is not available for an episode, DuckieTV will default to the regular *SxxExx* season/episode scheme as provided by Trakt.TV.     
 
-If the Anime series *does not fit* this criteria then you will have to search for your episode torrents using the DuckieTV torrent search dialogue.      
+If the Anime series *does not fit* this criteria then you will have to manually search for your episode torrents using the DuckieTV torrent search dialogue.      
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
