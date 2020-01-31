@@ -89,7 +89,7 @@ Dtv was not designed to be a Trakt.tv app (like some of the other iphone/android
 Dtv came first, and the Trakt.tv interface was added later, for use in setting up Dtv during installation.      
 So the Dtv - Trakt.tv interaction is not a true two-way sync.      
      
-The Trakt.tv a/c is used by Dtv in the following ways:     
+The Trakt.tv account (a/c) is used by Dtv in the following ways:     
 1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from your Trakt.tv a/c instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your Trakt.tv a/c.
 
 2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your Trakt.tv a/c. The point of the update is to facilitate subsequent imports as first described in item (1).
