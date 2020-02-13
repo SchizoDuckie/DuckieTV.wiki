@@ -1,5 +1,5 @@
 You can use the [Jackett](https://github.com/Jackett/Jackett) proxy to access your favourite open/semi-private/private trackers as DuckieTV Search Engines.     
-For a list of supported trackers visit [supported trackers](https://github.com/Jackett/Jackett/blob/master/README.md#supported-public-trackers)
+For a list of supported trackers visit [supported trackers](https://github.com/Jackett/Jackett/blob/master/README.md#supported-systems)
 ***
 # Index    
 
