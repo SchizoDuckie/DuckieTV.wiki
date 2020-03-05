@@ -19,7 +19,9 @@ This guide is based on my **Windows 7** platform, but it should hold true across
 ### Pre requisites:
 Windows &micro;Torrent **3.3.0** or newer. [Get the latest version at the official download site here](https://www.utorrent.com/)
 
-DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+~~DuckieTV **1.1.2** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+
 
 ### Documents
 Support for uTorrent can be found at http://help.utorrent.com/    
