@@ -10,7 +10,8 @@ Ktorrent **5** does not include a webui plugin. So Ktorrent 4.3.1 is currently t
 https://ubuntu.pkgs.org/16.04/ubuntu-universe-i386/ktorrent_4.3.1-4_i386.deb.html for Ubuntu 16.04
 ******
 
-DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
 
 ### Documents
 The Ktorrent handbook can be found at https://en.wikibooks.org/wiki/Ktorrent     
