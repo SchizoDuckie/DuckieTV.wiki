@@ -5,7 +5,9 @@ This guide is based on my installation on a **Windows 7** platform, but this gui
 ### Pre requisites:
 qBitTorrent **3.3.14** *or newer*. [Get the latest version at the official download site here](http://www.qbittorrent.org/download.php)
 
-DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+
 ***
 # ALERT
 5th December 2019     
