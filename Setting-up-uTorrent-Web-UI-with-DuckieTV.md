@@ -5,7 +5,9 @@ This guide is based on my installation on a **Windows 7** platform of **&micro;T
 &micro;Torrent Classic **2.2.1** *or newer*. [Get the latest version at the official download site here](https://www.utorrent.com/)     
 Note: this is **not** WEB &micro;Torrent, which is a different product.      
 
-DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+~~DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+
 
 ### Documents
 Support for uTorrent Classic can be found at http://help.utorrent.com/     
