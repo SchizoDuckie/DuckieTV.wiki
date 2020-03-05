@@ -4,7 +4,9 @@ This guide is based on my installation on the **Windows 7** platform, but it sho
 ### Pre requisites:
 BiglyBT **1.0.x.x** *or newer*. [Get the latest version at the official download site here](https://www.biglybt.com/)
 
-DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)
+~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+
 
 ### Documents
 At this early stage in BiglyBT's development, it is very much a clone of Vuze until it branches away. So the Vuze user guide at http://wiki.vuze.com/w/User_Guide is a good place for information.
