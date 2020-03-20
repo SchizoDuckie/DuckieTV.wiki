@@ -103,9 +103,10 @@ Click on the **Delete** button to remove your Jackett Search Engine from DuckieT
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
 ### Jackett Tips and Tricks
-Jackett has an **aggregate search** feature. It allows you to do a general search using **all** the *Indexers* that you have defined on your *Jackett Dashboard*.    
+I recommend adding Jackett Indexers individually for use with Dtv.     
+But Jackett has an **aggregate search** feature. It allows you to do a general search using **all** the *Indexers* that you have defined on your *Jackett Dashboard*.    
 **Note:** If any one of the Jackett individual indexers is broken or takes longer than 30 seconds to respond, then this will severely impact the aggregate indexer performance, and may even cause DuckieTV to timeout while waiting for results.    
-For this reason, if you want to use the aggregate indexer then you will need to prune your Jackett active indexers down to just the ones that respond in a timely manner.    
+For this reason, if you want to use the aggregate indexer then you will need to prune your Jackett active indexers down to just the ones that respond in a timely manner. For this reason you will get better performance loading individual SE to Dtv.    
     
 You can create a DuckieTV Search Engine that makes use of this feature. And once you have made it the *Default Search Engine*, you can use it with the *Auto-Download* as well.     
     
