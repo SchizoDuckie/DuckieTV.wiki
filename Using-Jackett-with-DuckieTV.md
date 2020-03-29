@@ -144,7 +144,7 @@ But indexers that require Jackett to navigate to a secondary torrents-details pa
 Below are a list of indexers that have alternate download links available:      
 [[1337x|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#1337x]]   
 [[ArenaBG|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#arenabg]]   
-[[ETTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#ettv]]   
+[~~ETTV~~]() 30-Mar-2020 ETTV only provide magnets now.    
 [[LimeTorrents|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#limetorrents]]   
 [[TorrentDownloads|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#torrentdownloads]]   
 
@@ -156,13 +156,6 @@ To switch the Jackett Indexer **1337x** to the alternate *Download Link* do the 
 - (2) change the *Download Link* from *magnet* to any one of *iTorrents.org*, *Torrage.info* or *BTcache.me*
 - (3) click the *Okay* button to save your change.
   ![](https://i.imgur.com/AYqTZaT.png)
-
-### ETTV
-To switch the Jackett Indexer **ETTV** to the alternate *Download Link* do the following:     
-- (1) access your Jackett Dashboard and click the *wrench* icon to edit your ETTV indexer
-- (2) change the *Download Link* from *magnet* to *eTorrent.click*
-- (3) click the *Okay* button to save your change.
-  ![](https://i.imgur.com/m9LmKrE.png)
 
 ### ArenaBG
 To switch the Jackett Indexer **ArenaBG** to the alternate *Download Link* do the following:     
