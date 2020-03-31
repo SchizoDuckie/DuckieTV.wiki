@@ -181,7 +181,7 @@ Navigate to the *Settings > Display* side panel, and disable the *Notifications*
 ## Where does DuckieTV keep its local database?
 The path to the local DuckieTV database may be different depending on a number of factors:     
 - the platform **OS**
-- using Google Web Store DuckieTV **Standalone** or **Chrome Browser Extension**
+- using Google Web Store DuckieTV **Chrome Browser Extension** vs DuckieTV **Standalone**
 - Extensions in Developer Mode, loaded from Unpacked Extension 
 - using DuckieTV **Stable** or **Nightly**    
 
