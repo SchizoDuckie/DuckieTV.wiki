@@ -139,11 +139,11 @@ The only parameters that are fetched by the search engines are the torrent name,
 
 If you are using the auto download to fetch torrents, then there are several ways you can try to minimise the chances of downloading a fake.    
 
-- Bump your seeders threshold higher. Fakes don't usually have a high seeders count.
-- add an hour or more to the delay time, so you give the moderators time to remove the fakes.
-- add include keywords for the release groups that are reliable, they tag their group to their torrent names.
-- add ignore keywords for torrent names whose tags almost always provide fakes.
-- use a search engine that posts verified torrents only, such as RARBG for instance.   
+- Bump your **seeders** threshold higher. Fakes don't usually have a high seeders count.
+- Add an hour or more to the **delay** time, so you give the torrent web site moderators time to remove the fakes.
+- Add **include keywords** for the release groups that are reliable, they tag their group to their torrent names.
+- Add **ignore keywords** for torrent names whose tags almost always provide fakes.
+- Use a search engine that posts **verified** torrents only, such as RARBG for instance.   
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
