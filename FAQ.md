@@ -133,6 +133,20 @@ If you want to set a particular series to some other quality than the default pr
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## How do I stop the Auto-Download from downloading fakes?
+Unfortunately DuckieTV cannot examine the content of the torrents to determine what files are within.    
+The only parameters that are fetched by the search engines are the torrent name, seeders and leeches count, file size, and the magnet/torrent and details links. These are the details that are available on most torrent sites from the general search-results page.    
+
+If you are using the auto download to fetch torrents, then there are several ways you can try to minimise the chances of downloading a fake.    
+
+- Bump your seeders threshold higher. Fakes don't usually have a high seeders count.
+- add an hour or more to the delay time, so you give the moderators time to remove the fakes.
+- add include keywords for the release groups that are reliable, they tag their group to their torrent names.
+- add ignore keywords for torrent names whose tags almost always provide fakes.
+- use a search engine that posts verified torrents only, such as RARBG for instance.   
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## How to connect with a Deluge Seedbox?
 Read [this wiki page](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV) to familiarise yourself with the basics,  and you will find that in most cases all you need to do is enter the address you use to access your Deluge SeedBox in the **Address** field in DuckieTV's *Deluge Integration* panel, along with the **Password**.    
 
