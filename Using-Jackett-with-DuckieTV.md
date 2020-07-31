@@ -142,20 +142,13 @@ Those indexers' sites that present the torrent download links on their main sear
 But indexers that require Jackett to navigate to a secondary torrents-details page to provide a magnet download link can sometimes cause DuckieTV issues, such as the download link not being resolved when DuckieTV tries to pass it to its  connected torrent client for processing.      
 
 Below are a list of indexers that have alternate download links available:      
-[[1337x|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#1337x]]   
+[~~1337x~~]() 01-Aug-2020 1337x the .torrent links are unreliable, serving click-bait adverts most of the time.   
 [[ArenaBG|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#arenabg]]   
 [~~ETTV~~]() 30-Mar-2020 ETTV only provide magnets now.    
 [[LimeTorrents|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#limetorrents]]   
 [[TorrentDownloads|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#torrentdownloads]]   
 
 If you need other Jackett Indexers modified to provide an alternate download link, then raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new) and we may be able to amend the indexer on Jackett to provide an alternate download link for use with DuckieTV.
-
-### 1337x
-To switch the Jackett Indexer **1337x** to the alternate *Download Link* do the following:     
-- (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
-- (2) change the *Download Link* from *magnet* to any one of *iTorrents.org*, *Torrage.info* or *BTcache.me*
-- (3) click the *Okay* button to save your change.
-  ![](https://i.imgur.com/AYqTZaT.png)
 
 ### ArenaBG
 To switch the Jackett Indexer **ArenaBG** to the alternate *Download Link* do the following:     
