@@ -1,15 +1,28 @@
+***
+# ALERT
+with the Chrome Web store not publishing Nightly extension updates (see [ticket #1233](https://github.com/SchizoDuckie/DuckieTV/issues/1233) for details),     
+here is an alternate method to install the Nightly chrome extension 
+1. download the Nightly Chrome extension zip file *.chrome-browseraction.zip from https://github.com/DuckieTV/Nightlies/releases
+2. unpack the contents to a local folder of your choice
+3. access your chrome browser
+4. go to the browser extensions page chrome://extensions/
+5. enable the developer mode switch (top right of that page)
+6. click on the load unpacked button (near top left)
+7. navigate the extension directory popup to where ever you put the files from step 2
+8. if successful, you should see an upside down duckietv icon near the right side of your browser address bar
+9. click that icon to start your Nightly chrome extension app
+***
 ### Pre requisites:
-  - DuckieTV **Nightly Chrome Browser Action version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-browser-action-m/ikhklcamhmfmjbhckdjoabiepglbhaid)   
+  - ~~DuckieTV **Nightly Chrome Browser Action version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-browser-action-m/ikhklcamhmfmjbhckdjoabiepglbhaid)~~     
 **OR**    
-  - DuckieTV **Nightly Chrome Browser New-Tab version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc)   
+  - ~~DuckieTV **Nightly Chrome Browser New-Tab version** [Get the latest version at the official download site here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc)~~   
 
 **Note:** Chrome Browsers on Windows XP and Windows Vista are not supported.     
 
 **Footnote:**    
   - You will be able to distinguish the *DEV* nightlies from the *PROD* regular builds because the nightlies have the Duckie logo turned up side down.   
   - You can run a *nightly browser action* and the *regular browser action* side by side, but there can only be one active *new tab* extension in chrome.    
-    This means you need to disable one of the *new tab* extensions from `chrome://extensions/` by un-ticking its *Enabled* check box.
-
+    This means you need to disable one of the *new tab* extensions from `chrome://extensions/` by un-ticking its *Enabled* check box.    
 
 ### Backup
 If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to    
