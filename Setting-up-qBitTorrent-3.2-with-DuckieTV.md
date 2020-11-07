@@ -69,17 +69,21 @@ Please note that being connected is not a guarantee that everything is operation
 **Note:** connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it should clear within the time window. 
 
 ### Problems?
+- Did you wait long enough for the connection to be established before closing the Integration panel?     
+  For users of qBt 4.1 or newer, it can take up to 30 seconds for the connection to be established, and the first connect attempt will always fail when Dtv tries to figure out which version of qBt its talking to.     
+  But if it has not connected after 30 seconds then you have a genuine problem, so read on.     
 - Did you get the *username* or *password* on the DuckieTV qBitTorrent 3.2+ Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
 - If you are using qBt 4.1 or newer, did you remember to un-check the **enable Cross-Site Request Forgery Protection** check-box on the qBt app, Options, WEB UI configuration panel?
 ![](https://i.imgur.com/GVA5igo.png)
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 3.2+ icon** on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both **qBitTorrent 3.2+** and **DuckieTV** and starting them up again. Then click on the **DuckieTV qBitTorrent 3.2+ icon** to try establishing a connection.
+- If after 30 seconds the connection is still not established, try closing both **qBitTorrent 3.2+** and **DuckieTV** and starting them up again. Then click on the **DuckieTV qBitTorrent 3.2+ icon** to try establishing a connection.
 - Still not connected? See if you can connect and login to the qBitTorrent 3.2+ WEBUI directly via your Browser. for example, 
 at the address box paste `http://localhost:8080` and press enter.
 ![](https://i.imgur.com/8yom0aa.png)
   You should get the Login challenge followed by the qBitTorrent 3.2+ torrent page if successful.
 ![](https://i.imgur.com/9eiXBqO.png)
   If this does not work then you know the problem is with your qBitTorrent 3.2+ setup or with some system setup, such as firewall or antivirus or network or something.
+- Did you recently upgrade qBt to a new version. Sometime the new releases require you to re-enter and save the webui password, as the new version changes the encryption method. So save the qBt app's webui password one more time, exit and restart the qBt app, start Dtv and try again.
 - If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
