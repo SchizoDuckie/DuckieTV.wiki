@@ -18,11 +18,17 @@ When the DuckieTV app is active, it launches the Auto-Download service every 15 
 During an Auto-Download cycle, the service first builds a list of all the episodes in your favourites collection that have yet to be downloaded, and whose broadcast date and time falls within the period that you have specified in your DuckieTV settings.    
 Then the service uses the preferred search engine to look for torrents that conform to the search criteria you have previously specified, and if a match is found, the service then submits that torrent to your connected torrent Host for downloading.    
 DuckieTV then monitors the progress of the download, and once complete, the corresponding episode is marked as downloaded in DuckieTV's database.    
-
+***
+## Warning
+If you are going to use the Auto-Download, then we recommend you **disable** the _Torrent Parameters_ setting, if it is currently _enabled_.    
+Navigate _Dtv > Settings > Torrent > Torrent Parameters_ and ensure this setting is **Disabled**. There will be a red **X** on the right of the _Torrent Parameters_ section title if the option is _disabled_.    
+Having this option _enabled_ means Dtv cannot track the progress of the torrents, because the Client-Interface API is not used in this instance.    
+The torrents are submitted via the Chromium/OS file association method, which means the torrent hashkey is not available to Dtv to link the torrent with the episode so that Dtv can track its progress on the torrent client.
+    
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]
 ***
 ## Why is Auto-Download disabled?
-When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependant on the following steps having been previously completed:    
+When you install DuckieTV for the first time, the Auto-Download service is disabled because it is dependent on the following steps having been previously completed:    
 * Built your collection of Favourite series and episodes.   
 * Marked any episodes you have already seen, or already downloaded.    
 * Set up and connected to your preferred torrent Host.    
