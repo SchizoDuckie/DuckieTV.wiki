@@ -18,7 +18,7 @@ DuckieTV for the Chrome Browser comes in two versions: One that installs itself 
 ~~[DuckieTV 'Browser Action mode': Adds a button next to your address bar]~~ 
     
 Unfortunately, due to a change to the Google Chrome Web Store security rules (Dec 2019), Dtv is no longer being accepted as an extention app.     
-The only way currently to install Dtv as a Chrome extensions is via the browser extensions Development mode page.       
+The only way currently to install Dtv as Chrome extensions is via the browser extensions Development mode page.       
 See [Installing DuckieTV Nightly Chrome Browser Extensions](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY) for details.
 
 Try DuckieTV online
@@ -36,6 +36,6 @@ Once a day the development source is packaged into install-able builds for all t
 * ~~The Chrome *Browser Action Nightly* [is here]~~.    
 * ~~The Chrome *New Tab Nightly* [is here]~~.    
 Unfortunately, due to a change to the Google Chrome Web Store security rules (Dec 2019), Dtv is no longer being accepted as an extention app.     
-The only way currently to install Dtv as a Chrome extensions is via the browser extensions Development mode page.       
+The only way currently to install Dtv as Chrome extensions is via the browser extensions Development mode page.       
 See [Installing DuckieTV Nightly Chrome Browser Extensions](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY) for details.    
 * You can raise a [Nightly issue ticket on Github here](https://github.com/SchizoDuckie/DuckieTV/issues/new)
