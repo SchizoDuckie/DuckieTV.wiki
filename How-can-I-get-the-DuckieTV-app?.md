@@ -1,4 +1,5 @@
-The DuckieTV App can be installed on a variety of platforms. Currently available as a Chrome Browser Extension and as Stand-Alone binaries for ![](http://i.imgur.com/G5EOTeN.png)*Windows* (Windows 7, 8.1, 10), ![](http://i.imgur.com/Tm3GZN1.png)*Linux* (Debian, Ubuntu 15.10 and newer), ![](http://i.imgur.com/mntPFcL.png)*Mac OSX* (10.10 and newer) and ![](http://i.imgur.com/5UwmRVR.png)*Android* (Marshmallow, Nougat and newer), and you can also try the basic features on the online version. 
+The DuckieTV App can be installed on a variety of platforms.      
+Currently available as a Chrome Browser Extension and as Stand-Alone binaries for ![](http://i.imgur.com/G5EOTeN.png)*Windows* (Windows 7, 8.1, 10), ![](http://i.imgur.com/Tm3GZN1.png)*Linux* (Debian, Ubuntu 15.10 and newer), ![](http://i.imgur.com/mntPFcL.png)*Mac OSX* (10.10 and newer) and ![](http://i.imgur.com/5UwmRVR.png)*Android* (Marshmallow, Nougat and newer), and you can also try the basic features on the online version. 
 
 Install DuckieTV Standalone
 -------------------------------------------
@@ -6,15 +7,19 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 
 **Note:** Windows XP and Windows Vista are no longer supported.    
 
-* [Get the latest release direct from GitHub here](https://github.com/SchizoDuckie/DuckieTV/releases/)
+* [Get the latest release direct from GitHub here](https://github.com/DuckieTV/Nightlies/releases/)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
 Install DuckieTV For Chrome Browser
 ---------------------------
 DuckieTV for the Chrome Browser comes in two versions: One that installs itself as your browser's "new tab" page, and one that just provides an easily accessible button to the right of the address bar to open DuckieTV. 
 
-* [DuckieTV 'New Tab mode': Installs itself as your new tab page](https://chrome.google.com/webstore/detail/hkbamkappmgfjjahmnlngibomenmbbdf/)
-* [DuckieTV 'Browser Action mode': Adds a button next to your address bar](https://chrome.google.com/webstore/detail/cdfkaloficjmdjbgmckaddgfcghgidei/)
+~~[DuckieTV 'New Tab mode': Installs itself as your new tab page]~~     
+~~[DuckieTV 'Browser Action mode': Adds a button next to your address bar]~~ 
+    
+Unfortunately, due to a change to the Google Chrome Web Store security rules (Dec 2019), Dtv is no longer being accepted as an extention app.     
+The only way currently to install Dtv as a Chrome extensions is via the browser extensions Development mode page.       
+See [Installing DuckieTV Nightly Chrome Browser Extensions](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY) for details.
 
 Try DuckieTV online
 -------------------
@@ -25,9 +30,12 @@ Note that is using a third party service to work around cross-domain limitations
 
 Development Nightly builds
 --------------------------
-Once a day the development source is packaged into install-able **CANARY** builds for all the platforms that we support. Note that things can be broken at any time since these are not production releases! Please report any bugs you may find if that's the case :)
+Once a day the development source is packaged into install-able builds for all the platforms that we support.
 
 * You can find the *Standalone Nightly* [binary downloads here](https://github.com/DuckieTV/Nightlies/releases).    
-* The Chrome *Browser Action Nightly* [is here](https://chrome.google.com/webstore/detail/duckietv-browser-action-m/ikhklcamhmfmjbhckdjoabiepglbhaid).    
-* The Chrome *New Tab Nightly* [is here](https://chrome.google.com/webstore/detail/duckietv-new-tab-mode-nig/jndkngpbgmnkbhbjafmjhabcjmgeogfc).    
+* ~~The Chrome *Browser Action Nightly* [is here]~~.    
+* ~~The Chrome *New Tab Nightly* [is here]~~.    
+Unfortunately, due to a change to the Google Chrome Web Store security rules (Dec 2019), Dtv is no longer being accepted as an extention app.     
+The only way currently to install Dtv as a Chrome extensions is via the browser extensions Development mode page.       
+See [Installing DuckieTV Nightly Chrome Browser Extensions](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-NIGHTLY) for details.    
 * You can raise a [Nightly issue ticket on Github here](https://github.com/SchizoDuckie/DuckieTV/issues/new)
