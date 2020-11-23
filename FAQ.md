@@ -20,6 +20,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to use Jackett with DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV]]    
 [[How to set up Auto-Download?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs]]   
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
+[[I can't add a series and there is nothing in the calendar?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-add-a-series-and-there-is-nothing-in-the-calendar]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
 [[I run Dtv 24/7. How do I stop Dtv from maximising its window?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-run-dtv-247-how-do-i-stop-dtv-maximising-its-window]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
@@ -167,6 +168,12 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## I can't add a series and there is nothing in the calendar?
+
+----stuff-goes-here---------
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## I can't connect the DuckieTV torrent client using localhost in the address field?
 - If your DNS is not resolving *localhost*, you may need to add it to your host table.    
 For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` file with a plain text editor (such as notepad) and make sure there is an entry that looks like this:   
@@ -176,8 +183,7 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 - If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
 ![](http://i.imgur.com/bEt1ktn.png)
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
 ## I run Dtv 24/7. How do I stop Dtv maximising its window?
 There is an Internal Daily Reset that DuckieTV performs a couple seconds after midnight so that all the schedules and calendar events are set for the new day.       
      
