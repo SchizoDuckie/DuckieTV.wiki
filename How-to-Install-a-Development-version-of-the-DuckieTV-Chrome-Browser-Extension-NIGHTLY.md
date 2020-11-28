@@ -1,7 +1,7 @@
 ***
 # ALERT
-With the Chrome Web store not publishing DuckieTV Nightly extension updates (see [ticket #1233](https://github.com/SchizoDuckie/DuckieTV/issues/1233) for details),     
-here is an alternate method to install the DuckieTV Nightly chrome extension 
+With the Google Chrome Web store not publishing DuckieTV Nightly extension updates (see [ticket #1233](https://github.com/SchizoDuckie/DuckieTV/issues/1233) for details),     
+here is an alternate method to install the DuckieTV Nightly Chrome extension 
 1. Download the DuckieTV Nightly Chrome extension zip file *.chrome-browseraction.zip (action mode) Or *.chrome-newtab.zip (newtab mode) from https://github.com/DuckieTV/Nightlies/releases 
 2. Unpack the contents to a local folder of your choice
 3. Access your chrome browser
