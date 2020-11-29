@@ -176,7 +176,7 @@ So now Dtv cannot read/write records from/to the DB. In most cases the DB is fin
 The simplest way to do this is the following:     
 - Shutdown Dtv.     
 - Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv data folder. For the standalone, that's the DuckieTV-Standalone folder where you found the DB, and for extensions, its the chrome-extension_*_0 folder where you found the DB.     
+- Next, delete the Dtv data folder. For the standalone, that's the **DuckieTV-Standalone** folder where you found the DB, and for extensions, its the **chrome-extension_*_0** folder where you found the DB.     
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - Add a single series just to be sure you can access the DB and read/write to it again.
 - Shutdown Dtv.     
