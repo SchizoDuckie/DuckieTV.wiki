@@ -180,7 +180,7 @@ The simplest way to do this is the following:
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - Add a single series just to be sure you can access the DB and read/write to it again.
 - Shutdown Dtv.     
-- Now go back to the full database path you located in the second step, and replace that DB file with the one you saved earlier, renaming it to match the filename you are about to replace. (Usually the new DB's filename is 1).     
+- Now go back to the full database path you located in the second step, and replace that DB file with the one you saved earlier, renaming it to match the filename you are about to replace. (Usually the new DB's filename is **1**).     
 - Start DuckieTV and you should be good to go.     
     
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
