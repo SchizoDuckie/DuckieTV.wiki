@@ -185,7 +185,7 @@ The simplest way to do this is the following:
 - Start DuckieTV and you should be good to go.     
 ### For Chrome Browser Extension:
 - Start Dtv
-- press PF12 (windows/linux) cmd-alt-i (MacOS) to open the **development tools** page
+- press **PF12** (windows/linux) or **cmd-alt-i** (MacOS) to open the **development tools** page
 - click on the **applications** tab
 - click on the **down-arrow** of the **local storage** link on the left column
 - and **right click** on the link below labelled **chrome-extension://idofthechromewextension** 
