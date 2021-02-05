@@ -18,7 +18,7 @@ NOTE: It can take up to a few days before Trakt.tv updates a series info, but if
 
 Miscellaneous
 -------------
-For more information of Trakt.tv's use of TMDB and TVDB see this article [here](https://support.trakt.tv/knowledgebase/articles/151225-how-do-i-add-a-missing-tv-show)     
+For more information of Trakt.tv's use of TMDB and TVDB see this article [here](https://support.trakt.tv/knowledgebase/articles/151225-how-do-i-add-a-missing-tv-show).     
 You can check what DuckieTV knows about a show by going to that show's detail page.    
 In order for the show to be correctly placed in the calendar (adjusted to your local date/time) the show needs to have to correct **Country** loaded for the **Network** that is broadcasting the original show.    
 For example, *The Block* is broadcast by *Nine Network* in *Australia*. So you need to add or edit *The Block* on TMDB so that the **Country** is *Australia*.    
