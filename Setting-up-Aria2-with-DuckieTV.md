@@ -28,6 +28,11 @@ rpc-secret=Your-RPC-secret-Token
 dir=c:/temp
 ```
   
+An example of starting aria2 on windows with the config file 
+```
+c:/programdata/aria2c/aria2c --conf-path=c:/home/garfield69/.aria2.conf
+```
+    
 Once the program is running, you need to start up **DuckieTV** and
 ### configure the DuckieTV Aria2 Integration.
 - Start up DuckieTV and click on the **Settings** Icon    
