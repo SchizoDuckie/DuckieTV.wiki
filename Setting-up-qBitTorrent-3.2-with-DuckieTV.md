@@ -66,7 +66,8 @@ Start up **DuckieTV** and
 
 ![](http://i.imgur.com/6ZOkZGK.png)
 
-If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side and a **Status: Connected to qBitTorrent 3.2+ API** on the right hand side.    
+If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side     
+and a **Status: Connected to qBitTorrent 3.2+ API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
 
 ### Problems?
