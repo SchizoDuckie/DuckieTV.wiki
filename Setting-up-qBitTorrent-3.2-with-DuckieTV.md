@@ -61,12 +61,14 @@ Start up **DuckieTV** and
 - Click on the **Test and Save** button    
 ![](http://i.imgur.com/EOVM94B.png)
 
-- You are connected!    
+- You are connected!     
+**Note:** connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it usually should clear within 30 seconds. 
+
 ![](http://i.imgur.com/6ZOkZGK.png)
 
 If all went well, you should see a green dot next to the **DuckieTV qBitTorrent Icon** on the left hand side and a **Status: Connected to qBitTorrent 3.2+ API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
-**Note:** connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it should clear within the time window. 
+**Note:** connecting to qBt 4.2+ can take Dtv longer than earlier releases. When waiting for the **Test and Save** results, please allow up to 30 seconds before looking for problems if it has not connected. You may see a not-connected error right at the start but it usually should clear within 30 seconds. 
 
 ### Problems?
 - Did you wait long enough for the connection to be established before closing the Integration panel?     
