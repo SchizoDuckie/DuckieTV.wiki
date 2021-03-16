@@ -5,7 +5,7 @@ If the show is Anime, read this [wiki](https://github.com/SchizoDuckie/DuckieTV/
 First, a little background
 --------------------------
 As you may know, DuckieTV fetches show information from [Trakt.TV](https://trakt.tv/), which in turn uses data from [TMDB](https://www.themoviedb.org/).    
-TMDB is used for the top level show info like title, year, genres, and country and for all season and episode info.     
+TMDB is used for the top level show info like title, year, genres, country and for all the season and episode info.     
 
 What to do
 ----------
