@@ -26,7 +26,6 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
-[[Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-doesnt-the-f12-key-or-cmd-alt-i-work-on-the-duckietv-standalone-stable-version]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
@@ -294,14 +293,6 @@ For an example of using FileBot with DuckieTV, read [this wiki](https://github.c
 ## Why does the Tray not work on Ubuntu?
 Just install libappindicator1 package and it will start working again.    
 `sudo apt-get install libappindicator1`
-
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
-***
-## Why doesn't the F12 key or Cmd-Alt-I work on the DuckieTV Standalone Stable version?
-The **Stable** releases of the *Standalone DuckieTV* app do not include the NWJS *Software Development Kit* (SDK) that provides the *Developer Tools* (DT) panels. This is done to reduce program size and memory usage.    
-So the **F12** key (windows and linux) or the **Cmd-Alt-I** key sequence (OSX) which open the SDK DT panels are only available on the *Standalone* **Nightly** releases.    
-
-And of course, all the Chrome Browser Extension versions of DuckieTV include access to the DT panels, since this is provided by the Chrome Browser itself.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
