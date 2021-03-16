@@ -50,7 +50,7 @@ If it does not present the PIN popup then check your browser *content settings* 
 ***
 ## Can DuckieTV search for Anime torrents?
 
-First a little background. As you may know, DuckieTV gets all its data from the [Trakt.TV](https://trakt.tv/) service, which in turn aggregates data from [TVDB](http://thetvdb.com/) and [TMDB](https://www.themoviedb.org/). See this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV) for a more detailed description.     
+First a little background. As you may know, DuckieTV gets all its data from the [Trakt.TV](https://trakt.tv/) service, which in turn aggregates data from [TMDB](https://www.themoviedb.org/). See this [wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV) for a more detailed description.     
 DuckieTV then can use this data to help you search for episode torrents, using the standard *SeriesName SxxExx* naming scheme.      
 
 But unlike the *regular TV torrent scene*, where the major scene groups got together and agreed on a common naming scheme for episode torrents, the *Anime scene* is, to put it bluntly, a dog's breakfast of different naming methods.    
