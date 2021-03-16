@@ -3,19 +3,6 @@
 
 **Note:** Chrome Browsers on Windows XP and Windows Vista are not supported.     
 
-### Backup
-If you have been using a *PROD* version, you may want to clone it's Database for use with *DEV*. To do this you need to
-- start **DuckieTV** and click on the **Settings Icon**    
-![](http://i.imgur.com/pGuuzVt.png)
-- click on the **Backup** button    
-![](http://i.imgur.com/uCVi8RR.png)
-- and then on the **Create Database Backup** button    
-![](http://i.imgur.com/NaCxjXi.png)
-- and now click on the **Backup Ready! Click to Download** button    
-![](http://i.imgur.com/46tYjjx.png)
-- and then click on the **Save** button to store your backup.    
-![](http://i.imgur.com/VS30B9O.png)
-
 ### Extracting the archive
   - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.    
 
@@ -45,11 +32,6 @@ Now we can
 - and find where you saved the **unpacked archive** and click on the **OK** button    
 ![](http://i.imgur.com/ob1QN2w.png)
 
-### Note:
-You may wish to disable *PROD* to prevent confusion with TABs or Buttons, so    
-- find your *PROD* entry in the extensions list, and click on the **Enabled** check box so that it is no longer ticked    
-![](http://i.imgur.com/obc3UFi.png)
-
 Now you can
 ### Start up *DEV*
 - Click on your new TAB, or Button to launch it. You are now running the *DEV* version!!    
@@ -65,7 +47,7 @@ Now you can
 - and wait until the import is complete.    
 
 
-**(ii)** *DEV* does not Auto-Update its code as *PROD* can, so if you want to continue using the latest *DEV* version you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-SOURCE#pre-requisites]].    
+**(ii)** *DEV* does not Auto-Update its code, so if you want to continue using the latest *DEV* version you will need to periodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Chrome-Browser-Extension-SOURCE#pre-requisites]].    
 After unpacking the archive to the same folder as before, you need to let Chrome know of the changes by    
 ### Refreshing the Browser Extension
 - from your Chrome Browser, access the Extensions page and find the existing *DEV* extension    
