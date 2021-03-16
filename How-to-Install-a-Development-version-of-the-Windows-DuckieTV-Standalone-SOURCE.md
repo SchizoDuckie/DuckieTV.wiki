@@ -37,8 +37,11 @@
 ***
 # ALERT
 Some systems are unable to load the scripts in standalone-background.js fast enough, leading to errors in the DuckieTV startup.    
-Symptoms include the calendar being empty of events.   
-Opening the background log (by right clicking the mouse and selecting the *inspect background page* menu, shows errors such as *Uncaught ReferenceError: CRUD is not defined*, and other assorted errors.     
+Symptoms include: 
+- the calendar being empty of events,      
+- Opening the background log (by right clicking the mouse and selecting the *inspect background page* menu), shows errors such as *Uncaught ReferenceError: CRUD is not defined*,      
+- and other assorted errors.      
+      
 The circumvention is as follows:     
 - open the file standalone-background.js with a plain text editor and delete the content.
 - paste and copy the contents of the following files into the standalone-background file, in the following order, separating each file paste with a semicolon
