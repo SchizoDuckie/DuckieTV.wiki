@@ -231,9 +231,8 @@ Navigate to the *Settings > Display* side panel, and disable the *Notifications*
 ## Where does DuckieTV keep its local database?
 The path to the local DuckieTV database may be different depending on a number of factors:     
 - the platform **OS**
-- using Google Web Store DuckieTV **Chrome Browser Extension** vs DuckieTV **Standalone**
-- Extensions in Developer Mode, loaded from Unpacked Extension 
-- using DuckieTV **Stable** or **Nightly**    
+- using DuckieTV **Standalone**
+- using Chrome Browser Extensions in Developer Mode, loaded from Unpacked Extension 
 
 After a first time installation of DuckieTV the name of the database will be `1`, and if the database has been reinitialised, then that number may be incremented by 1 each time, to `2`, `3`, etc.     
 
@@ -242,30 +241,7 @@ In the paths below, `<profile>` can be one of the following:
 - Profile 1 (or Profile 2, etc)
 - `<username>` (the current OS login name)
 
-#### ![](http://i.imgur.com/5UwmRVR.png)Android
-- Stable    
-  - Standalone (nwjs 0.13.x and newer)   
-    `to be confirmed (tbc)`    
-  - Chrome Browser Extension *BrowserAction*    
-    `The Android Chrome Browser does not support extensions`    
-  - Chrome Browser Extension *NewTab*    
-    `The Android Chrome Browser does not support extensions`    
-- Nightly    
-  - Standalone (nwjs 0.13.x and newer)   
-    `tbc`    
-  - Chrome Browser Extension *BrowserAction*    
-    `The Android Chrome Browser does not support extensions`    
-  - Chrome Browser Extension *NewTab*    
-    `The Android Chrome Browser does not support extensions`     
-
 #### ![](http://i.imgur.com/Tm3GZN1.png)Linux
-- Stable    
-  - Standalone (nwjs 0.13.x and newer)   
-    `~/.config/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction*    
-    `~/.config/Google/Chrome/<profile>/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
-  - Chrome Browser Extension *NewTab*    
-    `~/.config/Google/Chrome/<profile>/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -275,13 +251,6 @@ In the paths below, `<profile>` can be one of the following:
     `~/.config/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 #### ![](http://i.imgur.com/mntPFcL.png)OSX
-- Stable    
-  - Standalone (nwjs 0.13.x and newer)   
-    `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction*    
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
-  - Chrome Browser Extension *NewTab*    
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
@@ -291,13 +260,6 @@ In the paths below, `<profile>` can be one of the following:
     `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 #### ![](http://i.imgur.com/G5EOTeN.png)Windows
-- Stable    
-  - Standalone (nwjs 0.13.x and newer)   
-    `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction*    
-    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_cdfkaloficjmdjbgmckaddgfcghgidei_0`    
-  - Chrome Browser Extension *NewTab*    
-    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_hkbamkappmgfjjahmnlngibomenmbbdf_0`    
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
