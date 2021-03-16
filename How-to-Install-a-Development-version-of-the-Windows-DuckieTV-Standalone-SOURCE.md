@@ -9,7 +9,7 @@
 ### Extracting the archives
   - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.    
   - and do the same for the __nwjs-v\*-\*.\*__ archive.    
-  - now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.    
+  - now copy all the files from within the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.    
 
 ### Optionally change *DEV* Database location
   - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.    
