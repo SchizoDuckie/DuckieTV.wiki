@@ -1,8 +1,6 @@
 ### References
 In this guide, I will be using:
 
- *PROD* to refer to the *Production Standalone DuckieTV* version (the published release), and
-
  *DEV* to refer to the *Development Standalone DuckieTV* version (the GitHub source).
 
  *NIGHTLY* to refer to the Nightly build package of DEV, and 
@@ -14,7 +12,7 @@ In this guide, I will be using:
 So you are keen to try out the greatest and latest version of DuckieTV. Terrific.
 
 
-**Fair warning:** *DEV* is a work in progress (a canary release). You may find incomplete features and/or come across unexpected errors or surprises.
+**Fair warning:** In the early days, DEV was a work in progress (a canary release). You may find incomplete features and/or come across unexpected errors or surprises. But these days its actually quite stable as changes are complete and well tested.
 
 
 This is a step by step guide on how to install the latest *DEV* version for Windows.
