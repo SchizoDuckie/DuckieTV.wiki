@@ -6,34 +6,14 @@
 
   - DuckieTV **Development version**. [Get the latest DuckieTV version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)    
 
-### Backup
-before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.    
-- start **DuckieTV** and click on the **Settings Icon**     
-![](http://i.imgur.com/pGuuzVt.png)
-- click on the **Backup** button    
-![](http://i.imgur.com/uCVi8RR.png)
-- and then on the **Create Database Backup** button    
-![](http://i.imgur.com/NaCxjXi.png)
-- and now click on the **Backup Ready! Click to Download** button    
-![](http://i.imgur.com/46tYjjx.png)
-- and then click on the **Save** button to store your backup.    
-![](http://i.imgur.com/VS30B9O.png)
-
 ### Extracting the archives
   - Extract the **DuckieTV-angular.zip** archive to your favourite development directory/folder.    
   - and do the same for the __nwjs-v\*-\*.\*__ archive.    
   - now copy all the files from the __nwjs-v\*-\*.\*__ folder to the **DuckieTV-angular** folder.    
 
-### Using prior Databases
-If you were previously using a *PROD* release, you can choose to continue using that Database with your *DEV* version.    
-
-**Warning:** *DEV* may upgrade the Database to suit its current needs, so it is not recommended that you subsequently start up *PROD*, until it has been upgraded to the same (or newer) version as *DEV*, because the Database may no longer be compatible.     
-
-If you would rather keep the Databases separate then you need to    
-
-### Change *DEV* Database location
+### Optionally change *DEV* Database location
   - Find the file called **package.json** and edit it with you favourite Plain-Text Editor.    
-  - look for line **106** `  "name": "DuckieTV-Standalone",` and change it:    
+  - look for line **72** `  "name": "DuckieTV-Standalone",` and change it:    
 
     for example: `  "name": "DuckieTV-Standalone-Dev",`    
   - and **save** your change.    
@@ -52,7 +32,7 @@ If you would rather keep the Databases separate then you need to
 - and wait until the import is complete.    
 
 
-**(ii)** *DEV* does not Auto-Notify you that a new version is available as *PROD* can, so if you want to continue using the latest *DEV* version, you will need to regularly fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#pre-requisites]].    
+**(ii)** *DEV* does not Auto-Notify you that a new version is available, so if you want to continue using the latest *DEV* version, you will need to reriodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#pre-requisites]].    
 
 ***
 # ALERT
