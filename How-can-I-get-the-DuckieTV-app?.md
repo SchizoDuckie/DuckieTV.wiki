@@ -1,5 +1,6 @@
 The DuckieTV App can be installed on a variety of platforms.      
-Currently available as a Chrome Browser Extension and as Stand-Alone binaries for ![](http://i.imgur.com/G5EOTeN.png)*Windows* (Windows 7, 8.1, 10), ![](http://i.imgur.com/Tm3GZN1.png)*Linux* (Debian, Ubuntu 15.10 and newer), ![](http://i.imgur.com/mntPFcL.png)*Mac OSX* (10.10 and newer) , and you can also try the basic features on the online **DEMO** version. 
+Currently available as Stand-Alone binaries for ![](http://i.imgur.com/G5EOTeN.png)*Windows* (Windows 7, 8.1, 10), ![](http://i.imgur.com/Tm3GZN1.png)*Linux* (Debian, Ubuntu 15.10 and newer), ![](http://i.imgur.com/mntPFcL.png)*Mac OSX* (10.10 and newer) ,    
+as a Chrome Browser Extension and you can also try the basic features with the online **DEMO** version. 
 
 Install DuckieTV Nightly Standalone
 -------------------------------------------
