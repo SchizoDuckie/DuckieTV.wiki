@@ -1,4 +1,4 @@
-So you are using a BitTorrent client That DuckieTV currently is not aware of, (maybe a Streaming player, or a Web Torrent running on your browser, or some other torrent client that does not have an API/WEB interface) on the same computer as DuckieTV.   
+So you are using a BitTorrent client That DuckieTV is currently not aware of, (maybe a Streaming player, or a Web Torrent running on your browser, or some other torrent client that does not have an API/WEB interface) on the same computer as DuckieTV.   
 Can you get Dtv to pass torrents to this local client?
 
 Possibly. As long as that local client is set up as the OS default magnet/.torrent client, then it should be possible for  Dtv to submit magnets and .torrents to the OS and let the OS initiate the default client to handle the request.   
