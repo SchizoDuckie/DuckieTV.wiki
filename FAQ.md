@@ -4,6 +4,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 
 [[Can DuckieTV search for Anime torrents?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#can-duckietv-search-for-anime-torrents]]    
 [[Can I help DuckieTV with Language Translations?|https://github.com/SchizoDuckie/DuckieTV/wiki/Can-I-help-DuckieTV-with-Language-Translations%3F]]    
+[[Can I run DuckieTV Standalone on ARMv7?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-run-a-DuckieTV-Standalone-for-ARMv7]]    
 [[How can I get the DuckieTV app?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-get-the-DuckieTV-app%3F]]    
 [[How can I make corrections to shows on DuckieTV?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-make-corrections-to-shows-on-DuckieTV]]   
 [[How can I make the fonts larger or smaller?|https://github.com/SchizoDuckie/DuckieTV/wiki/How-can-I-make-the-fonts-larger-or-smaller%3F]]   
