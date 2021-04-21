@@ -1,4 +1,4 @@
-As you may know, the DuckieTV standalone pre-build packages that are available from the [Nightly repo](https://github.com/DuckieTV/Nightlies/releases) are build using the official [NWJS](https://github.com/nwjs/nw.js) run time environment, which only supports [Windows, Linux AMD and OSx](https://nwjs.io/downloads/).     
+As you may know, the DuckieTV standalone pre-build packages that are available from the [Nightly repo](https://github.com/DuckieTV/Nightlies/releases) are built using the official [NWJS](https://github.com/nwjs/nw.js) run time environment, which only supports [Windows, Linux AMD and OSx](https://nwjs.io/downloads/).     
     
 What about **ARMv7** you say?     
 There is a ARMv7 NWJS binary available from the community at [LeonardLaszlo/nw.js-armv7-binaries](https://github.com/LeonardLaszlo/nw.js-armv7-binaries)      
