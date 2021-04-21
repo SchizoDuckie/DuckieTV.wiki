@@ -3,7 +3,7 @@ As you may know, the DuckieTV standalone pre-build packages that are available f
 What about **ARMv7** you say?     
 There is a ARMv7 NWJS binary available from the community at [LeonardLaszlo/nw.js-armv7-binaries](https://github.com/LeonardLaszlo/nw.js-armv7-binaries)      
      
-Note that this is not an official NWJS package, so it is not supported by the DuckieTV team.
+Note that this is not an official NWJS package, so it is not supported by either the NWJS or the DuckieTV teams.
 
 ### Pre requisites:
   - NW.js **ARMv7**. [Get the latest download here](https://github.com/LeonardLaszlo/nw.js-armv7-binaries/releases)     
