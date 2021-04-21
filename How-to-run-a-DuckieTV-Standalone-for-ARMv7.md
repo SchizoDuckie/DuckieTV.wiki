@@ -22,14 +22,14 @@ The NW.js binary can be executed on Linux ARMv7 devices with the following comma
 
 ***
 # ALERT
-Some systems are unable to load the scripts in standalone-background.js fast enough, leading to errors in the DuckieTV startup.    
+Some systems are unable to load the scripts contained in **standalone-background.js** fast enough, leading to errors in the DuckieTV startup.    
 Symptoms include: 
 - the calendar being empty of events,      
 - Opening the background log (by right clicking the mouse and selecting the *inspect background page* menu), shows errors such as *Uncaught ReferenceError: CRUD is not defined*,      
 - and other assorted errors.      
       
 The circumvention is as follows:     
-- open the file standalone-background.js with a plain text editor and delete the content.
+- open the file **standalone-background.js** with a plain text editor and delete the content.
 - paste and copy the contents of the following files into the standalone-background file, in the following order, separating each file paste with a semicolon
 ```javascript
 js/vendor/CRUD.js
@@ -41,4 +41,4 @@ js/background.js
 This will be resolved once https://github.com/nwjs/nw.js/issues/5769 is completed.
 ***
 ### Problems?
-- Sorry, can't help you. The ARMv7 build is not supported by the DuckieTV team. You are on your own.
+- Sorry, can't help you. The ARMv7 build is not supported by either the NWJS or the DuckieTV team. You are on your own.
