@@ -5,7 +5,7 @@ This guide is based on my installation on the **Windows 7** platform, but it sho
 Aria2 **1.35.0** *or newer*. [Get the latest version at the official download site here](https://github.com/aria2/aria2/releases)
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
-Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
 
 
 ### Documents
