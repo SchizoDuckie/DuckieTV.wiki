@@ -7,7 +7,7 @@ tTorrentLite **1.5.12** *or newer*. [Get the latest version at the Android Play 
 tTorrent Pro **1.5.12** *or newer*. [Get the latest version at the Android Play store](https://play.google.com/store/apps/details?id=hu.tagsoft.ttorrent.noads)      
 
 ~~DuckieTV **1.1.6** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
-Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
 
 Once you have installed **tTorrentLite** or **tTorrent Pro**, you will need to    
 
