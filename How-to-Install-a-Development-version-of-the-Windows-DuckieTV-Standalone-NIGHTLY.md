@@ -1,5 +1,5 @@
 ### Pre requisites:
-  - DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases)    
+  - DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)    
 
 **Note:** Windows XP and Windows Vista are not supported.     
 
