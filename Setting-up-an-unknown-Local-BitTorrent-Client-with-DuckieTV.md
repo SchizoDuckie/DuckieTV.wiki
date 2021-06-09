@@ -7,7 +7,7 @@ However, the caveat is that Dtv will not be able to track the progress of the to
  
 ### Pre requisites:
 
-DuckieTV **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)
+DuckieTV **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)
 
 ***
 Once you have installed your local BitTorrent client and made it the default program for magnets and .torrents in your OS settings
