@@ -12,7 +12,7 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 
 **Note:** *Windows XP*, *Windows Vista* and *Android* are no longer supported.
 
-* [Get the latest release direct from GitHub here](https://github.com/DuckieTV/Nightlies/releases/)
+* [Get the latest release direct from GitHub here](https://github.com/DuckieTV/Nightlies/releases/latest)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
 Install DuckieTV Nightly For Chrome Browser
