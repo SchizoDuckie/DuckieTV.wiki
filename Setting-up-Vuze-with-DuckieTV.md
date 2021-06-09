@@ -7,7 +7,7 @@ Vuze Bittorrent **5.6.x.x** *or newer*. [Get the latest version at the official 
 Vuze Web Remote **0.5.9** *or newer*. [Installed using the Vuze Plugin manager, described below.](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-with-DuckieTV#access-the-vuze-plugin-manager) 
 
 ~~DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
-Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
 
 ### Documents
 The Vuze user guide can be found at http://wiki.vuze.com/w/User_Guide     
