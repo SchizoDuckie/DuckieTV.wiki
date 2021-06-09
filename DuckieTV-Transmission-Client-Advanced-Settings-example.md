@@ -3,7 +3,8 @@ This is a guide to help you set up DuckieTV 1.1.5+ with a **Transmission Service
 This guide uses the *justseed.it transmission seed box service* as an example. You will need to adjust the DuckieTV Transmission Client settings to suit the requirements of your chosen Transmission Service Provider.    
 
 ### Pre requisites:
-DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)    
+~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~    
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
 
 ### Server Provider Set up
 This will obviously depend on the service provider. As an example, the justseed.it service requires you to visit your account options page and check the "Use API?" flag and apply the change. A new API Key will be generated (40-characters in length) and presented to you on the same page.    
