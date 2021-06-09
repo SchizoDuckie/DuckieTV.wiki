@@ -4,7 +4,7 @@ This is a step by step guide on how to set-up **rTorrent** with DuckieTV.
 rTorrent **0.9.x** *or newer*. [Get the latest version at the official download site here](https://rakshasa.github.io/rtorrent/)
 
 ~~DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
-Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases)     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
 
 
 ### Documents
