@@ -175,14 +175,14 @@ So now Dtv cannot read/write records from/to the DB. In most cases the DB is fin
      
 The simplest way to do this is the following:  
 
-### If you have a Dtv Backup file
+### For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
-- Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder.     
+- Find out where the data and settings folder is stored. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
+- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder in the path you found above.     
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).
-- click on the Import a Backup and provide the location of your Dtv Backup file
-- The restore should not take much more than a couple minutes
-- Restart Dtv to ensure all the settings that have been restore in from the backup are applied, and you should be good to go.
+- click on the **Import a Backup** and provide the location of your Dtv Backup file
+- The restore should only take about a couple minutes
+- Restart Dtv to ensure all the settings that have been restored from the backup are applied, and you should be good to go.
 ### For Standalone without a backup:
 - Shutdown Dtv.     
 - Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
