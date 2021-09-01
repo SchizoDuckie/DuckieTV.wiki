@@ -173,8 +173,17 @@ This has cropped up a few times before, so I have decided to add these recovery 
 So some external event outside of Dtv's control (For Standalone: a system clean up cycle, a system's update, a disk clean up app, some security app, I don't know what; for Chrome Browser: a Browser update or clean up cycle or I don't know what) has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
 So now Dtv cannot read/write records from/to the DB. In most cases the DB is fine, so its just a matter of restoring the settings.    
      
-The simplest way to do this is the following:     
-### For Standalone:
+The simplest way to do this is the following:  
+
+### If you have a Dtv Backup file
+- Shutdown Dtv.
+- Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
+- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder.     
+- Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).
+- click on the Import a Backup and provide the location of your Dtv Backup file
+- The restore should not take much more than a couple minutes
+- Restart Dtv to ensure all the settings that have been restore in from the backup are applied, and you should be good to go.
+### For Standalone without a backup:
 - Shutdown Dtv.     
 - Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
 - Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder where you found the DB.     
@@ -183,7 +192,7 @@ The simplest way to do this is the following:
 - Shutdown Dtv.     
 - Now go back to the full database path you located in the second step, and replace that DB file with the one you saved earlier, renaming it to match the filename you are about to replace. (Usually the new DB's filename is **1**).     
 - Start DuckieTV and you should be good to go.     
-### For Chrome Browser Extension:
+### For Chrome Browser Extension without a backup:
 - Start Dtv
 - press **PF12** (windows/linux) or **cmd-alt-i** (MacOS) to open the **development tools** page
 - click on the **applications** tab
