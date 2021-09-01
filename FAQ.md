@@ -195,7 +195,7 @@ The simplest way to do this is the following:
 - Note that you will have to apply your personal settings afresh as these were lost.     
 ### For Chrome Browser Extension without a backup:
 - Start Dtv
-- press **PF12** (windows/linux) or **cmd-alt-i** (MacOS) to open the **development tools** page
+- press **F12** (windows/linux) or **cmd-alt-i** (MacOS) to open the **development tools** page
 - click on the **applications** tab
 - click on the **down-arrow** of the **local storage** link on the left column
 - and **right click** on the link below labelled **chrome-extension://idofthechromewextension** 
