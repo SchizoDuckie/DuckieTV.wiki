@@ -315,5 +315,6 @@ Just install libatomic1 package and it will work.
 **Note** There may be stub DuckieTV tasks active which will prevent DuckietV from starting up.     
          Simplest to reboot machine to clean them up.
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
+***
 - If there are any errors with the answers to these FAQs, or you want a new question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
