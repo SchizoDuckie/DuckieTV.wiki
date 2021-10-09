@@ -311,7 +311,7 @@ Just install libappindicator1 package and it will start working again.
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## Why does Standalone Dtv not work on Ubuntu21 or Lubuntu21?
-The NWJS runtime environment includes Node.JS (Which Dtv does not use) and node requires a library that is currently not included in the NWJS packages.       
+The NWJS runtime environment that the Standalone Dtv runs under includes Node.js, and recent versions of Node.js require the libatomic1 library.       
 For now the solution is to just install the libatomic1 package. Open a terminal and run `sudo apt-get install libatomic1`       
 **Note** If you ran Dtv prior to the node install, then there may be stub DuckieTV tasks still active which will prevent DuckietV from starting up after your node install is completed.     
          Simplest way to deal with this is to reboot your machine.
