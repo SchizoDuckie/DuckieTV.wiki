@@ -27,6 +27,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
+[[Why does Standalone Dtv not work on Lubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-lubuntu]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
@@ -308,4 +309,11 @@ Just install libappindicator1 package and it will start working again.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
+## Why does Standalone Dtv not work on Lubuntu?
+Just install libatomic1 package and it will work.      
+`sudo apt-get install libatomic1`       
+**Note** There may be stub DuckieTV tasks active which will prevent DuckietV from starting up.     
+         Simplest to reboot machine to clean them up.
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
 - If there are any errors with the answers to these FAQs, or you want a new question answered, then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
