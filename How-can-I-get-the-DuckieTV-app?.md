@@ -10,9 +10,10 @@ Install DuckieTV Nightly Standalone
 -------------------------------------------
 As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser required).     
 
-**Note:** *Windows XP*, *Windows Vista* and *Android* are no longer supported.
-**Note2:** For standalone Dtv on an Lubuntu OS you also need to open a terminal and action `sudo apt-get install libatomic1`.
-**Note3:** Standalone Dtv does not work on CentOS/RedHat OS.
+**Notes:** 
+- *Windows XP*, *Windows Vista* and *Android* are no longer supported.      
+- For standalone Dtv on an **Lubuntu** OS you also need to open a terminal and action `sudo apt-get install libatomic1`.       
+- Standalone Dtv does not work on **CentOS/RedHat** OS.       
 
 * [Get the latest release direct from GitHub here](https://github.com/DuckieTV/Nightlies/releases/latest)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
