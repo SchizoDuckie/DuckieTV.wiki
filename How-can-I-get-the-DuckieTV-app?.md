@@ -15,7 +15,8 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 
 **Notes:**      
 - *Windows XP*, *Windows Vista* and *Android* are no longer supported.      
-- For standalone Dtv on an **Lubuntu** OS you also need to open a terminal and action `sudo apt-get install libatomic1`.       
+- For standalone Dtv on a **Lubuntu** OS you also need to open a terminal and      
+      action `sudo apt-get install libatomic1`.       
 - Standalone Dtv does not work on **CentOS/RedHat** OS.       
       
 
