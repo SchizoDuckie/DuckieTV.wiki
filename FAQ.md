@@ -225,7 +225,8 @@ If there is an entry like: `::  localhost` then comment it out to look like this
 - If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
 ![](http://i.imgur.com/bEt1ktn.png)
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
 ## I run Dtv 24/7. How do I stop Dtv maximising its window?
 There is an Internal Daily Reset that DuckieTV performs a couple seconds after midnight so that all the schedules and calendar events are set for the new day.       
      
