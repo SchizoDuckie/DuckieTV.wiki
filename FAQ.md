@@ -94,9 +94,9 @@ So the Dtv - Trakt.tv interaction is not a true two-way sync.
 The Trakt.tv account (a/c) is used by Dtv in the following ways:     
 1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from your Trakt.tv a/c instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your Trakt.tv a/c.
 
-2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your Trakt.tv a/c. The point of the update is to facilitate subsequent imports as first described in item (1).
+2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your Trakt.tv a/c as a History record. The point of the update is to facilitate subsequent imports as first described in item (1).
 
-3. If you add a new series via the Dtv add-a-show, it also gets sent to your Trakt.tv a/c.
+3. If you add a new series via the Dtv add-a-show, it also gets sent to your Trakt.tv a/c as a Collection record.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
