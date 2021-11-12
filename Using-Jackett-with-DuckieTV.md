@@ -121,9 +121,7 @@ Here is an example of how to create an *aggregate* DuckieTV SE:
 - (4) from the *Jackett Dashboard* click on the **copy Torznab feed** button from **any one** of your active Jackett *Indexers*    
 - (5) and paste it in the **Jackett Torznab** box of the DuckieTV *Jackett Search Engines* Dialogue    
 - (6) Edit the Torznab entry, replacing the *Indexer* name with **all**.    
-    For example    
-    on Jackett 0.7.xxxx `http://127.0.0.1:9117/torznab/all` and     
-    on Jackett 0.8.xxxx `http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/`
+    For example `http://127.0.0.1:9117/api/v2.0/indexers/all/results/torznab/`
 - (7) press the **Save New Engine** button to store your change.
   ![](http://i.imgur.com/Y241bBV.png)
   ![](http://i.imgur.com/34hpx2x.png)
