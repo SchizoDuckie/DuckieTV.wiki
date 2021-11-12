@@ -15,7 +15,7 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 [[DuckieTV Jackett problems and solutions|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#duckietv-jackett-problems-and-solutions]]   
 ***
 ### Pre requisites:   
-Jackett **0.8.136.0** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases)   
+Jackett **0.8.136.0** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases/latest)   
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
 Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest) 
