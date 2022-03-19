@@ -90,13 +90,15 @@ We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV
 Dtv was not designed to be a Trakt.tv app (like some of the other iphone/android phone apps out there).     
 Dtv came first, and the Trakt.tv interface was added later, for use in setting up Dtv during installation.      
 So the Dtv - Trakt.tv interaction is not a true two-way sync.      
+
+Dtv does not need to have a Trakt.tv account to work. You add shows using the Dtv add-a-ahow, and Dtv fetched updates of the show details and episodes from the  Trakt.tv API servers.
      
-The Trakt.tv account (a/c) is used by Dtv in the following ways:     
+If you have set up a Trakt.tv account (a/c) and set up Dtv to connect to it, the it is used by Dtv in the following ways:     
 1. During a Dtv import (when you are starting Dtv up the first time, or resetting after a wipe), you can fetch all the series, and the episode states (collected, watched) from your Trakt.tv a/c instead of using a Dtv backup import. This is the only time that Dtv fetches anything from your Trakt.tv a/c.
 
 2. Whenever you change the state of an episode on Dtv (downloaded, watched), it sends that update to your Trakt.tv a/c as a History record. The point of the update is to facilitate subsequent imports as first described in item (1).
 
-3. If you add a new series via the Dtv add-a-show, it also gets sent to your Trakt.tv a/c as a Collection record.
+3. If you add a new series via the Dtv add-a-show, that show also gets sent to your Trakt.tv a/c as a Collection record.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
