@@ -82,6 +82,7 @@ Please note that being connected is not a guarantee that everything is operation
 - If after 30 seconds the connection is still not established, try closing both **qBitTorrent 3.2+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 3.2+ icon**. Within. 30 seconds the Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed. Red and Orange may cycle a couple times during this period.
 - Did you recently upgrade qBt to a new version?     
   Sometime the new releases require you to re-enter and save the apps' webui password, as the new version changes the encryption method. So save the qBt apps' webui password one more time, exit and restart the qBt app, start Dtv and try again.
+- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
 - Still not connected? See if you can connect and login to the qBitTorrent 3.2+ WEBUI directly via your Browser. for example, 
 at the address box paste `http://localhost:8080` and press enter.
 ![](https://i.imgur.com/8yom0aa.png)
