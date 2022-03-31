@@ -1,8 +1,8 @@
 This is a step by step guide on how to set-up **Tixati** with DuckieTV.
-This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
+This guide is based on my installation on the **Windows 10** platform, but this guide should hold true across other platforms (more or less).
 
 ### Pre requisites:
-Tixati **2.xx** *or newer*. [Get the latest version at the official download site here](http://www.tixati.com/download/)
+Tixati **2.86** *or newer*. [Get the latest version at the official download site here](http://www.tixati.com/download/)
 
 ~~DuckieTV **1.1.4** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
 Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
