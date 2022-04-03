@@ -180,16 +180,20 @@ The simplest way to do this is the following:
 
 ### For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
-- Find out where the data and settings folder is stored. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder in the path you found above.     
+- Delete the Dtv data folder, which is the **DuckieTV-Standalone** folder in one of the systems below:
+  - windows: `C:\Users\<username>\AppData\Local\DuckieTV-Standalone`
+  - linux: `~/.config/DuckieTV-Standalone`  
+  - MacOSx: `~/Library/Application Support/DuckieTV-Standalone`
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).
 - click on the **Import a Backup** and provide the location of your Dtv Backup file
 - The restore should only take about a couple minutes
 - Restart Dtv to ensure all your personal settings that have been restored from the backup are applied, and you should be good to go.
 ### For Standalone without a backup:
 - Shutdown Dtv.     
-- Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder where you found the DB.     
+- Delete the Dtv data folder, which is the **DuckieTV-Standalone** folder in one of the systems below:
+  - windows: `C:\Users\<username>\AppData\Local\DuckieTV-Standalone`
+  - linux: `~/.config/DuckieTV-Standalone`  
+  - MacOSx: `~/Library/Application Support/DuckieTV-Standalone`  
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - Add a single series just to be sure you can access the DB and read/write to it again.
 - Shutdown Dtv.     
