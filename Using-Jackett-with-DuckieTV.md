@@ -141,9 +141,7 @@ Those indexers' sites that present the torrent download links on their main sear
 But indexers that require Jackett to navigate to a secondary torrents-details page to provide a magnet download link can sometimes cause DuckieTV issues, such as the download link not being resolved when DuckieTV tries to pass it to its  connected torrent client for processing.      
 
 Below are a list of indexers that have alternate download links available:      
-[~~1337x~~]() 01-Aug-2020 1337x the .torrent links are unreliable, serving click-bait adverts most of the time.   
 [[ArenaBG|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#arenabg]]   
-[~~ETTV~~]() 30-Mar-2020 ETTV only provide magnets now.    
 [[LimeTorrents|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#limetorrents]]   
 [[TorrentDownloads|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#torrentdownloads]]   
 
