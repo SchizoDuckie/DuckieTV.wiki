@@ -27,7 +27,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
-[[Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21+-or-lubuntu21+]]    
+[[Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21-or-lubuntu21]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
