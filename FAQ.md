@@ -27,7 +27,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
-[[Why does Standalone Dtv not work on Ubuntu21 or Lubuntu21?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21-or-lubuntu21]]    
+[[Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21+-or-lubuntu21+]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
@@ -314,11 +314,11 @@ Just install libappindicator1 package and it will start working again.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
-## Why does Standalone Dtv not work on Ubuntu21 or Lubuntu21?
+## Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?
 The NWJS runtime environment that the Standalone Dtv runs under includes Node.js, and recent versions of Node.js require the libatomic1 library.       
 For now the solution is to just install the libatomic1 package. Open a terminal and run `sudo apt-get install libatomic1`       
-**Note** If you ran Dtv prior to the node install, then there may be stub DuckieTV tasks still active which will prevent DuckietV from starting up after your node install is completed.     
-         Simplest way to deal with this is to reboot your machine.
+**Note** If you ran Dtv prior to the node install, then there may be stub DuckieTV tasks still active which will prevent DuckietV from starting up after your libatomic1 install is completed.     
+         Simplest way to deal with this is to reboot your machine, or start your System Monitor and kill any DuckieTV stubs.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
