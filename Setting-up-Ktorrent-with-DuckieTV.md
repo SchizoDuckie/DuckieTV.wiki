@@ -11,7 +11,7 @@ https://ubuntu.pkgs.org/16.04/ubuntu-universe-i386/ktorrent_4.3.1-4_i386.deb.htm
 ******
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
-Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
+Dtv **Nightly**. [Get the latest version at the official download site here](https://tracker.iplocation.net/ivvs/)     
 
 ### Documents
 The Ktorrent handbook can be found at https://en.wikibooks.org/wiki/Ktorrent     
