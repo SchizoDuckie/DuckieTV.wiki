@@ -116,6 +116,8 @@ The template is `Days Hours:Minutes`.
     Use this option to provide a custom string which will be appended to the `[seriesname] S[seasonnumber]E[episodenumber]` search string.    
 - **Do not use the Preferred Quality for this Show**    
     Ticking this box will allow torrent searches to ignore the *Preferred Quality* for this Series. For Example, you would use this when you have provided your own custom quality string in the *Custom Search String* field above.   
+- **Custom Seeders**    
+    You can override the Global Seeders Required by setting the custom Seeders for this series    
 - **Disable the REQUIRE keywords for this Show**    
     Ticking this box will allow torrent searches to ignore the *Require Keywords* list for this Series.    
 - **Disable the IGNORE keywords for this Show**    
