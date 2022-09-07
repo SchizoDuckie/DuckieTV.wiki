@@ -23,6 +23,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[How to set up Torrent Clients?|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]]    
 [[I can't add a series and there is nothing in the calendar?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-add-a-series-and-there-is-nothing-in-the-calendar]]    
 [[I can't connect the DuckieTV torrent client using localhost in the address field?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-cant-connect-the-duckietv-torrent-client-using-localhost-in-the-address-field]]    
+[[I have set up a Series Download path but it is no longer working|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-have-set-up-a-series-download-path-but-it-is-no-longer-working]]    
 [[I run Dtv 24/7. How do I stop Dtv from maximising its window?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#i-run-dtv-247-how-do-i-stop-dtv-maximising-its-window]]    
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
@@ -227,6 +228,12 @@ For instance, on windows 7, Edit your `C:\Windows\System32\drivers\etc\hosts` fi
 If it looks like this: `#127.0.0.1   localhost` then remove the `#`     
 If there is an entry like: `::  localhost` then comment it out to look like this `#::  localhost`      
 - If the above does not work, then just replace `localhost` with `127.0.0.1` in the *address* field of the DuckieTV *Torrent Client Integration* panel.    
+![](http://i.imgur.com/bEt1ktn.png)
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## I have set up a Series Download path but it is no longer working
+- stuff here    
 ![](http://i.imgur.com/bEt1ktn.png)
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
