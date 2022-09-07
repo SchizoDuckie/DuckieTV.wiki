@@ -249,8 +249,9 @@ In the example below the Chromium/OS interface should not get used **if the clie
 ![](http://i.imgur.com/RKKrACv.png)
   - Wait for the AutoDownload to send a magnet/.torrent to your client or manually start one using the torrent dialogue    
   - Look at the last magnet/.torrent Dtv sent to your client. If you are seeing errors, then hopefully the error points to the problem.    
-This shows the magnet/.torrent was sent via the client interface successfully    
+This shows the magnet was sent via the client interface successfully    
 ![](http://i.imgur.com/l9ymgXs.png)
+If its a .torrent you'll see `Adding via TorrentClient.addTorrentByUpload API!`     
 And this shows what the **Download path** was set to    
 ![](https://i.imgur.com/bCwRy8A.png)
   - if that Download path is wrong then go to the **Series settings** side panel and correct the error.    
