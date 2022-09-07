@@ -244,7 +244,7 @@ In the example below the the Chromium/OS interface should not get used **if the 
 ![](http://i.imgur.com/OO0lQT3.png)
 - Is your client connection Authorised? A connected Status simply means that the port was found to be active, but this does not necessarily mean that Dtv is authorised to sent commands to the client.     
   - press **F12** to open the _DevTools_ page, and **click** on the _Console_ Tab to view the log.    
-  - Enable debug mode; at the `>` prompt **paste **`localStorage.setItem('debug982', 'true')` and **press **_enter_. Then **Exit** Dtv and **Start** it up again.    
+  - Enable debug mode; at the `>` prompt **paste** `localStorage.setItem('debug982', 'true')` and **press** _enter_. Then **Exit** Dtv and **Start** it up again.    
 ![](http://i.imgur.com/RKKrACv.png)
   - wait for the AutoDownload to send a magnet/.torrent to your client or manually start one using the torrent dialogue    
   - look at the last magnet/.torrent Dtv sent to your client    
