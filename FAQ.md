@@ -239,27 +239,27 @@ So you previously set up DuckieTV Series download paths for your client to use, 
 - Is you client connected? access the **Dtv>Settings>xxxxx Integration** side-panel (where xxxxx is one of the client names from the list above) and check if the status shows a connection.    
 In the example below deluge is connected to Dtv    
 ![](http://i.imgur.com/JBdGzWl.png)
-- Is Dtv using the connection? There is an option in the Dtv settings that tells Dtv to use the Chromium/OS interface instead of the connection when sending magnets/.torrents. This option needs to be turned off.    
-In the example below the the Chromium/OS interface should not get used **if the client connection** is working    
+- Is Dtv using the connection? There is an option in the Dtv settings that tells Dtv to use the **Chromium/OS** interface instead of the **Client** interface connection when sending magnets/.torrents. This option needs to be turned off.    
+In the example below the Chromium/OS interface should not get used **if the client connection** is working    
 ![](http://i.imgur.com/OO0lQT3.png)
-- Is your client connection Authorised? A connected Status simply means that the port was found to be active, but this does not necessarily mean that Dtv is authorised to sent commands to the client.     
+- Is your client connection Authorised? A connected Status simply means that the **port** was found to be _active_, but this does not necessarily mean that Dtv is _authorised_ to sent commands to the client.     
   - press **F12** to open the _DevTools_ page, and **click** on the _Console_ Tab to view the log.    
-  - Enable debug mode; at the `>` prompt **paste** `localStorage.setItem('debug982', 'true')` and **press** _enter_. Then **Exit** Dtv and **Start** it up again.    
+  - **Enable** _Debug mode_; at the `>` prompt **paste** `localStorage.setItem('debug982', 'true')` and **press** _enter_. Then **Exit** Dtv and **Start** it up again.    
 ![](http://i.imgur.com/RKKrACv.png)
-  - wait for the AutoDownload to send a magnet/.torrent to your client or manually start one using the torrent dialogue    
-  - look at the last magnet/.torrent Dtv sent to your client    
-this shows the magnet/.torrent was sent via the client interface    
+  - Wait for the AutoDownload to send a magnet/.torrent to your client or manually start one using the torrent dialogue    
+  - Look at the last magnet/.torrent Dtv sent to your client    
+This shows the magnet/.torrent was sent via the client interface    
 ![](http://i.imgur.com/l9ymgXs.png)
-and this shows what the **Download path** was set to    
+And this shows what the **Download path** was set to    
 ![](https://i.imgur.com/bCwRy8A.png)
   - if that Download path is wrong then go to the **Series settings** side panel and correct the error.    
 
-this shows that the magnet/.torrent was sent via the Chromium/OS interface, which **does not** support download paths.    
+This shows that the magnet/.torrent was sent via the **Chromium/OS interface**, which **does not** support download paths.    
 ![](http://i.imgur.com/n2KUQuE.png)
-  - if the OpenURL was used instead of the TorrentClient then there is something wrong with your client or Dtv setup. Check the [[Setting up Torrent Clients for DutckiTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
+  - if **OpenURL** was used instead of **TorrentClient** then there is something wrong with the setup for your client or Dtv. Check the [[Setting up Torrent Clients for DutckiTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
   - To disable Debug mode use `localStorage.removeItem('debug982')` then **Exit **and **Start** it up Dtv again.    
-  - If Dtv is sending the correct download path but your client is not using it then perhaps there it is likely that there is a problem with your client app. Check the apps settings, is there an override option to use the default download path?    
-  - Enable and look at the client apps logs, perhaps there is a clue to the problem there in its error messages.    
+  - If Dtv is sending the correct download path but your client is not using it then it is likely that there is a problem with your client app. Check the apps settings, is there an override option to only use the default download path?    
+  - Enable and look at the client apps logs, perhaps there is a clue to the problem in its error messages.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
