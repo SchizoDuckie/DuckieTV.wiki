@@ -250,9 +250,9 @@ In the example below the the Chromium/OS interface should not get used **if the 
   - look at the last magnet/.torrent Dtv sent to your client    
 this shows the magnet/.torrent was sent via the client interface    
 ![](http://i.imgur.com/l9ymgXs.png)
-and this shows what the **Download path** was set to
+and this shows what the **Download path** was set to    
 ![](https://i.imgur.com/bCwRy8A.png)
-  - if that Download path is wrong the go to the Series settings and correct the error.
+  - if that Download path is wrong the go to the Series settings and correct the error.    
 this shows that the magnet/.torrent was sent via the Chromium/OS interface, which **does not **support download paths.    
 ![](http://i.imgur.com/n2KUQuE.png)
   - if the OpenURL was used instead of the TorrentClient then there is something wrong with your client or Dtv setup. Check the [[Setting up Torrent Clients for DutckiTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
