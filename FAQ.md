@@ -239,6 +239,7 @@ So you previously set up DuckieTV Series download paths for your client to use, 
 - Is you client connected? access the **Dtv>Settings>xxxxx Integration** side-panel (where xxxxx is one of the client names from the list above) and check if the status shows a connection.    
 In the example below deluge is connected to Dtv    
 ![](http://i.imgur.com/JBdGzWl.png)
+  - Remember that if you have shutdown the client while Dtv was active, you will need to also shutdown Dtv before starting the client up first and Dtv second.    
 - Is Dtv using the connection? There is an option in the Dtv settings that tells Dtv to use the **Chromium/OS** interface instead of the **Client** interface connection when sending magnets/.torrents. This option needs to be turned off.    
 In the example below the Chromium/OS interface should not get used **if the client connection** is working    
 ![](http://i.imgur.com/OO0lQT3.png)
