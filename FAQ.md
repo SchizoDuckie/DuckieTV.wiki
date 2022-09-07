@@ -248,14 +248,13 @@ In the example below the Chromium/OS interface should not get used **if the clie
   - **Enable** _Debug mode_; at the `>` prompt **paste** `localStorage.setItem('debug982', 'true')` and **press** _enter_. Then **Exit** Dtv and **Start** it up again.    
 ![](http://i.imgur.com/RKKrACv.png)
   - Wait for the AutoDownload to send a magnet/.torrent to your client or manually start one using the torrent dialogue    
-  - Look at the last magnet/.torrent Dtv sent to your client    
-This shows the magnet/.torrent was sent via the client interface    
+  - Look at the last magnet/.torrent Dtv sent to your client. If you are seeing errors, then hopefully the error points to the problem.    
+This shows the magnet/.torrent was sent via the client interface successfully    
 ![](http://i.imgur.com/l9ymgXs.png)
 And this shows what the **Download path** was set to    
 ![](https://i.imgur.com/bCwRy8A.png)
   - if that Download path is wrong then go to the **Series settings** side panel and correct the error.    
-
-This shows that the magnet/.torrent was sent via the **Chromium/OS interface**, which **does not** support download paths.    
+  This shows that the magnet/.torrent was sent via the **Chromium/OS interface**, which **does not** support download paths.    
 ![](http://i.imgur.com/n2KUQuE.png)
   - if **OpenURL** was used instead of **TorrentClient** then there is something wrong with the setup for your client or Dtv. Check the [[Setting up Torrent Clients for DuckieTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
   - To disable Debug mode use `localStorage.removeItem('debug982')` then **Exit** and **Start** up Dtv again.    
