@@ -260,6 +260,7 @@ This shows that the magnet/.torrent was sent via the **Chromium/OS interface**, 
   - To disable Debug mode use `localStorage.removeItem('debug982')` then **Exit** and **Start** it up Dtv again.    
   - If Dtv is sending the correct download path but your client is not using it then it is likely that there is a problem with your client app. Check the apps settings, is there an override option to only use the default download path?    
   - Enable and look at the client apps logs, perhaps there is a clue to the problem in its error messages.    
+  - Remember that the Download path must be valid, and that the folder must have been created. Some clients will ignore DLpaths that point to non-existing folders.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
