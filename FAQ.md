@@ -256,7 +256,7 @@ And this shows what the **Download path** was set to
 
 This shows that the magnet/.torrent was sent via the **Chromium/OS interface**, which **does not** support download paths.    
 ![](http://i.imgur.com/n2KUQuE.png)
-  - if **OpenURL** was used instead of **TorrentClient** then there is something wrong with the setup for your client or Dtv. Check the [[Setting up Torrent Clients for DutckiTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
+  - if **OpenURL** was used instead of **TorrentClient** then there is something wrong with the setup for your client or Dtv. Check the [[Setting up Torrent Clients for DuckieTV|https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Torrent-Clients-for-DuckieTV]] and scroll down to the **Problems?** section for help hints.    
   - To disable Debug mode use `localStorage.removeItem('debug982')` then **Exit **and **Start** it up Dtv again.    
   - If Dtv is sending the correct download path but your client is not using it then it is likely that there is a problem with your client app. Check the apps settings, is there an override option to only use the default download path?    
   - Enable and look at the client apps logs, perhaps there is a clue to the problem in its error messages.    
