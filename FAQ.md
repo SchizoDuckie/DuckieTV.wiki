@@ -261,6 +261,23 @@ And this shows what the **Download path** was set to
   - If Dtv is sending the correct download path but your client is not using it then it is likely that there is a problem with your client app. Check the apps settings, is there an override option to only use the default download path?    
   - Enable and look at the client apps logs, perhaps there is a clue to the problem in its error messages.    
   - Remember that the Download path must be valid, and that the folder must have been created. Some clients will ignore DLpaths that point to non-existing folders.
+  - If you need to bulk edit all the DLPaths on Dtv for whatever reason:    
+  To run these commands , access the _DevTools_ page (on _Windows/Linux_ **F12**, for _MacOS_ **Cmd-Alt-I** or if that does not work then **right-click** on the dtv home page and select **inspect**) and **click** on the _Console_ tab to view the log and at the `>` prompt paste your command and press enter to execute.    
+    These examples are Linux/MacOS, for Windows the path would look something like: `C:\tv_shows`
+
+    - to replace all the dlPath for every series regardless of previous value    
+`CRUD.executeQuery("update Series set dlPath = '/home/plex/tv_shows' ").then(function(result) { console.log(result); })`
+
+    - to erase all the dlPath for every series    
+`CRUD.executeQuery("update Series set dlPath = null ").then(function(result) { console.log(result); })`
+
+    - to only update the dlPath for series that do not have one already set    
+`CRUD.executeQuery("update Series set dlPath = '/home/plex/tv_shows' where dlPath is null").then(function(result) { console.log(result); })`
+
+    - to update the dlPath for series where dlPath is set to a specific value    
+`CRUD.executeQuery("update Series set dlPath = '/home/plex/tv_shows' where dlPath == '/home/old/tv_shows' ").then(function(result) { console.log(result); })`
+
+  I suggest you avoid using these commands while the _updating series dialog_ is active on the main page.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
