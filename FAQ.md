@@ -30,6 +30,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
 [[Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21-or-lubuntu21]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
+[[Why is the Episode Find a Torrent button not working?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-is-the-episode-find-a-torrent-button-not-working]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
 To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to use your Trakt.TV account.    
@@ -370,6 +371,11 @@ The NWJS runtime environment that the Standalone Dtv runs under includes Node.js
 For now the solution is to just install the libatomic1 package. Open a terminal and run `sudo apt-get install libatomic1`       
 **Note** If you ran Dtv prior to the node install, then there may be stub DuckieTV tasks still active which will prevent DuckietV from starting up after your libatomic1 install is completed.     
          Simplest way to deal with this is to reboot your machine, or start your System Monitor and kill any DuckieTV stubs.
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
+***
+## Why is the Episode Find a Torrent button not working?
+tbp
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
