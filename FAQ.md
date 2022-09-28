@@ -375,7 +375,12 @@ For now the solution is to just install the libatomic1 package. Open a terminal 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
 ## Why is the Episode Find a Torrent button not working?
-tbp
+So you pressed the **Find a Torrent** button for an episode and the Torrent search _dialogue_ is not displayed. What gives?    
+DuckieTV supplements the Trakt.tv data it fetches with information from other 3rd party services, such as theXem.de (for series alternate titles and season/episodes cross-entity mapping) and the FanArt.tv (for images).     
+These services rely on the TVDBid for their series and episode identification.     
+However Trakt.tv stopped using the TVDB database exclusively for its source and switched to using TMDB instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
+To bridge the gap Duckietv has a manually curated cross reference table to provide missing TVDBids.     
+So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated.     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
