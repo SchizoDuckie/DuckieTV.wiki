@@ -2,7 +2,7 @@ This is a step by step guide on how to set-up **BiglyBT** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but it should hold true across other platforms (more or less).
 
 ### Pre requisites:
-BiglyBT **1.0.x.x** *or newer*. [Get the latest version at the official download site here](https://tracker.iplocation.net/ivvj/)
+BiglyBT **1.0.x.x** *or newer*. [Get the latest version at the official download site here](https://www.biglybt.com/)
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
 Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
