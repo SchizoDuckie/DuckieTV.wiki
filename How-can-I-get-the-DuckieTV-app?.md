@@ -9,7 +9,7 @@ Install DuckieTV Nightly Standalone
 -------------------------------------------
 As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser required).     
 
-* [Get the latest release direct from GitHub here](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+* [Get the latest release direct from GitHub here](https://github.com/DuckieTV/Nightlies/releases/latest)
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
 **Notes:**      
