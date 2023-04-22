@@ -63,12 +63,12 @@ So there is no fool proof way to automatically find any and all Anime torrent ep
 However, DuckieTV should be able to search and find the *latest* Anime episode torrents.     
 
 For other Anime that are problematic, the hiccup is usually resolved by switching to an *alias* that the *Anime torrent scene* might be using, instead of the *title* of the broadcast as listed in the TVDB.      
-DuckieTV makes use of [theXem.de](http://thexem.de/), which provides an alias mapping service for series that have torrent aliases. If your Anime series has an alias that DuckieTV is aware of, you can select it from the DuckieTV *Series Settings Dialogue*, which you can access from a multitude of places, where ever DuckieTV presents details for a series or episode. Look for the cog icon.     
+DuckieTV makes use of [theXem.info](http://thexem.info/), which provides an alias mapping service for series that have torrent aliases. If your Anime series has an alias that DuckieTV is aware of, you can select it from the DuckieTV *Series Settings Dialogue*, which you can access from a multitude of places, where ever DuckieTV presents details for a series or episode. Look for the cog icon.     
 ![](http://i.imgur.com/5zsHjGV.png)
 ![](http://i.imgur.com/PKbDOQV.png)
 ![](http://i.imgur.com/7TT3G2X.png)
 
-If you know of an Alias in use on the Anime torrent scene that is not showing up on the DuckieTV alias list, consider joining  #xem on irc.freenode.net and asking the team to add it for you. DuckieTV keeps up to date by refreshing it's Alias list daily from theXem.de.
+If you know of an Alias in use on the Anime torrent scene that is not showing up on the DuckieTV alias list, consider joining  #xem on irc.freenode.net and asking the team to add it for you. DuckieTV keeps up to date by refreshing it's Alias list daily from theXem.info .
 
 The most commonly used episode *numbering* scheme in the Anime torrent world is the use of an *absolute* number. This counts episodes sequentially, regardless of season releases.     
 So for any series that Trakt.TV has flagged as *Anime*, DuckieTV will use the absolute episode number in its torrent searches. However if an absolute number is not available for an episode, DuckieTV will default to the regular *SxxExx* season/episode scheme as provided by Trakt.TV.     
@@ -377,7 +377,7 @@ For now the solution is to just install the libatomic1 package. Open a terminal 
 ***
 ## Why is the Episode Find a Torrent button not working?
 So you pressed the **Find a Torrent** button for an episode and the Torrent search _dialogue_ is not displayed. What gives?    
-DuckieTV supplements the Trakt.tv data it fetches with information from other 3rd party services, such as theXem.de (for series alternate titles and season/episodes cross-entity mapping) and the FanArt.tv (for images).     
+DuckieTV supplements the Trakt.tv data it fetches with information from other 3rd party services, such as theXem.info (for series alternate titles and season/episodes cross-entity mapping) and the FanArt.tv (for images).     
 These services rely on the TVDBid for their series and episode identification.     
 However Trakt.tv stopped using the TVDB database exclusively for its source and switched to using TMDB instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
 To bridge the gap Duckietv has a manually curated cross reference table to provide missing TVDBids.     
