@@ -19,18 +19,3 @@ Additional data that can be particularly useful to us in most cases are:
 ### Console Log
 - If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, errors in the console log are very useful. Accessed by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the *Development Tools* page, and then clicking on the **console** tab. Select and copy and paste into the body of your ticket.    
 ![](http://i.imgur.com/5HfVWcz.png)
-
-### Opt-In error Tracking
-_Available with v1.1.3+_    
-***
-If you have a problem with DuckieTV, we may ask you to enable this functionality temporarily and repeat the scenario that led to your error.    
-
-This will help us get to the core of your problems more easily.    
-Please don't enable this unless asked to. We don't want your data!    
-
-When you do enable this functionality, please report the Unique Tracking ID to us so we can find your error logs.    
-
-- To enable error tracking scroll to the bottom of the About page and press the **Enable opt-in error tracking** button    
-![](http://i.imgur.com/Z8YZOsF.png)
-- the Unique Tracking ID is circled in red below. You can select the Tracking ID with the mouse and copy and paste it in your report.    
-![](http://i.imgur.com/nUoG0zV.png)
