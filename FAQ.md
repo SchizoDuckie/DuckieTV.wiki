@@ -340,7 +340,7 @@ In the paths below, `<profile>` can be one of the following:
 
 #### ![](https://i.imgur.com/ZIvamJw.png)Developer Mode Unpacked Extension
   - the id will differ depending on the folder name used to load the extension.    
-    the path and id will be specified on the chrome://extensions/ page.     
+    the id will be specified on the chrome://extensions/ page, in the details section of that extension. Note that the path displayed there is where your source code is, and is not the path to the config and database.     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
