@@ -6,6 +6,7 @@ First, a little background
 --------------------------
 As you may know, DuckieTV fetches show information from [Trakt.TV](https://trakt.tv/), which in turn uses data from [TMDB](https://www.themoviedb.org/).    
 TMDB is used for the top level show info like title, year, genres, country and for all the season and episode info.     
+Sidenote: Trakt.tv used to also aggregate TVDB data but on March 2021 they stopped using this source provider.
 
 What to do
 ----------
