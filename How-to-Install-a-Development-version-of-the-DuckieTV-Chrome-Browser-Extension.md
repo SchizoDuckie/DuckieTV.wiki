@@ -1,3 +1,7 @@
+### Notice
+
+If your browser is using Chromium 119 and newer, then you will not be able to use Dtv. This is because Starting with Chromium 119 the support for Web SQL has been removed. Web SQL is the database that Dtv uses to store its data.
+
 ### References
 In this guide, I will be using:
 
