@@ -1,11 +1,12 @@
 ### Notice
 
-Starting with Chromium 119 the support for Web SQL has been disabled. Web SQL is the database that Dtv uses to store its data.
-you can re-enable the WebSQL support on chromium 119 by using this override flag:
-`chrome://flags/#web-sql-access`
-then clicking **enable **and **relaunch**.
+Starting with Chromium 119 the support for Web SQL has been disabled.     
+Web SQL is the database that Dtv uses to store its data.     
+You can re-enable the WebSQL support on chromium 119 by using this override flag:
+`chrome://flags/#web-sql-access`     
+then clicking **enable**and **relaunch**.      
 
-I do not know for how long this bypass will be available, so expect it to vanish by version 123.
+I do not know for how long this bypass will be available, so expect it to vanish by version 123.      
 
 ### References
 In this guide, I will be using:
