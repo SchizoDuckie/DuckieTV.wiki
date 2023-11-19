@@ -176,8 +176,16 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## I can't add a series and there is nothing in the calendar?
-This has cropped up a few times before, so I have decided to add these recovery instructions here in the hope they will be useful.       
-So some external event outside of Dtv's control (For Standalone: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what; for Chrome Browser: a Browser update or clean up cycle or I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
+This has cropped up a few times before, so I have decided to add these recovery instructions here in the hope they will be useful.     
+
+Two possibilities:
+1. Chromium 119+ has Web SQL disabled, which is the database Dtv needs to store shows.     
+You can re-enable the WebSQL support on chromium 119 by using this override flag:    
+`chrome://flags/#web-sql-access`     
+then clicking **enable** and **relaunch**.    
+This bypass will be available until version 123. After this only the standalone version of Dtv will be supported.     
+  
+2. So some external event outside of Dtv's control (For Standalone: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what; for Chrome Browser: a Browser update or clean up cycle or I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
 So now Dtv cannot read/write records from/to the DB. In most cases the DB is fine, so its just a matter of restoring the DB settings.    
      
 The simplest way to do this is the following:  
