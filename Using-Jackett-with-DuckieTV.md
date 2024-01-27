@@ -5,6 +5,7 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 
 [[Pre requisites:|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#pre-requisites]]   
 [[Install the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#install-the-jackett-service]]   
+[[Install the Flaresolverr service|https://github.com/FlareSolverr/FlareSolverr/releases]]   
 [[Configure your Jackett Indexers|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#configure-your-jackett-indexers]]   
 [[Adding DuckieTV Search Engines from the Jackett Dashboard|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#adding-duckietv-search-engines-from-the-jackett-dashboard]]   
 [[Testing a DuckieTV Jackett Engine connection with the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#testing-a-duckietv-jackett-engine-connection-with-the-jackett-service]]   
