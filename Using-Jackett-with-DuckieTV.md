@@ -123,6 +123,7 @@ Those indexers' sites that present the torrent download links on their main sear
 But indexers that require Jackett to navigate to a secondary torrents-details page to provide a magnet download link can sometimes cause DuckieTV issues, such as the download link not being resolved when DuckieTV tries to pass it to its  connected torrent client for processing.      
 
 Below are a list of indexers that have alternate download links available:      
+[[1337x|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#1337x]]   
 [[ArenaBG|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#arenabg]]   
 [[LimeTorrents|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#limetorrents]]   
 [[TorrentDownloads|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#torrentdownloads]]   
