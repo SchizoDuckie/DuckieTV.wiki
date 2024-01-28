@@ -129,6 +129,13 @@ Below are a list of indexers that have alternate download links available:
 
 If you need other Jackett Indexers modified to provide an alternate download link, then raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new) and we may be able to amend the indexer on Jackett to provide an alternate download link for use with DuckieTV.
 
+### 1337x
+To switch the Jackett Indexer **1337x** to the alternate *Download Link* do the following:     
+- (1) access your Jackett Dashboard and click the *wrench* icon to edit your 1337x indexer
+- (2) change the *Download Link* from *magnet* to *.torrent*
+- (3) click the *Okay* button to save your change.
+  ![](https://i.imgur.com/tVg51QA.png)
+
 ### ArenaBG
 To switch the Jackett Indexer **ArenaBG** to the alternate *Download Link* do the following:     
 - (1) access your Jackett Dashboard and click the *wrench* icon to edit your ArenaBG indexer
