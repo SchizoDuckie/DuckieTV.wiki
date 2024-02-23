@@ -1,5 +1,5 @@
 Many of the public Torrent trackers that DuckieTV uses as Search Engines (SE) are now using cloudflare protection. This may prevent some Dtv SE from working.     
-You can use the [Jackett](https://github.com/Jackett/Jackett) proxy to access your favourite open/semi-private/private trackers as DuckieTV SE.    This app in combination with the Flaresolverr app should also allow most cloudflare protected sites to be used with Dtv as well.     
+You can use the [Jackett](https://github.com/Jackett/Jackett) proxy to access your favourite open/semi-private/private trackers as DuckieTV SE.    This app in combination with the [Flaresolverr](https://github.com/FlareSolverr/FlareSolverr) app should also allow most cloudflare protected sites to be used with Dtv as well.     
 The only exceptions are site that are using the cloudflare HCaptcha challenges. Flaresolverr cannot resolve those at the time.      
 For a list of supported trackers visit [supported trackers](https://github.com/Jackett/Jackett/blob/master/README.md#supported-systems)
 ***
