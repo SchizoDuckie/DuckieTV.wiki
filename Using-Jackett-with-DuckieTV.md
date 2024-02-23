@@ -42,7 +42,8 @@ Follow the installation notes at the official Flaresolverr GitHub:
 - ![](http://i.imgur.com/mntPFcL.png)**MacOS** Visit [installation on MacOS](https://github.com/FlareSolverr/FlareSolverr#docker)
 - ![](http://i.imgur.com/5UwmRVR.png)**Android** *sorry, not currently supported*
 
-[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]***
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
+***
 ### Configure your Jackett Indexers
 From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117.     
 if you are also using Flaresolverr hen add the Flaresolverr address in the *FlareSolverr API URL:* box, typically `http://127.0.0.1:8191`.     
