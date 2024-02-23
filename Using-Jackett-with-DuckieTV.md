@@ -7,6 +7,7 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 
 [[Pre requisites:|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#pre-requisites]]   
 [[Install the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#install-the-jackett-service]]   
+[[Install the Flaresolverr service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#install-the-flaresolverr-service]]   
 [[Configure your Jackett Indexers|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#configure-your-jackett-indexers]]   
 [[Adding DuckieTV Search Engines from the Jackett Dashboard|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#adding-duckietv-search-engines-from-the-jackett-dashboard]]   
 [[Testing a DuckieTV Jackett Engine connection with the Jackett service|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#testing-a-duckietv-jackett-engine-connection-with-the-jackett-service]]   
@@ -34,8 +35,18 @@ Follow the installation notes at the official Jackett GitHub:
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]
 ***
+### Install the Flaresolverr service
+Follow the installation notes at the official Flaresolverr GitHub:
+- ![](http://i.imgur.com/G5EOTeN.png)**Windows** Visit [installation on Windows](https://github.com/FlareSolverr/FlareSolverr#precompiled-binaries)
+- ![](http://i.imgur.com/Tm3GZN1.png)**Linux** Visit [installation on Linux](https://github.com/FlareSolverr/FlareSolverr#precompiled-binaries) 
+- ![](http://i.imgur.com/mntPFcL.png)**MacOS** Visit [installation on MacOS](https://github.com/FlareSolverr/FlareSolverr#docker)
+- ![](http://i.imgur.com/5UwmRVR.png)**Android** *sorry, not currently supported*
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Using-Jackett-with-DuckieTV#index]]***
 ### Configure your Jackett Indexers
-From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117, and add which ever *Indexers* you plan to connect to DuckieTV.    
+From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117.     
+if you are also using Flaresolverr hen add the Flaresolverr address in the *FlareSolverr API URL:* box, typically `http://127.0.0.1:8191`.     
+Now add which ever *Indexers* you plan to connect to DuckieTV.    
 An example for adding ThePirateBay is below:     
 ![](http://i.imgur.com/EyXmynP.png)
 ![](http://i.imgur.com/osp1Lsj.png)
