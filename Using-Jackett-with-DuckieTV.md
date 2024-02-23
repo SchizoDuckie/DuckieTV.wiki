@@ -46,7 +46,7 @@ Follow the installation notes at the official Flaresolverr GitHub:
 ***
 ### Configure your Jackett Indexers
 From your Chrome Browser access the *Jackett Dashboard* at http://127.0.0.1:9117.     
-if you are also using Flaresolverr hen add the Flaresolverr address in the *FlareSolverr API URL:* box, typically `http://127.0.0.1:8191`.     
+if you are also using Flaresolverr then add the Flaresolverr address in the *FlareSolverr API URL:* box, typically `http://127.0.0.1:8191`.     
 Now add which ever *Indexers* you plan to connect to DuckieTV.    
 An example for adding ThePirateBay is below:     
 ![](http://i.imgur.com/EyXmynP.png)
