@@ -32,7 +32,7 @@ While the *NIGHTLY* build is simpler to install, it does not give you the option
 
 - for (1) *SOURCE*
 
-  - [Click here to read the SOURCE Wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE).
+  - [Click here to read the SOURCE Wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Standalone-SOURCE).
 
 - for (2) *NIGHTLY*
 
