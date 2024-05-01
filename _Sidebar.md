@@ -20,7 +20,7 @@
   * [Vuze](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Vuze-with-DuckieTV)
   * [None](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-an-unknown-Local-BitTorrent-Client-with-DuckieTV)
 * [[How to install development versions of DuckieTV]]
-  * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone)
+  * [Standalone](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Standalone)
 * [[Pairing DuckieTV with FileBot for a fully automated media center]]
 * [[Using Jackett with DuckieTV]]
 * [[How to raise a Bug Report]]
