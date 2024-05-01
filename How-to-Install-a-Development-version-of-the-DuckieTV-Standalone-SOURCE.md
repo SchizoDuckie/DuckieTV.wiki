@@ -2,7 +2,7 @@
   - NW.js **0.20.1 (or newer) Stable SDK**. [Get the latest NWJS Stable SDK release at the official download site here](https://nwjs.io/downloads/) and click on the *SDK* button for your platform.    
   You could also download the latest *Beta* but you run a higher risk that DuckieTV may have incompatibilities.    
 
-      **Note:** Windows XP and Windows Vista are not supported.    
+      **Note:** Windows XP and Windows Vista are not supported, nor Mac OSX older than 10.15.    
 
   - DuckieTV **Development version**. [Get the latest DuckieTV version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)    
 
