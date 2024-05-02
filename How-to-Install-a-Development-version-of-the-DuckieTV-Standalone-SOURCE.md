@@ -31,7 +31,7 @@
 - and wait until the import is complete.    
 
 
-**(ii)** *DEV* does not Auto-Notify you that a new version is available, so if you want to continue using the latest *DEV* version, you will need to periodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-SOURCE#pre-requisites]].    
+**(ii)** *DEV* does not Auto-Notify you that a new version is available, so if you want to continue using the latest *DEV* version, you will need to periodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Standalone-SOURCE#pre-requisites]].    
 
 ***
 # ALERT
