@@ -36,4 +36,4 @@ While the *NIGHTLY* build is simpler to install, it does not give you the option
 
 - for (2) *NIGHTLY*
 
-  - [Click here to read the NIGHTLY Wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-NIGHTLY)
+  - [Click here to read the NIGHTLY Wiki](https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Standalone-NIGHTLY)
