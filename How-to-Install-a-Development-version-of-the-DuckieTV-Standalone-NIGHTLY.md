@@ -26,7 +26,7 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 
 
 ### Note
- *DEV* does not Auto-Notify you that a new version is available, so if you want to continue using the latest *DEV* version you will need to periodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-Windows-DuckieTV-Standalone-NIGHTLY#pre-requisites]].    
+ *DEV* does not Auto-Notify you that a new version is available, so if you want to continue using the latest *DEV* version you will need to periodically fetch it again [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/How-to-Install-a-Development-version-of-the-DuckieTV-Standalone-NIGHTLY#pre-requisites]].    
 
 ### Problems?
 - feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
