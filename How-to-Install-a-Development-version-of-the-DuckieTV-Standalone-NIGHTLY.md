@@ -19,7 +19,7 @@ before continuing, consider making a backup of your existing DuckieTV database, 
 ### Installing the Nightly Package
   - Just launch the program to install *DEV*.    
 #### Note
-  - If you are upgrading an existing version of DuckieTV on the Mac OSX platforms, such as Mojave for instance, you first need to open the finder, click on the applications folder and move the DuckieTV app to the Bin. Otherwise the Installer will not replace your old app with the new one.
+  - If you are upgrading an existing version of DuckieTV on the Mac OSX platforms, such as Mojave for instance, you first need to open the finder, click on the applications folder and move the DuckieTV app to the Bin. Otherwise the Installer will silently fail to replace your old app with the new one.
 
 ### Start up *DEV*
   - find the program **DuckieTV** and launch it. You are now running the *DEV* version!!    
