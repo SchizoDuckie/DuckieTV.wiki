@@ -3,7 +3,7 @@ Currently available as Stand-Alone binaries for:
 ![](http://i.imgur.com/G5EOTeN.png)*Windows* (Windows 7, 8.1, 10, 11),     
 ![](http://i.imgur.com/Tm3GZN1.png)*Linux* (Debian, Ubuntu 15.10 and newer),     
 ![](http://i.imgur.com/mntPFcL.png)*Mac OSX* (10.15 and newer),         
-as a Chrome Browser Extension.    
+![](http://i.imgur.com/ZIvamJw.png)as a Chrome Browser Extension.    
 
 Install DuckieTV Nightly Standalone
 -------------------------------------------
