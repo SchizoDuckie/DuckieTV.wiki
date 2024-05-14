@@ -355,7 +355,7 @@ For now the solution is to just install the libatomic1 package. Open a terminal 
 ***
 ## Why is the Episode Find a Torrent button not working?
 So you pressed the **Find a Torrent** button for an episode and the Torrent search _dialogue_ is not displayed. What gives?    
-DuckieTV supplements the Trakt.tv data it fetches with information from theXem.info for series alternate titles and season/episodes cross-entity mapping).     
+DuckieTV supplements the Trakt.tv data it fetches with information from [theXem.info](https://theXem.info) for series alternate titles and season/episodes cross-entity mapping).     
 This service relies on the TVDBid for its series and episode identification.     
 However Trakt.tv stopped using the TVDB database exclusively for its source and switched to using TMDB instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
 To bridge the gap DuckieTV has a manually curated cross reference table to provide missing TVDBids.     
