@@ -192,7 +192,7 @@ The simplest way to do this is the following:
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - click on the **Import a Backup** and provide the location of your Dtv Backup file    
 - The restore should only take about a couple minutes    
-- Restart Dtv to ensure all your personal settings that have been restored from the backup are applied, and you should be good to go.    
+- Restart Dtv and you should be good to go.    
        
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
 
