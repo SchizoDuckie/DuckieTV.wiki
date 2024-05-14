@@ -179,7 +179,7 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 This has cropped up a few times before, so I have decided to add these recovery instructions here in the hope they will be useful.     
 
 So some external event outside of Dtv's control (Possible examples: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
-So now Dtv cannot read/write records from/to the DB. In most cases the DB is fine, so its just a matter of restoring the DB settings.    
+So now Dtv cannot read/write records from/to the DB.    
      
 The simplest way to do this is the following:  
 
