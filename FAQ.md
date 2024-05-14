@@ -178,55 +178,21 @@ So in your DuckieTV *rTorrent Integration* panel, you would enter the **address*
 ## I can't add a series and there is nothing in the calendar?
 This has cropped up a few times before, so I have decided to add these recovery instructions here in the hope they will be useful.     
 
-Two possibilities:
-1. Chromium 119+ has Web SQL disabled, which is the database Dtv needs to store shows.     
-You can re-enable the WebSQL support on chromium 119 by using this override flag:    
-`chrome://flags/#web-sql-access`     
-then clicking **enable** and **relaunch**.    
-This bypass will be available until version 123. After this only the standalone version of Dtv will be supported.     
-  
-2. So some external event outside of Dtv's control (For Standalone: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what; for Chrome Browser: a Browser update or clean up cycle or I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
+So some external event outside of Dtv's control (Possible examples: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
 So now Dtv cannot read/write records from/to the DB. In most cases the DB is fine, so its just a matter of restoring the DB settings.    
      
 The simplest way to do this is the following:  
 
 ### For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
-- Delete the Dtv data folder, which is the **DuckieTV-Standalone** folder in one of the systems below:    
-  - windows: `C:\Users\<username>\AppData\Local\DuckieTV-Standalone`    
-  - Linux: `~/.config/DuckieTV-Standalone`    
-  - MacOSx: `~/Library/Application Support/DuckieTV-Standalone`    
+- Use your file manager (with the show hidden files option enabled) to delete the Dtv data folder, which is usually found at:    
+  - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local\DuckieTV-Standalone`    
+  - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config/DuckieTV-Standalone`    
+  - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support/DuckieTV-Standalone`    
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - click on the **Import a Backup** and provide the location of your Dtv Backup file    
 - The restore should only take about a couple minutes    
 - Restart Dtv to ensure all your personal settings that have been restored from the backup are applied, and you should be good to go.    
-### For Standalone without a backup:
-- Shutdown Dtv. 
-- Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv data folder, which is the **DuckieTV-Standalone** folder where you found the DB.     
-- Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
-- Add a single series just to be sure you can access the DB and read/write to it again.    
-- Shutdown Dtv.     
-- Now go back to the full database path you located in the second step, and replace that DB file with the one you saved earlier, renaming it to match the filename you are about to replace. (Usually the new DB's filename is **1**).     
-- Start DuckieTV and you should be good to go.
-- Note that you will have to apply your personal settings afresh as these were lost.     
-### For Chrome Browser Extension without a backup:
-- Start Dtv
-- press **F12** (windows/linux) or **cmd-alt-i** (MacOS) to open the **development tools** page
-- click on the **applications** tab
-- click on the **down-arrow** of the **local storage** link on the left column
-- and **right click** on the link below labelled **chrome-extension://idofthechromewextension** 
-- and select the **clear** option.
-- **close** the Dtv tab
-- preferably **close/quit** the browser too.
-- Find out where the DB is stored and copy it to a temporary folder. see [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]] for the location.    
-- Next, delete the Dtv database folder, that's the **chrome-extension_*_0** folder where you found the DB.     
-- Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
-- Add a single series just to be sure you can access the DB and read/write to it again.
-- Shutdown Dtv.     
-- Now go back to the full database path you located in the second step, and replace that DB file with the one you saved earlier, renaming it to match the filename you are about to replace. (Usually the new DB's filename is **1**).     
-- Start DuckieTV and you should be good to go.
-- Note that you will have to apply your personal settings afresh as these were lost.         
        
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
 
