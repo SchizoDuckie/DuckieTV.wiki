@@ -359,7 +359,7 @@ DuckieTV supplements the Trakt.tv data it fetches with information from [theXem.
 This service relies on the TVDBid for its series and episode identification.     
 However Trakt.tv stopped using the TVDB database exclusively for its source and switched to using TMDB instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
 To bridge the gap DuckieTV has a manually curated cross reference table to provide missing TVDBids.     
-So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to the TMDB page for the series to help me identify the correct show to fix.      
+So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to the [TMDB](https://www.themoviedb.org/) page for the series to help me identify the correct show to fix.      
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
