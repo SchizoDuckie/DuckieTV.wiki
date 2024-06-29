@@ -221,7 +221,7 @@ Below is a list of the **Status** text with a brief description:
 You can find the *Min. Seeders* setting on the *Settings, Torrent Search Engines* side panel, in the *Min. Seeders Required* section.    
 ![](http://i.imgur.com/JxzyYig.png)
 - **TVDB_ID**    
-    This show is missing the TVDB_ID. See [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-is-the-episode-find-a-torrent-button-not-working]] for what this means and how to fix it.
+    This show is missing the TVDB_ID. See [[here|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-is-the-episode-find-a-torrent-button-not-working]] for what this means and how to fix it.    
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#index]]    
 ***
 ### I have made changes to settings, why is the Auto-Download not using them?
