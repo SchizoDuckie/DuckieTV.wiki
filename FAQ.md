@@ -354,14 +354,14 @@ For now the solution is to just install the libatomic1 package. Open a terminal 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
 ## Why is the Episode Find a Torrent button not working?
-So you pressed the **Find a Torrent** button for an episode and the Torrent search _dialogue_ is not displayed.     
-Or you were looking at the **Auto-Download Status Monitor** page and saw _TBDB_ID_ as the reason an episode torrent was not launched.     
+So you went to press the **Find a Torrent** button for an episode and instead you see a red button with TVDB_ID crossed out and the Torrent search _dialogue_ is not available.     
+Or you were looking at the **Auto-Download Status Monitor** page and saw TVDB_ID as the reason an episode torrent was not launched.     
 What gives?    
 DuckieTV supplements the Trakt.tv data it fetches with information from [theXem.info](https://theXem.info) for series alternate titles and season/episodes cross-entity mapping).     
 This service relies on the TVDBid for its series and episode identification.     
 However Trakt.tv stopped using the TVDB database exclusively for its source and switched to using TMDB instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
 To bridge the gap DuckieTV has a manually curated cross reference table to provide missing TVDBids.     
-So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to one of [TMDB](https://www.themoviedb.org/) or [TVDB](https://thetvdb.com/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix.      
+So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to any one of [TMDB](https://www.themoviedb.org/) or [TVDB](https://thetvdb.com/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix.      
 Once the table is updated, Dtv should fetch it within the next 24 hours. After this you may need to visit the shows **series details** side panel and press its **Refresh** button to force an update of the Dtv record for the show. You will know this has worked when the **TVDBID** link shows up on the details sidepanel, and the **Find a torrent** button is back to normal.    
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
