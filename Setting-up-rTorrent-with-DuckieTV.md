@@ -10,7 +10,7 @@ Dtv **Nightly**. [Get the latest version at the official download site here](htt
 ### Documents
 The rTorrent wiki can be found at https://github.com/rakshasa/rtorrent/wiki     
 ***
-For example, if you wanted to use scgi for apache2, you will want to add the following lines at the bottom of the `~/.rtorrent.rc` file
+For example, if you wanted to use scgi for apache2, you would want to add the following lines at the bottom of the `~/.rtorrent.rc` file
 ```
 # scgi for /rpc2
 network.scgi.open_port = 127.0.0.1:5000
