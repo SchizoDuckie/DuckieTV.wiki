@@ -41,7 +41,7 @@ Once you have installed, configured and started **rTorrent**, we need to start u
 - Next, click on the **rTorrent Integration** button    
 ![](http://i.imgur.com/fJoLxit.png)
 
-- The default address is `http://localhost` on port `80`.   If you are running rTorrent on a different computer then enter its IP address in the **rTorrent Address** box.    
+- The default address is `http://localhost` on port `80`. On some platforms that do not have localhost set up, you may need to use `http://127.0.0.1` instead.  And if you are running rTorrent on a different computer then enter its IP address in the **rTorrent Address** box.    
 ![](http://i.imgur.com/NarKxKv.png)
 
 - Now click on the **Test and Save** button    
