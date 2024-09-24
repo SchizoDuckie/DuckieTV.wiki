@@ -181,7 +181,7 @@ This has cropped up a few times before, so I have decided to add these recovery 
 So some external event outside of Dtv's control (Possible examples: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
 So now Dtv cannot read/write records from/to the DB.    
      
-The simplest way to do this is the following:  
+The simplest way to fix this is the following:  
 
 ### For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
