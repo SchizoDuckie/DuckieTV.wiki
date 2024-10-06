@@ -358,8 +358,8 @@ So you found a red button with _TVDB_ID_ crossed out instead of the usual **Find
 Or you were looking at the **Auto-Download Status Monitor** page and saw _TVDB_ID_ as the reason an episode torrent was not sent to your torrent client.     
 What gives?    
 DuckieTV supplements the Trakt.tv data it fetches with information from [theXem.info](https://theXem.info) for series alternate titles and season/episodes cross-entity mapping.     
-This service relies on the TVDBid for its series and episode identification.     
-However Trakt.tv stopped using the TVDB database back in March 2021 as one of its sources and switched to using TMDB exclusively instead. So now the trakt.tv data that DuckieTV fetches may not include the TVDBid.     
+Thexem service relies on the TVDBid for its series and episode identification.     
+However Trakt.tv stopped using the TVDB database back in March 2021 as one of its sources and switched to exclusively using TMDB instead. So now the trakt.tv data that DuckieTV fetches can sometimes not include the TVDBid.     
 To bridge the gap DuckieTV has a manually curated cross reference table to provide missing TVDBids.     
 So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to any one of [TMDB](https://www.themoviedb.org/) or [TVDB](https://thetvdb.com/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix.      
 Once the table is updated, Dtv should fetch it within the next 24 hours. After this you may need to visit the shows **series details** side panel and press its **Refresh** button to force an update of the Dtv record for the show. You will know this has worked when the **TVDBID** link shows up on the details sidepanel, and the **Find a torrent** button is back to normal.    
