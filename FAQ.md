@@ -85,7 +85,7 @@ Another point of difference is when a series' episode numbering is different fro
 
 DuckieTV uses a SceneNameExceptions table that selects the torrent naming scheme used during its torrent searches.   
 So if you find that DuckieTV is not using the most popular torrent names for a series, or it's using the s00e00 episode numbering scheme when its torrents are using a dated scheme, then simply post a request on [Reddit](https://www.reddit.com/r/duckietv/).    
-In your request, please include a link to any one of [TMDB](https://www.themoviedb.org/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix and the alternate title you want DuckieTV to use in it's torrent searches.     
+In your request, please include a link to any one of [TMDB](https://www.themoviedb.org/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix, and the alternate title or date scheme or episode numbering scheme you want DuckieTV to use in it's torrent searches.     
 We will update our SceneNameExceptions table, and within 24 hours, your DuckieTV app will fetch the updated table and begin using the new scheme.
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
