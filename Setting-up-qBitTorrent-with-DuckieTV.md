@@ -13,7 +13,7 @@ Dtv **Nightly-2024????**. [Get the latest version at the official download site 
 The wiki for qBt can be found at https://github.com/qbittorrent/qBittorrent/wiki      
 ***
 
-##Note: While the pictures are from the 3.2 versions, they still apply to the 4.1+ so I have not bothered to update them.
+## Note: While the pictures are from the 3.2 versions, they still apply to the 4.1+ so I have not bothered to update them.
 
 Once you have installed and started **qBitTorrent**, we can   
 ### access the Web UI configuration page.
