@@ -63,6 +63,9 @@ Start up **DuckieTV** and
 If all went well, you should see a green dot next to the **DuckieTV Deluge Icon** on the left hand side and a **Status: Connected to Deluge Web API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.     
 
+### Gotcha
+DuckieTV polls Deluge every 3 seconds to fetch the download status. If you are using Deluge's Share Ratio option to remove the torrent, then do not set the ratio trigger too low, or you may end up removing the torrent from Deluge before Dtv has had a chance to see the download reach 100%. If Dtv thinks the torrent has vanished it will flag the download as lost and not mark the episode as downloaded.    
+
 ### Problems?   
 - Did you get the *password* on the DuckieTV Deluge Integration panel wrong? When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *password* (or any of the other fields), so when you try again, you will need to enter the new *password* again, as well as any of the other fields you may have changed previously.
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV Deluge icon** on the left. This will retry the connection attempt.
