@@ -64,6 +64,9 @@ If all went well, you should see a green dot next to the **DuckieTV qBitTorrent 
 and a **Status: Connected to qBitTorrent 4.1+ API** on the right hand side.    
 Please note that being connected is not a guarantee that everything is operational. Some clients have further validation that only occurs during submissions of commands and requests for results.    
 
+### Gotcha
+DuckieTV polls qBitTorrent every 3 seconds to fetch the download status. If you are using qBt Seeding Limit option to remove the torrent, then do not set the trigger too low, or you may end up removing the torrent from qBt before Dtv has had a chance to see the download reach 100%. If Dtv thinks the torrent has vanished it will flag the download as lost and not mark the episode as downloaded.    
+
 ### Problems?
 - Did you get the *username* or *password* on the DuckieTV qBitTorrent 4.1+ Integration panel wrong?     
   When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
