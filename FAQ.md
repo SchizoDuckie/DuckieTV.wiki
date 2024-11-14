@@ -359,7 +359,7 @@ Or you were looking at the **Auto-Download Status Monitor** page and saw _TVDB_I
 What gives?    
 DuckieTV supplements the Trakt.tv data it fetches with information from [theXem.info](https://theXem.info) for series alternate titles and season/episodes cross-entity mapping.     
 TheXem service relies on the TVDBid for its series and episode identification.     
-However Trakt.tv stopped using the TVDB database back in March 2021 as one of its sources and switched to exclusively using TMDB instead. So now the trakt.tv data that DuckieTV fetches can sometimes be missing the TVDBid.     
+However Trakt.tv stopped using the TVDB database back in March 2021 as one of its sources and switched to exclusively using TMDB instead. So now the data that DuckieTV fetches from trakt.tv can sometimes be missing the TVDBid.     
 To bridge the gap DuckieTV has a manually curated cross reference table to provide missing TVDBids.     
      
 So post a request on either [reddit](https://www.reddit.com/r/duckietv/) or [github](https://github.com/SchizoDuckie/DuckieTV/issues/new) to get the table updated. Please include a link to any one of [TMDB](https://www.themoviedb.org/) or [IMDB](https://www.imdb.com/) or [Trakt.tv](https://trakt.tv/) page for the series, to help me identify the correct show to fix.   
