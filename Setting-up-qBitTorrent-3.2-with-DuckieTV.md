@@ -1,5 +1,5 @@
 ****
-DuckieTV no longer support qBitTorrent versions prior to 4.1
+DuckieTV no longer supports qBitTorrent versions prior to 4.1
 This page is obsolete and will be removed in the near future.
 ****
 This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV.
