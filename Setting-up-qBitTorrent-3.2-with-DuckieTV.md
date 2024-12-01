@@ -1,3 +1,7 @@
+****
+DuckieTV no longer support qBitTorrent versions prior to 4.1
+This page is obsolete and will be removed in the near future.
+****
 This is a step by step guide on how to set up **qBitTorrent 3.2+** with DuckieTV.
 If you are using a version of qBitTorrent prior to 3.2, then see the [Setting up qBitTorrent (pre 3.2) with DuckieTV](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-(pre-3.2)-with-DuckieTV) guide.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
