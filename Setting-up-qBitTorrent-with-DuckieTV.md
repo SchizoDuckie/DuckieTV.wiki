@@ -1,5 +1,5 @@
 This is a step by step guide on how to set up **qBitTorrent 4.1+** with DuckieTV.
-If you are using a version of qBitTorrent prior to 4.1, then you are out of luck, DuckieTV starting with nighly-2024???? no longer supports these old versions.
+If you are using a version of qBitTorrent prior to 4.1, then you are out of luck, DuckieTV starting with nightly-202412011603 no longer supports these old versions.
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 ### Pre requisites:
