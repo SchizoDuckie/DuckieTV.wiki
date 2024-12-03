@@ -73,9 +73,9 @@ DuckieTV polls qBitTorrent every 3 seconds to fetch the download status. If you 
 - did you remember to un-check the **enable Cross-Site Request Forgery Protection** check-box on the qBt app, Options, WEB UI configuration panel?
 ![](https://i.imgur.com/GVA5igo.png)
 - If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 4.1+ icon** on the left. This will retry the connection attempt.
-- If after 30 seconds the connection is still not established, try closing both **qBitTorrent 4.1+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 4.1+ icon**. Within. 30 seconds the Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed. Red and Orange may cycle a couple times during this period.
+- If the connection is still not established, try closing both **qBitTorrent 4.1+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 4.1+ icon**. The Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed.   
 - Did you recently upgrade qBt to a new version?     
-  Sometime the new releases require you to re-enter and save the apps' webui password, as the new version changes the encryption method. So save the qBt apps' webui password one more time, exit and restart the qBt app, start Dtv and try again.
+  Sometime the new releases require you to re-enter and save the apps' webui password, as the new version may change the encryption method. So save the qBt apps' webui password one more time, exit and restart the qBt app, start Dtv and try again.
 - Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
 - Still not connected? See if you can connect and login to the qBitTorrent 4.1+ WEBUI directly via your Browser. for example, 
 at the address box paste `http://localhost:8080` and press enter.
@@ -83,7 +83,7 @@ at the address box paste `http://localhost:8080` and press enter.
   You should get the Login challenge followed by the qBitTorrent 4.1+ torrent page if successful.
 ![](https://i.imgur.com/9eiXBqO.png)
   If this does not work then you know the problem is with your qBitTorrent 4.1+ setup or with some system setup, such as firewall or antivirus or network or something.
-- If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
 - If you are running an alternate WebUI theme, turn it off. It may be interfering. DTV's qBt integration is dependant on APIv2 using the standard qBt WEBUI interface. If the alternative WebUI differs in any way from the standard command paths or results structures, then DTV will not be able to talk to it.
