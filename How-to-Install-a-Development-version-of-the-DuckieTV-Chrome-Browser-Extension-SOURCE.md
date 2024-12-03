@@ -1,3 +1,10 @@
+### Notice
+
+Starting with Chromium 124 the support for Web SQL has been removed.     
+Web SQL is the database that Dtv uses to store its data.     
+
+The rest of this document is obsolete.
+-------------------------
 ### Pre requisites:
   - DuckieTV **GitHub source Development version**. [Get the latest version at the official download site here](https://github.com/SchizoDuckie/DuckieTV/archive/angular.zip)     
 
