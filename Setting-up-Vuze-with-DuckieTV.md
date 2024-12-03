@@ -95,8 +95,8 @@ at the address box paste `http://localhost:9091` and press enter.
   You should get the Login challenge followed by the Vuze torrent page if successful.
 ![](https://i.imgur.com/7enq9Dh.png)
   If this does not work then you know the problem is with your Vuze setup or with some system setup, such as firewall or antivirus or network or something.
-- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
+- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound Vuze port? Do you need to add a permission rule?
 - In the unlikely situation where you may be running multiple torrent clients on the same PC as DuckieTV, especially either Transmission or BiglyBT alongside Vuze, ensure you allocate unique WEBUI ports on each of the clients.
-- If you are using DuckieTV as a *Chrome Browser Extension*, or as a *Nightly Standalone*, then you can check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
+- Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
