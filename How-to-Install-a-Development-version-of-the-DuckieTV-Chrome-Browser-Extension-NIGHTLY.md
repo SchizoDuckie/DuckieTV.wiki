@@ -1,3 +1,10 @@
+### Notice
+
+Starting with Chromium 124 the support for Web SQL has been removed.     
+Web SQL is the database that Dtv uses to store its data.     
+
+The rest of this document is obsolete.
+-------------------------
 ***
 
 1. Download the DuckieTV Nightly Chrome extension zip file *.chrome-browseraction.zip (action mode) Or *.chrome-newtab.zip (newtab mode) from [here](https://tracker.iplocation.net/ivvl/) 
