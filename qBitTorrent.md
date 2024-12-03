@@ -6,6 +6,6 @@ View the guide for the relevant version of qBitTorrent you are using.
 
 [If you are using qBitTorrent version 3.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-3.2-with-DuckieTV)
 
-Beginning with DuckieTV Nightly-2024???? the pre3.2 and 3.2+ versions are obsolete, only qBitTorrent 4.1 and newer is supported.
+Beginning with DuckieTV nightly-202412031757 the pre3.2 and 3.2+ versions are obsolete, only qBitTorrent 4.1 and newer is supported.
 
 [If you are using qBitTorrent version 4.1+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-with-DuckieTV)
