@@ -72,7 +72,7 @@ at the address box paste `http://localhost:8888` and press enter.
   You should get the Login challenge followed by the Tixati torrent page if successful.
 ![](https://i.imgur.com/Wxj6Dus.png)
   If this does not work then you know the problem is with your Tixati setup or with some system setup, such as firewall or antivirus or network or something.
-- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
+- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound Tixati port? Do you need to add a permission rule?
 - Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 and feel free to raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
