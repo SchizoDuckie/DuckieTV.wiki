@@ -75,7 +75,7 @@ at the address box paste `http://localhost:9091` and press enter.
 ![](https://i.imgur.com/URYae68.png)
   If this does not work then you know the problem is with your BiglyBT setup or with some system setup, such as firewall or antivirus or network or something.
 - In the unlikely situation where you may be running multiple torrent clients on the same PC as DuckieTV, especially either Transmission or Vuze alongside BiglyBT, ensure you allocate unique WEBUI ports on each of the clients.
-- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
+- Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound BiglyBT port? Do you need to add a permission rule?
 - Also double check that the BiglyBT **WEB Remote** setting for **Access Control Mode** is set to **full** and not *view*.
 - Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
