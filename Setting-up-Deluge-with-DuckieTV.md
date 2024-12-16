@@ -2,7 +2,8 @@ This is a step by step guide on how to set-up **Deluge** with DuckieTV.
 This guide is based on my installation on the **Windows 7** platform, but this guide should hold true across other platforms (more or less).
 
 ### Pre requisites:   
-Deluge **1.3.14** *or newer*. [Get the latest version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)    
+Deluge **2.1.1** [Get the last version at the official download site here](http://dev.deluge-torrent.org/wiki/Download)    
+#### Note: Maintenance and Development of Deluge appears to have halted, with now new releases since July 2022
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
 Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)     
