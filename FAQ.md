@@ -30,6 +30,7 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Where does DuckieTV keep its local database?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#where-does-duckietv-keep-its-local-database]]    
 [[Why can't DuckieTV automatically put shows in correct folders once downloaded?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ/#why-cant-duckietv-automatically-put-shows-in-correct-folders-once-downloaded]]    
 [[Why does the Tray not work on Ubuntu?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-the-tray-not-work-on-ubuntu]]    
+[[Why does Standalone Dtv installer for MacOS not update the program?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-installer-for-macos-not-update-the-program]]    
 [[Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21-or-lubuntu21]]    
 [[Why is Auto-Download not downloading anything?|https://github.com/SchizoDuckie/DuckieTV/wiki/Auto-Download-FAQs#auto-download-service-monitor-messages]]    
 [[Why is the Episode Find a Torrent button not working?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-is-the-episode-find-a-torrent-button-not-working]]    
@@ -344,6 +345,14 @@ Just install libappindicator1 package and it will start working again.
 `sudo apt-get install libappindicator1`
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
+***
+## Why does Standalone Dtv installer for MacOS not update the program?
+So you have fetched the latest version of the Standalone Nightly for DuckieTV and run the installer on your MacOS but the program does not appear to have changed or been updated. What is going on?     
+     
+Its a quirk of the version of the MacOS installer package that for the installer to work properly, you will first need to drag the DuckieTV app from your Applications folder to the bin, and then run the installer.     
+Failing to do so will make it appear that the installer worked but the app will not be upgraded.     
+
+[[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
 ## Why does Standalone Dtv not work on Ubuntu21+ or Lubuntu21+?
 The NWJS runtime environment that the Standalone Dtv runs under includes Node.js, and recent versions of Node.js require the libatomic1 library.       
