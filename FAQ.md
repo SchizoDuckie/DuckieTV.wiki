@@ -347,10 +347,11 @@ Just install libappindicator1 package and it will start working again.
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
 ***
 ## Why does Standalone Dtv installer for MacOS not update the program?
-So you have fetched the latest version of the Standalone Nightly for DuckieTV and run the installer on your MacOS but the program does not appear to have changed or been updated. What is going on?     
+So you have fetched the latest version of the Standalone Nightly for DuckieTV to replace an older version, but when you run the installer on your MacOS the program does not appear to have changed or been updated. What is going on?     
      
-Its a quirk of the version of the MacOS installer package that for the installer to work properly, you will first need to drag the DuckieTV app from your Applications folder to the bin, and then run the installer.     
+Its a quirk of the version of the MacOS installer package that for the installer to work properly, you will first need to drag the old DuckieTV app from your Applications folder to the bin, and then run the installer.     
 Failing to do so will make it appear that the installer worked but the app will not be upgraded.     
+Don't ask me why it behaves this way, I am not the original author of DuckieTV who set up the Dtv package builds, and I do not have a Mac to test other installers or know hot to update the package builder to replace it. Sorry.     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
