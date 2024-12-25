@@ -291,28 +291,16 @@ In the paths below, `<profile>` can be one of the following:
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `~/.config/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction* from the Chrome Web Store    
-    `~/.config/Google/Chrome/<profile>/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
-  - Chrome Browser Extension *NewTab* from the Chrome Web Store    
-    `~/.config/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 #### ![](http://i.imgur.com/mntPFcL.png)OSX
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
-    `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction* from the Chrome Web Store    
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
-  - Chrome Browser Extension *NewTab* from the Chrome Web Store    
-    `~/Library/Application Support/Google/Chrome/<profile>/databases/chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
+    `~/Library/Application Support/DuckieTV-Standalone/<profile>/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`     
 
 #### ![](http://i.imgur.com/G5EOTeN.png)Windows
 - Nightly    
   - Standalone (nwjs 0.13.x and newer)   
     `C:\Users\<username>\AppData\Local\DuckieTV-Standalone\User Data\<profile>\databases\chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`    
-  - Chrome Browser Extension *BrowserAction* from the Chrome Web Store    
-    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_ikhklcamhmfmjbhckdjoabiepglbhaid_0`    
-  - Chrome Browser Extension *NewTab* from the Chrome Web Store    
-    `C:\Users\<username>\AppData\Local\Google\Chrome\User Data\<profile>\databases\chrome-extension_jndkngpbgmnkbhbjafmjhabcjmgeogfc_0`    
 
 #### ![](https://i.imgur.com/ZIvamJw.png) Chrome Browser Developer Mode Unpacked Extension (all platforms)
   - the id will differ depending on the folder name used to load the extension.   
