@@ -186,10 +186,10 @@ The simplest way to fix this is the following:
 
 ### For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
-- Use your file manager (with the show hidden files option enabled) to delete the Dtv data folder, which is usually found at:    
-  - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local\DuckieTV-Standalone`    
-  - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config/DuckieTV-Standalone`    
-  - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support/DuckieTV-Standalone`    
+- Use your file manager (with the show hidden files option enabled) to delete the Dtv data folder `DuckieTV-Standalone`, which is usually found at:    
+  - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local`    
+  - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config`    
+  - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support`    
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - click on the **Import a Backup** and provide the location of your Dtv Backup file    
 - The restore should only take about a couple minutes    
