@@ -196,7 +196,7 @@ The simplest way to fix this is the following:
 - Restart Dtv and you should be good to go.    
  
 ### For Standalone without a Dtv Backup file:
-- shutdown Dtv
+- Shutdown Dtv
 - Navigate to the data folder at:
   - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local`    
   - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config`    
