@@ -191,7 +191,7 @@ The simplest way to fix this is the following:
   - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config`    
   - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support`    
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
-- click on the **Import a Backup** and provide the location of your Dtv Backup file    
+- Click on the **Import a Backup** and provide the location of your Dtv Backup file    
 - The restore should only take about a couple minutes    
 - Restart Dtv and you should be good to go.    
  
