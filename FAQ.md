@@ -209,7 +209,7 @@ The simplest way to fix this is the following:
 - Copy the file over the top of the one in the new data folder
 - Startup Dtv and you should have your shows back
 - Note: however that you may need to adjust your settings since they will have been lost, things like your torrent client integration settings, calendar mode, language etc.
-----
+          
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
