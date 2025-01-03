@@ -194,7 +194,18 @@ The simplest way to fix this is the following:
 - click on the **Import a Backup** and provide the location of your Dtv Backup file    
 - The restore should only take about a couple minutes    
 - Restart Dtv and you should be good to go.    
-       
+ 
+### For Standalone without a Dtv Backup
+- shutdown Dtv
+- rename the data folder ~/Library/Application Support/DuckieTV-Standalone to ~/Library/Application Support/DuckieTV-Standaloneold
+- startup Dtv and wait a minute until the pre-initializations are complete and you get the add-a-series or restore with backup page without any other activity
+- shutdown Dtv
+- navigate to the old database folder at ~/Library/Application Support/DuckieTV-Standaloneold/default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0
+- there should be a file labelled 1
+- copy the file over the top of the one in the new data folder
+- startup Dtv and you should have your shows back
+- note however that you may need to adjust your settings since they will have been lost, things like your torrent client integration settings, calendar mode, language etc.
+----
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]
