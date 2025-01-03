@@ -195,16 +195,20 @@ The simplest way to fix this is the following:
 - The restore should only take about a couple minutes    
 - Restart Dtv and you should be good to go.    
  
-### For Standalone without a Dtv Backup
+### For Standalone without a Dtv Backup file:
 - shutdown Dtv
-- rename the data folder ~/Library/Application Support/DuckieTV-Standalone to ~/Library/Application Support/DuckieTV-Standaloneold
-- startup Dtv and wait a minute until the pre-initializations are complete and you get the add-a-series or restore with backup page without any other activity
-- shutdown Dtv
-- navigate to the old database folder at ~/Library/Application Support/DuckieTV-Standaloneold/default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0
-- there should be a file labelled 1
-- copy the file over the top of the one in the new data folder
-- startup Dtv and you should have your shows back
-- note however that you may need to adjust your settings since they will have been lost, things like your torrent client integration settings, calendar mode, language etc.
+- Navigate to the data folder at:
+  - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local`    
+  - ![](http://i.imgur.com/Tm3GZN1.png)*Linux*: `~/.config`    
+  - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support`    
+- Rename the folder `DuckieTV-Standalone` to `DuckieTV-Standaloneold`
+- Startup Dtv and wait a minute until the pre-initializations are complete and you get the *add-a-series or restore with backup* page without any other activity
+- Shutdown Dtv
+- Navigate to the old database folder at `DuckieTV-Standaloneold/default/databases/chrome-extension_bagblfnohpiddokbpaacecffdboomafe_0`
+- There should be a file labelled `1`
+- Copy the file over the top of the one in the new data folder
+- Startup Dtv and you should have your shows back
+- Note: however that you may need to adjust your settings since they will have been lost, things like your torrent client integration settings, calendar mode, language etc.
 ----
 In the event this does not work then raise an [issue ticket on Github](https://github.com/SchizoDuckie/DuckieTV/issues/new) and ask for help.        
 
