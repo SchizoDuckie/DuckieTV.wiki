@@ -20,6 +20,8 @@ For a list of supported trackers visit [supported trackers](https://github.com/J
 ### Pre requisites:   
 Jackett **0.20.860** *or newer*. [Get the latest version at the official download site here](https://github.com/Jackett/Jackett/releases/latest)   
 FlareSolverr **3.3.13** *or newer*. [Get the latest version at the official download site here](https://github.com/FlareSolverr/FlareSolverr/releases)     
+If the official Flaresolverr is not resolving the cloudlfare challenges for you, consider using [this Flaresolverr fork here](https://github.com/21hsmw/FlareSolverr).
+On my win10 I've been using my desktop docker with this flaresolverr image with success. Its based on the official Flaresolverr but has more current patches.
 
 ~~DuckieTV **1.1.5** *or newer*. [Get the latest version at the official download site here](https://schizoduckie.github.io/DuckieTV/)~~     
 Dtv **Nightly**. [Get the latest version at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest) 
