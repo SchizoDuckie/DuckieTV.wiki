@@ -36,6 +36,8 @@ This wiki contains Frequently Asked Questions about DuckieTV features, settings,
 [[Why is the Episode Find a Torrent button not working?|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-is-the-episode-find-a-torrent-button-not-working]]    
 ***
 ## How do I authorise DuckieTV to sync to TraktTV?
+Note: this feature is best used if you have a VIP account on Trakt. Since 15 Jan 2025, FREE users have a collection limit of 100 which is problematic. See https://github.com/SchizoDuckie/DuckieTV/issues/1447 for more details.     
+     
 To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to use your Trakt.TV account.    
 
 - navigate to the TraktTV settings panel and **click** on the *Authorise* button    
@@ -49,7 +51,7 @@ To allow DuckieTV to sync to Trakt.TV you first need to authorise DuckieTV to us
 ![](https://i.imgur.com/wLGe4AG.jpg)    
 - you are now authorised.    
 ![](https://i.imgur.com/lwkBqoQ.jpg)    
-- Now you can enable the Trakt.TV sync.
+- Now you can enable the Trakt.TV Watched sync and you are good to go.
 ### Problems?
 If for some reason you are not redirected to your browser for login to Trakt.TV, or if after login you are not presented with a PIN popup, then try using https://trakt.tv/pin/948 on your browser directly instead.    
 If it does not present the PIN popup then check your browser *content settings* for *popup and redirect* blocking settings that prevent popups, or if you are using an AD Blocker extensions then set an exception for Trakt.tv.      
