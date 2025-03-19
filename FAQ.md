@@ -356,7 +356,7 @@ Just install libappindicator1 package and it will start working again.
 So you have fetched the latest version of the Standalone Nightly for DuckieTV to replace an older version, but when you run the installer on your MacOS the program does not appear to have changed or been updated. What is going on?     
      
 It's a quirk of the version of the MacOS installer packager that SchizoDuckie selected, that for the MacOS installer to work properly, you will first need to drag the old DuckieTV app from your Applications folder to the bin, and then run the installer.     
-Failing to do causes the installer to silently fail to replace the old version.     
+Failing to do this causes the installer to silently fail to replace the old version.     
 
 [[Return to Index|https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#index]]     
 ***
