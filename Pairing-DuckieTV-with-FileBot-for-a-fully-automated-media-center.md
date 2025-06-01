@@ -1,4 +1,5 @@
 If you are looking to organise your DuckieTV shows for use with a media center, then I can recommend using FileBot.
+Since Filebot is now a paid app, if you're looking for free then I'd suggest using [Rename My TV Series](https://www.tweaking4all.com/home-theatre/rename-my-tv-series-v2/).
 
 **FileBot** is a *file organiser* and *renamer* that runs under *Java RE*, and paired with the *Groovy script* **AMC**, you can manage your TV show files as soon as they are downloaded by your torrent Host.
 
@@ -106,7 +107,3 @@ To quote Bart Simpson,
 
 
 - If there is an error with this presentation then kindly raise a ticket on **GitHub** [here](https://github.com/SchizoDuckie/DuckieTV/issues/new), or submit a post on **Reddit** [here](https://www.reddit.com/r/duckietv/submit?selftext=true)
-
-Since Filebot is now a paid app I'd suggest using Rename My TV Series. 
-
-https://www.tweaking4all.com/home-theatre/rename-my-tv-series-v2/
