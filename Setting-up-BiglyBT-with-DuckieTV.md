@@ -1,3 +1,6 @@
+****
+this page is out of date. new BiglyBT version 3.9.0.0 has a different method and this page will be updated as soon as I find time.
+****
 This is a step by step guide on how to set-up **BiglyBT** with DuckieTV.     
 This guide is based on my installation on the **Windows 7** platform, but it should hold true across other platforms (more or less).
 
