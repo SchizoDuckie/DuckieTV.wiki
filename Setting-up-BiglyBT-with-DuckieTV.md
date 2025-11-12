@@ -21,22 +21,22 @@ Once you have installed **BiglyBT**, you next need to
 ![](http://i.imgur.com/2N7DQph.png)
 
 - Click on the **Arrow** next to the **Plugins** option to expand the list    
-![](http://i.imgur.com/mJjRDOU.png)
+![](https://i.imgur.com/S8Tdpp5.png)
 
 - And scroll down to the **BiglyBT Web Remote** and click on that entry    
-![](http://i.imgur.com/vDqrK3A.png)
+![](https://i.imgur.com/IAwjwMJ.png)
 
 - Click the **Enable** check box to activate the plugin    
-![](http://i.imgur.com/2JiH8pZ.png)
+![](https://i.imgur.com/7xQ0QqD.png)
 ***
 ### Note:
 - HTTPS is currently not supported.
 ***
 - then Scroll down and click on the **Enable Password** check box, and enter a **Username** and **Password**    
-![](http://i.imgur.com/R64GULB.png)
+![](https://i.imgur.com/1Pn6Kpm.png)
 
 - Click on the **Save** button    
-![](http://i.imgur.com/DTlMjYK.png)
+![](https://i.imgur.com/Ne36lir.png)
 
 Start up **DuckieTV** and
 ### configure the DuckieTV BiglyBT Integration.
