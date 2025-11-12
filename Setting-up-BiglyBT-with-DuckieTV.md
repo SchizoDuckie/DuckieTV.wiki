@@ -18,7 +18,7 @@ Once you have installed **BiglyBT**, you next need to
 
 ### access the BiglyBT Web Remote settings page.
 - Click on the **Tools** menu and select the **Options** entry    
-![](http://i.imgur.com/2N7DQph.png)
+![](https://i.imgur.com/igWvung.png)
 
 - Click on the **Arrow** next to the **Plugins** option to expand the list    
 ![](https://i.imgur.com/S8Tdpp5.png)
