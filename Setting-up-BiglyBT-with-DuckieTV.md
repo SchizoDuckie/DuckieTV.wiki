@@ -9,7 +9,7 @@ Dtv **Nightly**. [Get the latest version at the official download site here](htt
 
 
 ### Documents
-https://github.com/BiglySoftware/BiglyBT/wiki
+The wiki for BiglyBT can be found at https://github.com/BiglySoftware/BiglyBT/wiki
 ***
 Once you have installed **BiglyBT**, you next need to    
 
