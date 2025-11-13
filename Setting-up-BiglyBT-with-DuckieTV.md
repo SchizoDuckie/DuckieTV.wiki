@@ -9,7 +9,7 @@ Dtv **Nightly**. [Get the latest version at the official download site here](htt
 
 
 ### Documents
-At this early stage in BiglyBT's development, it is very much a clone of Vuze until it branches away. So the Vuze user guide at http://wiki.vuze.com/w/User_Guide is a good place for information.
+https://github.com/BiglySoftware/BiglyBT/wiki
 ***
 Once you have installed **BiglyBT**, you next need to    
 
