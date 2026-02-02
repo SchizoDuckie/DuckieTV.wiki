@@ -7,7 +7,7 @@ The rest of this document is obsolete.
 -------------------------
 ***
 
-1. Download the DuckieTV Nightly Chrome extension zip file *.chrome-browseraction.zip (action mode) Or *.chrome-newtab.zip (newtab mode) from [here](https://tracker.iplocation.net/ivvl/) 
+1. Download the DuckieTV Nightly Chrome extension zip file *.chrome-browseraction.zip (action mode) Or *.chrome-newtab.zip (newtab mode) from [here](https://github.com/DuckieTV/Nightlies/releases/tag/nightly-202601300451) 
 2. Unpack the contents to a local folder of your choice
 3. Access your chrome browser
 4. Go to the browser extensions page chrome://extensions/
