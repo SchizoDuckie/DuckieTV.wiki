@@ -1,7 +1,7 @@
 ### Pre requisites:
   - DuckieTV **Nightly build version**. [Get the latest version for your platform at the official download site here](https://github.com/DuckieTV/Nightlies/releases/latest)    
 
-**Note:** Windows XP ,Windows Vista and Windows 8 are not supported, nor Mac OSX older than 10.15.     
+**Note:** Windows XP ,Windows Vista, Windows 7 and Windows 8 are not supported, nor Mac OSX older than 10.15.     
 
 ### Backup
 before continuing, consider making a backup of your existing DuckieTV database, just in case it is ever needed.    
