@@ -13,9 +13,10 @@ As of v0.81, DuckieTV is available as a standalone build (no Chrome Browser requ
 * [or use the DuckieTV home page](http://schizoduckie.github.io/DuckieTV/)
 
 **Notes:**      
-- *Windows XP*, *Windows Vista* and *Android* are no longer supported.      
+- *Windows XP*, *Windows Vista*, *Windows 7*, *Windows 8*, and *Android* are no longer supported.      
 - If the standalone Dtv does not start on your **Ubuntu21** or **Lubuntu21** OS then please read [this](https://github.com/SchizoDuckie/DuckieTV/wiki/FAQ#why-does-standalone-dtv-not-work-on-ubuntu21-or-lubuntu21).       
-- Standalone Dtv does not work on **CentOS/RedHat** OS.       
+- Standalone Dtv does not work on **CentOS/RedHat** OS.   
+- If you are installing an updated DuckieTV on on a *Mac* then remember to first go to your *Applications* folder and drag the DuckieTV app to the *bin* before running the installer. The Mac installer has a quirk where it silently fails to update if the old DuckieTV is present in the Applications folder ;-)       
       
 
 Install DuckieTV Nightly For Chrome Browser
