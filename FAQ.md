@@ -185,9 +185,9 @@ This has cropped up a few times before, so I have decided to add these recovery 
 So some external event outside of Dtv's control (Possible examples: You uninstalled a Chrome Browser [Stable, Beta or Canary], or you used the Chrome Browser Cleanup tool, or a system clean up cycle occurred, a system's update cleanup, a disk clean up app [CCleaner or similar], some security app, I don't know what), which has somehow managed to blow away the environment settings that tell Dtv how to access its DataBase (DB).     
 So now Dtv cannot read/write records from/to the DB.    
      
-The simplest way to fix this is the following:  
+The simplest way to fix this is with either option A) or option B):  
 
-### For Standalone with a Dtv Backup file:
+### A) For Standalone with a Dtv Backup file:
 - Shutdown Dtv.
 - Use your file manager (with the show hidden files option enabled) to delete the Dtv data folder `DuckieTV-Standalone`, which is usually found at:    
   - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local`    
@@ -198,7 +198,7 @@ The simplest way to fix this is the following:
 - The restore will take time, as the Trakt API service has a 3 requests per second rate limiter. (example, 50 series will take about 5 minutes). So be patient and let it run until it's done.    
 - Restart Dtv and you should be good to go.    
  
-### For Standalone without a Dtv Backup file:
+### B) For Standalone without a Dtv Backup file:
 - Shutdown Dtv
 - Navigate to the data folder at:
   - ![](http://i.imgur.com/G5EOTeN.png)*windows*: `C:\Users\<username>\AppData\Local`    
