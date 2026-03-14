@@ -195,7 +195,7 @@ The simplest way to fix this is the following:
   - ![](http://i.imgur.com/mntPFcL.png)*MacOSx*: `~/Library/Application Support`    
 - Then start Dtv and wait for all the pre-initialisation work to complete (wait a few minutes).    
 - Click on the **Import a Backup** and provide the location of your Dtv Backup file    
-- The restore should only take about a couple minutes    
+- The restore will take time, as the Trakt API service has a 3 requests per second rate limiter. (example, 50 series will take about 5 minutes). So be patient and let it run until it's done.    
 - Restart Dtv and you should be good to go.    
  
 ### For Standalone without a Dtv Backup file:
