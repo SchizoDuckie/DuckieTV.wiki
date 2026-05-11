@@ -4,7 +4,7 @@ If you are using a version of qBitTorrent prior to 4.1, then you are out of luck
 This guide is based on my installation on a **Windows 7** platform, but this guide should hold true across the other platforms (more or less).
 
 ### Pre requisites:
-qBitTorrent **4.1** to *5.1*.
+qBitTorrent **4.1** to **5.1**.
 
 Dtv **nightly-202603251838**. [Get it from the official download site here](https://github.com/DuckieTV/Nightlies/releases/tag/nightly-202603251838)     
 
