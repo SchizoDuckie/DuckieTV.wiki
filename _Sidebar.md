@@ -8,7 +8,7 @@
   * [Deluge](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Deluge-with-DuckieTV)
   * [Ktorrent](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Ktorrent-with-DuckieTV)
   * [qBitTorrent pre 5.2](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent-with-DuckieTV)
-  * [qBitTorrent 5.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent52-with-DuckieTV)
+  * [qBitTorrent 5.2+](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-qBitTorrent52plus-with-DuckieTV)
   * [rTorrent](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-rTorrent-with-DuckieTV)
   * [Tixati](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-Tixati-with-DuckieTV)
   * [Transmission](https://github.com/SchizoDuckie/DuckieTV/wiki/Setting-up-transmission-with-DuckieTV)
