@@ -58,16 +58,12 @@ Please note that being connected is not a guarantee that everything is operation
 DuckieTV polls qBitTorrent every 3 seconds to fetch the download status. If you are using qBt Seeding Limit option to remove the torrent, then do not set the trigger too low, or you may end up removing the torrent from qBt before Dtv has had a chance to see the download reach 100%. If Dtv thinks the torrent has vanished it will flag the download as lost and not mark the episode as downloaded.    
 
 ### Problems?
-- Did you get the *username* or *password* on the DuckieTV qBitTorrent 4.1+ Integration panel wrong?     
-  When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *username* and *password* (or any of the other fields), so when you try again, you will need to enter both the new *username* and *password* (and any other fields you changed previously) again.
-- did you remember to un-check the **enable Cross-Site Request Forgery Protection** check-box on the qBt app, Options, WEB UI configuration panel?
-![](https://i.imgur.com/GVA5igo.png)
-- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 4.1+ icon** on the left. This will retry the connection attempt.
-- If the connection is still not established, try closing both **qBitTorrent 4.1+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 4.1+ icon**. The Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed.   
-- Did you recently upgrade qBt to a new version?     
-  Sometime the new releases require you to re-enter and save the apps' webui password, as the new version may change the encryption method. So save the qBt apps' webui password one more time, exit and restart the qBt app, start Dtv and try again.
+- Did you use an expired *APIKey* on the DuckieTV qBitTorrent 5.2+ Integration panel?     
+  When you press the *Test and Save* button, and the test **fails**, DuckieTV **does not save** the *APIkey* (or any of the other fields), so when you try again, you will need to enter/paste everything again.
+- If you previously tried a connection and failed, and subsequently followed this guide and are still not connected, first try clicking on the **DuckieTV qBitTorrent 5.2+ icon** on the left. This will retry the connection attempt.
+- If the connection is still not established, try closing both **qBitTorrent 5.2+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 5.2+ icon**. The Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed.   
 - Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
-- Still not connected? See if you can connect and login to the qBitTorrent 4.1+ WEBUI directly via your Browser. for example, 
+- Still not connected? See if you can connect and login to the qBitTorrent 5.2+ WEBUI directly via your Browser. for example, 
 at the address box paste `http://localhost:8080` and press enter.
 ![](https://i.imgur.com/8yom0aa.png)
   You should get the Login challenge followed by the qBitTorrent 4.1+ torrent page if successful.
