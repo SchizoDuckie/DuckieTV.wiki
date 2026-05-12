@@ -65,11 +65,10 @@ DuckieTV polls qBitTorrent every 3 seconds to fetch the download status. If you 
 - Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
 - Still not connected? See if you can connect and login to the qBitTorrent 5.2+ WEBUI directly via your Browser. for example, 
 at the address box paste `http://localhost:8080` and press enter.
-![](https://i.imgur.com/8yom0aa.png)
-  You should get the Login challenge followed by the qBitTorrent 4.1+ torrent page if successful.
-![](https://i.imgur.com/9eiXBqO.png)
-  If this does not work then you know the problem is with your qBitTorrent 4.1+ setup or with some system setup, such as firewall or antivirus or network or something.
-- If you are running an alternate WebUI theme, turn it off. It may be interfering. DTV's qBt integration is dependant on APIv2 using the standard qBt WEBUI interface. If the alternative WebUI differs in any way from the standard command paths or results structures, then DTV will not be able to talk to it.
+![](https://i.imgur.com/Fs8n3sM.png)
+  You should get the Login challenge followed by the qBitTorrent 5.2+ torrent page if successful.
+![](https://i.imgur.com/HUA1HC5.png)
+  If this does not work then you know the problem is with your qBitTorrent 5.2+ setup or with some system setup, such as firewall or antivirus or network or something.
 - Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
 ![](http://i.imgur.com/5HfVWcz.png) 
 - if the Dtv log shows that qBt is returning 403, then this means that you have exceeded the qBt failed attempts limit, and qBt is now banning access for a period of time. The settings for the limit on the number of attempts and how long the ban will last are in the qBt WEBUI settings. (the default limit is 5, with a ban period of 3600 seconds). And if you look at the qBt log you should find the ban record with the reason for the ban.     
