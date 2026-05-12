@@ -64,9 +64,9 @@ DuckieTV polls qBitTorrent every 3 seconds to fetch the download status. If you 
 - If the connection is still not established, try closing both **qBitTorrent 5.2+** and **DuckieTV** and starting them up again. Then wait and look at the **DuckieTV qBitTorrent 5.2+ icon**. The Icon's **Red** dot should change to **Orange** and then **Green** when the connection is completed.   
 - Could your local firewall or security app or router be blocking Dtv from accessing the inbound/outbound qBt port? Do you need to add a permission rule?
 - Still not connected? See if you can connect and login to the qBitTorrent 5.2+ WEBUI directly via your Browser. for example, 
-at the address box paste `http://localhost:8080` and press enter.
+at the address box paste `http://localhost:8080` and press enter.      
 ![](https://i.imgur.com/Fs8n3sM.png)
-  You should get the Login challenge followed by the qBitTorrent 5.2+ torrent page if successful.
+  You should get the Login challenge followed by the qBitTorrent 5.2+ torrent page if successful.      
 ![](https://i.imgur.com/HUA1HC5.png)
   If this does not work then you know the problem is with your qBitTorrent 5.2+ setup or with some system setup, such as firewall or antivirus or network or something.
 - Check the **DuckieTV console log** for errors, by pressing the **F12** key (on Windows and Linux) or **Cmd-Alt-I** (OSX) to open the development tools page, and clicking on the **console** tab to view the log.
