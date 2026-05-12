@@ -30,25 +30,22 @@ Once you have installed and started **qBitTorrent**, we can
 Start up **DuckieTV** and
 ### configure the DuckieTV qBitTorrent 5.2+ Integration.
 - Start up **DuckieTV** and click on the **Settings** Icon    
-![](http://i.imgur.com/lG4WvSW.png)
+![](https://i.imgur.com/40zkysW.png)
 
 - Click on the **Torrent** button    
-![](http://i.imgur.com/Geku4Kp.png)
+![](https://i.imgur.com/MCG2Cw0.png)
 
-- Click on the **qBitTorrent 4.1+** button    
-![](http://i.imgur.com/EckJHuQ.png)
+- Click on the **qBitTorrent 5.2+** button    
+![](https://i.imgur.com/5YZZsdd.png)
 
-- Click on the **qBitTorrent 4.1+ integration** button    
-![](http://i.imgur.com/ADclTtD.png)
+- Click on the **qBitTorrent 5.2+ integration** button    
+![](https://i.imgur.com/L9kxWlW.png)
 
-- Enter the same **username** and **password** that you used on qBitTorrent    
-![](http://i.imgur.com/c3EfZaK.png)
-
-- if you are running qBitTorrent on a different computer than DuckieTV then enter its ip address in the **Address** box    
-![](http://i.imgur.com/u8iuDcr.png)
+- Paste the APIkey that you found/generated on qBitTorrent    
+![](https://i.imgur.com/3gGMzaP.png)
 
 - Click on the **Test and Save** button    
-![](http://i.imgur.com/EOVM94B.png)
+![](https://i.imgur.com/ToCGDh9.png)
 
 - You are connected!     
 ![](http://i.imgur.com/6ZOkZGK.png)
